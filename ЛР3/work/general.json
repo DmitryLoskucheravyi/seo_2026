@@ -1,0 +1,327 @@
+{
+ "probe_text": "$ GET http://shop.termia.com.ua/\n  http://shop.termia.com.ua/ [200]\n  size=80263B title=Termia - купити обігрівачі Термія в інтернет-магазині canonical=https://shop.termia.com.ua/\n$ GET http://www.shop.termia.com.ua/\n  http://www.shop.termia.com.ua/ [301] → http://shop.termia.com.ua/ [200]\n  size=80263B title=Termia - купити обігрівачі Термія в інтернет-магазині canonical=https://shop.termia.com.ua/\n$ GET https://shop.termia.com.ua/\n  https://shop.termia.com.ua/ [200]\n  size=80370B title=Termia - купити обігрівачі Термія в інтернет-магазині canonical=https://shop.termia.com.ua/\n$ GET https://www.shop.termia.com.ua/\n  https://www.shop.termia.com.ua/ [ERR SSLError]\n  \n$ GET https://shop.termia.com.ua/index.php\n  https://shop.termia.com.ua/index.php [301] → https://shop.termia.com.ua/ [200]\n  size=80370B title=Termia - купити обігрівачі Термія в інтернет-магазині canonical=https://shop.termia.com.ua/\n$ GET https://shop.termia.com.ua/index.html\n  https://shop.termia.com.ua/index.html [404]\n  size=55601B title=Страница не найдена - Termia canonical=—\n$ GET https://shop.termia.com.ua/home\n  https://shop.termia.com.ua/home [404]\n  size=55547B title=Страница не найдена - Termia canonical=—\n$ GET https://shop.termia.com.ua/test-page-404-qwerty\n  https://shop.termia.com.ua/test-page-404-qwerty [404]\n  size=55691B title=Страница не найдена - Termia canonical=—",
+ "probe_rows": [
+  [
+   "http://shop.termia.com.ua/",
+   "200",
+   "http://shop.termia.com.ua/",
+   0,
+   "size=80263B title=Termia - купити обігрівачі Термія в інтернет-магазині canonical=https://shop.termia.com.ua/"
+  ],
+  [
+   "http://www.shop.termia.com.ua/",
+   "301 → 200",
+   "http://shop.termia.com.ua/",
+   1,
+   "size=80263B title=Termia - купити обігрівачі Термія в інтернет-магазині canonical=https://shop.termia.com.ua/"
+  ],
+  [
+   "https://shop.termia.com.ua/",
+   "200",
+   "https://shop.termia.com.ua/",
+   0,
+   "size=80370B title=Termia - купити обігрівачі Термія в інтернет-магазині canonical=https://shop.termia.com.ua/"
+  ],
+  [
+   "https://www.shop.termia.com.ua/",
+   "ERR SSLError",
+   "https://www.shop.termia.com.ua/",
+   0,
+   ""
+  ],
+  [
+   "https://shop.termia.com.ua/index.php",
+   "301 → 200",
+   "https://shop.termia.com.ua/",
+   1,
+   "size=80370B title=Termia - купити обігрівачі Термія в інтернет-магазині canonical=https://shop.termia.com.ua/"
+  ],
+  [
+   "https://shop.termia.com.ua/index.html",
+   "404",
+   "https://shop.termia.com.ua/index.html",
+   0,
+   "size=55601B title=Страница не найдена - Termia canonical=—"
+  ],
+  [
+   "https://shop.termia.com.ua/home",
+   "404",
+   "https://shop.termia.com.ua/home",
+   0,
+   "size=55547B title=Страница не найдена - Termia canonical=—"
+  ],
+  [
+   "https://shop.termia.com.ua/test-page-404-qwerty",
+   "404",
+   "https://shop.termia.com.ua/test-page-404-qwerty",
+   0,
+   "size=55691B title=Страница не найдена - Termia canonical=—"
+  ]
+ ],
+ "whois": "% Request from 178.251.106.31\n% This is the Ukrainian Whois query server #G.\n% The Whois is subject to Terms of use\n% See https://hostmaster.ua/services/\n%\n% IN THE PROCESS OF DELEGATION OF A DOMAIN NAME,\n% THE REGISTRANT IS AN ENTITY WHO USES AND MANAGES A CERTAIN DOMAIN NAME,\n% AND THE REGISTRAR IS A BUSINESS ENTITY THAT PROVIDES THE REGISTRANT\n% WITH THE SERVICES NECESSARY FOR THE TECHNICAL MAINTENANCE OF THE REGISTRATION AND OPERATION OF THE DOMAIN NAME.\n% FOR INFORMATION ABOUT THE REGISTRANT OF THE DOMAIN NAME, YOU SHOULD CONTACT THE REGISTRAR.\n\nInvalid request.\n\n",
+ "wayback": {
+  "first": "20200930000117",
+  "last": "20260611031440",
+  "total": 58,
+  "years": {
+   "2020": 2,
+   "2021": 9,
+   "2022": 24,
+   "2023": 2,
+   "2024": 8,
+   "2025": 6,
+   "2026": 7
+  },
+  "samples": [
+   "20200930000117",
+   "20220706165528",
+   "20260611031440"
+  ]
+ },
+ "ip": "185.104.45.25",
+ "ip_www": "185.104.45.25",
+ "psi_mobile": null,
+ "psi_desktop": null,
+ "w3c_html": {
+  "https://shop.termia.com.ua/": {
+   "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  "https://shop.termia.com.ua/product-category/electric-convectors/": {
+   "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  "https://shop.termia.com.ua/shop/fan-heaters/ao-evo-2-0-0-2-230v/": {
+   "error": "Expecting value: line 1 column 1 (char 0)"
+  }
+ },
+ "w3c_css": {
+  "error": "Expecting value: line 1 column 1 (char 0)"
+ },
+ "coverage": [
+  [
+   "https://shop.termia.com.ua/wp-content/plugins/woocommerce/packages/woocommerce-blocks/build/wc-blocks-style.css?ver=6.1.0",
+   192085,
+   0,
+   100.0
+  ],
+  [
+   "https://shop.termia.com.ua/wp-includes/css/dist/block-library/style.min.css?ver=5.8.18",
+   80571,
+   0,
+   100.0
+  ],
+  [
+   "https://shop.termia.com.ua/wp-content/plugins/woocommerce/assets/css/woocommerce.css?ver=5.9.1",
+   62789,
+   2256,
+   96.4
+  ],
+  [
+   "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.6.1/css/all.min.css?ver=5.8.18",
+   53741,
+   483,
+   99.1
+  ],
+  [
+   "https://shop.termia.com.ua/wp-content/themes/termia/style.css?ver=1793084090",
+   35696,
+   10910,
+   69.4
+  ],
+  [
+   "https://unpkg.com/aos@2.3.1/dist/aos.css?ver=5.8.18",
+   26053,
+   0,
+   100.0
+  ],
+  [
+   "https://shop.termia.com.ua/wp-content/plugins/woocommerce/assets/css/woocommerce-layout.css?ver=5.9.1",
+   17923,
+   2618,
+   85.4
+  ],
+  [
+   "https://shop.termia.com.ua/wp-content/plugins/lightbox-photoswipe/assets/styles/default.css?ver=3.2.4",
+   16982,
+   6075,
+   64.2
+  ],
+  [
+   "https://shop.termia.com.ua/wp-content/plugins/premmerce-woocommerce-product-filter/assets/blocks/style.css?ver=3.7",
+   9024,
+   0,
+   100.0
+  ],
+  [
+   "https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,600;0,700;1,400&display=swap",
+   7648,
+   0,
+   100.0
+  ],
+  [
+   "https://shop.termia.com.ua/wp-content/plugins/woocommerce/assets/css/woocommerce-smallscreen.css?ver=5.9.1",
+   7043,
+   0,
+   100.0
+  ],
+  [
+   "https://shop.termia.com.ua/wp-content/plugins/woocommerce/packages/woocommerce-blocks/build/wc-blocks-vendors-style.css?ver=6.1.0",
+   5305,
+   0,
+   100.0
+  ],
+  [
+   "https://shop.termia.com.ua/wp-content/themes/termia/assets/slider/main.css?ver=1793084090",
+   2209,
+   0,
+   100.0
+  ],
+  [
+   "https://shop.termia.com.ua/wp-content/plugins/wp-multilang/assets/styles/main.min.css?ver=2.4.1",
+   965,
+   302,
+   68.7
+  ],
+  [
+   "https://shop.termia.com.ua/",
+   283,
+   0,
+   100.0
+  ]
+ ],
+ "ip_neighbors_text": "32\nTests\n15\nServices\n7\nAnalytics\n4k\nISPs\n187\nVPNs & Proxies\n4\nArticles\nIP\nAPI\nTests\nSpeed test\nAnonymity check\nFile download time\nSize of a downloaded file\nInformation about an IP address or a domain\nWebsite IP\nResponse time of your computer\nContent management system (CMS)\nWebsite hosting\nDistance to a website\nWebsite info\nWebsites on the same IP\nWebsite availability\nIP in spam databases\nEmail check\nYour computer security\nPort check\nCheck a file for viruses\nDomain DNS parameters\nCheck a website for viruses\nCheck for browser updates\nPunycode converter for non latin domains\nServer response\nSearch for a domain name\nDefine IP address by email\nPassword strength\nSSL verification\nDomain age\nDNS checker\nList of all websites hosted on the IP address 185.104.45.25\n\nEver wondered how many and which websites are located on the same server (same IP)? Our service will help you find out.\n\nEnter the IP address in the field below to get a list of websites hosted on it.\n\nWhy do it? Everyone has their own reasons. Some people might wonder if there are any other websites on rambler.ru server and if so, which ones. Some might find their website's loading speed too slow and want to see how many other websites are hosted on the same server.\n\nSo, enter an IP and click \"Search\".\n\nRecords in the database: 429,184,350 ⟡ Last update: Today\n\nIP address or domain:\nCaptcha:\nEnter the code or disable CAPTCHA\n\tDomain\n1.\t3dv.xyz  \n2.\t3dvision.com.ua  \n3.\t3ssolutions.company  \n4.\t3ssolutions.com.ua  \n5.\tadmge.com  \n6.\taeronex.space  \n7.\tagrostep.com.ua  \n8.\taikido-kyiv.com.ua  \n9.\tairportchernivtsi.cv.ua  \n10.\taktivinvest.dp.ua  \n11.\talliance.zp.ua  \n12.\talpix.com.ua  \n13.\tampir.lviv.ua  \n14.\tamra.group  \n15.\tanymigration.com  \n16.\taraka.com.ua  \n17.\tarama-studio.com  \n18.\tarenatires.com.ua  \n19.\tarmaxgroup.com.ua  \n20.\tart-point.net  \n21.\tartrudana.com.ua  \n22.\tartsvoboda.com  \n23.\tashdrape24.website  \n24.\tastrotrip.space  \n25.\tatis-shop.com.ua  \n26.\tatlant-plus.net  \n27.\tattache.lawyer  \n28.\tauditvid.com  \n29.\tauto-climb.com  \n30.\tautocentr88.com.ua  \n31.\tautosos-kh.com.ua  \n32.\tavans.com.ua  \n33.\tavantage-group.com.ua  \n34.\tavolve.site  \n35.\tavto-service.dp.ua  \n36.\tavtofactor.com.ua  \n37.\tavtorent.kiev.ua  \n38.\tavtotravel.kiev.ua  \n39.\tb-life.com.ua  \n40.\tbakosupply.com  \n41.\tbenedykt.online  \n42.\tbiotexcom.online  \n43.\tblago-mebel.com.ua  \n44.\tbogomol.shop  \n45.\tbrokerreviewshub.online  \n46.\tbrothers.com.ua  \n47.\tburook.com.ua  \n48.\tcantuschoir.org  \n49.\tcarskoe-selo.com.ua  \n50.\tcemeyniyadvokat.com  \n51.\tceramax.in.ua  \n52.\tchemodanchic.com  \n53.\tcodekeratin.com  \n54.\tcoffeeconception.com  \n55.\tctrading.com.ua  \n56.\td.lviv.ua  \n57.\tdennyshop.fun  \n58.\tdermadrop.kiev.ua  \n59.\tdiamant-bud.com  \n60.\tdiamondart.com.ua  \n61.\tdinatgroup.com.ua  \n62.\tdom-ok.com.ua  \n63.\tdrabynka.com.ua  \n64.\tdrevkomfort.com.ua  \n65.\tdriverlimoges.com  \n66.\te.ks.ua  \n67.\te.vn.ua  \n68.\teasybook.world  \n69.\tedemenko.com  \n70.\tekvatorcorp.com.ua  \n71.\tendor.com.ua  \n72.\tescalier.com.ua  \n73.\teseada.com.ua  \n74.\tets-salz.com  \n75.\teuro-step.com.ua  \n76.\tevrotuk.com.ua  \n77.\texpertpol.com.ua  \n78.\texpres-auto.mk.ua  \n79.\tezoterikiev.com.ua  \n80.\tfanaberiy.net  \n81.\tfermet.com.ua  \n82.\tfkstrading.com  \n83.\tflashcash.com.ua  \n84.\tflorian-ltd.com  \n85.\tforeco-market.shop  \n86.\tforex-judge.online  \n87.\tfulfilment.com.ua  \n88.\tg-service.com.ua  \n89.\tgeotop.com.ua  \n90.\tgeotop.kiev.ua  \n91.\tgeotop.dp.ua  \n92.\tgeotop.ua  \n93.\tgiftik.top  \n94.\tgiromoi.space  \n95.\tglp.com.ua  \n96.\tgogogo.party  \n97.\tgooddog.zp.ua  \n98.\tgrandconsulting.com.ua  \n99.\tgreenspa.com.ua  \n100.\tgynecology.com.ua  \n\n290 domains found. For a complete list, please use our API.\n\nContent management system (CMS)\nIP in spam databases\nBar for your website\nSpeedometer for your website\nCheck a website for viruses\nISP\nCustom speed test server\nСorrect GeoIP data\nContact\nTerms of Use\nPrivacy Policy\nLegal Notice\nWithdrawal\nEN\nDE\nUA\nRU\nLight\nDark\nAuto\n© 2006–2026 | «2ip.io». All rights reserved.",
+ "ip_neighbors": [
+  "3dv.xyz",
+  "3dvision.com.ua",
+  "3ssolutions.company",
+  "3ssolutions.com.ua",
+  "admge.com",
+  "aeronex.space",
+  "agrostep.com.ua",
+  "aikido-kyiv.com.ua",
+  "airportchernivtsi.cv.ua",
+  "aktivinvest.dp.ua",
+  "alliance.zp.ua",
+  "alpix.com.ua",
+  "ampir.lviv.ua",
+  "amra.group",
+  "anymigration.com",
+  "araka.com.ua",
+  "arama-studio.com",
+  "arenatires.com.ua",
+  "armaxgroup.com.ua",
+  "art-point.net",
+  "artrudana.com.ua",
+  "artsvoboda.com",
+  "ashdrape24.website",
+  "astrotrip.space",
+  "atis-shop.com.ua",
+  "atlant-plus.net",
+  "attache.lawyer",
+  "auditvid.com",
+  "auto-climb.com",
+  "autocentr88.com.ua",
+  "autosos-kh.com.ua",
+  "avans.com.ua",
+  "avantage-group.com.ua",
+  "avolve.site",
+  "avto-service.dp.ua",
+  "avtofactor.com.ua",
+  "avtorent.kiev.ua",
+  "avtotravel.kiev.ua",
+  "b-life.com.ua",
+  "bakosupply.com",
+  "benedykt.online",
+  "biotexcom.online",
+  "blago-mebel.com.ua",
+  "bogomol.shop",
+  "brokerreviewshub.online",
+  "brothers.com.ua",
+  "burook.com.ua",
+  "cantuschoir.org",
+  "carskoe-selo.com.ua",
+  "cemeyniyadvokat.com",
+  "ceramax.in.ua",
+  "chemodanchic.com",
+  "codekeratin.com",
+  "coffeeconception.com",
+  "ctrading.com.ua",
+  "d.lviv.ua",
+  "dennyshop.fun",
+  "dermadrop.kiev.ua",
+  "diamant-bud.com",
+  "diamondart.com.ua",
+  "dinatgroup.com.ua",
+  "dom-ok.com.ua",
+  "drabynka.com.ua",
+  "drevkomfort.com.ua",
+  "driverlimoges.com",
+  "e.ks.ua",
+  "e.vn.ua",
+  "easybook.world",
+  "edemenko.com",
+  "ekvatorcorp.com.ua",
+  "endor.com.ua",
+  "escalier.com.ua",
+  "eseada.com.ua",
+  "ets-salz.com",
+  "euro-step.com.ua",
+  "evrotuk.com.ua",
+  "expertpol.com.ua",
+  "expres-auto.mk.ua",
+  "ezoterikiev.com.ua",
+  "fanaberiy.net",
+  "fermet.com.ua",
+  "fkstrading.com",
+  "flashcash.com.ua",
+  "florian-ltd.com",
+  "foreco-market.shop",
+  "forex-judge.online",
+  "fulfilment.com.ua",
+  "g-service.com.ua",
+  "geotop.com.ua",
+  "geotop.kiev.ua",
+  "geotop.dp.ua",
+  "geotop.ua",
+  "giftik.top",
+  "giromoi.space",
+  "glp.com.ua",
+  "gogogo.party",
+  "gooddog.zp.ua",
+  "grandconsulting.com.ua",
+  "greenspa.com.ua",
+  "gynecology.com.ua"
+ ],
+ "whois_main": "% Request from 178.251.106.31\n% This is the Ukrainian Whois query server #G.\n% The Whois is subject to Terms of use\n% See https://hostmaster.ua/services/\n%\n% IN THE PROCESS OF DELEGATION OF A DOMAIN NAME,\n% THE REGISTRANT IS AN ENTITY WHO USES AND MANAGES A CERTAIN DOMAIN NAME,\n% AND THE REGISTRAR IS A BUSINESS ENTITY THAT PROVIDES THE REGISTRANT\n% WITH THE SERVICES NECESSARY FOR THE TECHNICAL MAINTENANCE OF THE REGISTRATION AND OPERATION OF THE DOMAIN NAME.\n% FOR INFORMATION ABOUT THE REGISTRANT OF THE DOMAIN NAME, YOU SHOULD CONTACT THE REGISTRAR.\n\ndomain:           termia.com.ua\ndom-public:       NO\nmnt-by:           ua.nic\nnserver:          ns114.inhostedns.com\nnserver:          ns214.inhostedns.net\nnserver:          ns314.inhostedns.org\nstatus:           ok\ncreated:          2007-02-22 14:43:46+02\nmodified:         2025-02-06 11:02:17+02\nexpires:          2027-02-22 14:43:46+02\nsource:           UAEPP\n\n% Registrar:\n% ==========\nregistrar:        ua.nic\norganization:     NIC.UA LLC\norganization-loc: ТОВ \"НІК.ЮЕЙ\"\nurl:              http://nic.ua\ncity:             Dnipro\ncountry:          UA\nabuse-email:      abuse@nic.ua\nabuse-phone:      +380.445933222\nabuse-postal:     PO box 9, Dnipro, 49000, Ukraine\nabuse-postal-loc: а/с 9, м. Дніпро, 49000, Україна\nsource:           UAEPP\n\n% Registrant:\n% ===========\nperson:           not published\nperson-loc:       not published\norganization:     not published\norganization-loc: not published\ne-mail:           not published\naddress:          not published\naddress-loc:      not published\nphone:            not published\nmnt-by:           ua.nic\nstatus:           ok\nstatus:           linked\ncreated:          2020-09-16 14:25:02+03\nsource:           UAEPP\n\n\n\n% Query time:     2 msec\n\n",
+ "wayback_main": {
+  "first": "20071011204845",
+  "last": "20261013223059",
+  "total": 266,
+  "years": {
+   "2007": 3,
+   "2008": 6,
+   "2009": 3,
+   "2010": 1,
+   "2011": 6,
+   "2012": 7,
+   "2013": 7,
+   "2014": 4,
+   "2015": 7,
+   "2016": 24,
+   "2017": 31,
+   "2018": 40,
+   "2019": 36,
+   "2020": 9,
+   "2021": 13,
+   "2022": 34,
+   "2023": 2,
+   "2024": 15,
+   "2025": 5,
+   "2026": 13
+  },
+  "samples": [
+   "20071011204845",
+   "20181117090956",
+   "20261013223059"
+  ]
+ }
+}

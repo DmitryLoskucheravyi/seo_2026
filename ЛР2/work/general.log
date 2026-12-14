@@ -1,0 +1,11 @@
+wb snap Page.screenshot: Protocol error (Page.captureScreenshot): Unable to capture screenshot
+Call log:
+  - taking page screenshot
+  - waiting for fonts to load...
+  - fonts loaded
+
+done ['probe_text', 'probe_rows', 'whois', 'wayback', 'ip', 'ip_www', 'ip_neighbors_text']
+https://nerj-bud.com.ua/ mobile {'First Contentful Paint': None, 'Largest Contentful Paint': None, 'Total Blocking Time': None, 'Cumulative Layout Shift': None, 'Speed Index': None, 'scores': [], 'cwv': None}
+https://nerj-bud.com.ua/ desktop {'First Contentful Paint': None, 'Largest Contentful Paint': None, 'Total Blocking Time': None, 'Cumulative Layout Shift': None, 'Speed Index': None, 'scores': [], 'cwv': None}
+https://nerj-bud.com.ua/perila/ mobile {'First Contentful Paint': None, 'Largest Contentful Paint': None, 'Total Blocking Time': None, 'Cumulative Layout Shift': None, 'Speed Index': None, 'scores': [], 'cwv': 'пройдено'}
+https://nerj-bud.com.ua/perila/ desktop {'First Contentful Paint': None, 'Largest Contentful Paint': None, 'Total Blocking Time': None, 'Cumulative Layout Shift': None, 'Speed Index': None, 'scores': [], 'cwv': None}

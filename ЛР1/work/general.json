@@ -1,0 +1,400 @@
+{
+ "probe_text": "$ GET http://zl.com.ua/\n  http://zl.com.ua/ [200]\n  size=121989B title=Житомирські ласощі canonical=—\n$ GET http://www.zl.com.ua/\n  http://www.zl.com.ua/ [200]\n  size=122005B title=Житомирські ласощі canonical=—\n$ GET https://zl.com.ua/\n  https://zl.com.ua/ [200]\n  size=121996B title=Житомирські ласощі canonical=—\n$ GET https://www.zl.com.ua/\n  https://www.zl.com.ua/ [200]\n  size=122012B title=Житомирські ласощі canonical=—\n$ GET https://zl.com.ua/index.php\n  https://zl.com.ua/index.php [200]\n  size=122023B title=Житомирські ласощі canonical=—\n$ GET https://zl.com.ua/index.html\n  https://zl.com.ua/index.html [200]\n  size=0B title=— canonical=—\n$ GET https://zl.com.ua/home\n  https://zl.com.ua/home [200]\n  size=0B title=— canonical=—\n$ GET https://zl.com.ua/test-page-404-qwerty\n  https://zl.com.ua/test-page-404-qwerty [200]\n  size=0B title=— canonical=—",
+ "probe_rows": [
+  [
+   "http://zl.com.ua/",
+   "200",
+   "http://zl.com.ua/",
+   0,
+   "size=121989B title=Житомирські ласощі canonical=—"
+  ],
+  [
+   "http://www.zl.com.ua/",
+   "200",
+   "http://www.zl.com.ua/",
+   0,
+   "size=122005B title=Житомирські ласощі canonical=—"
+  ],
+  [
+   "https://zl.com.ua/",
+   "200",
+   "https://zl.com.ua/",
+   0,
+   "size=121996B title=Житомирські ласощі canonical=—"
+  ],
+  [
+   "https://www.zl.com.ua/",
+   "200",
+   "https://www.zl.com.ua/",
+   0,
+   "size=122012B title=Житомирські ласощі canonical=—"
+  ],
+  [
+   "https://zl.com.ua/index.php",
+   "200",
+   "https://zl.com.ua/index.php",
+   0,
+   "size=122023B title=Житомирські ласощі canonical=—"
+  ],
+  [
+   "https://zl.com.ua/index.html",
+   "200",
+   "https://zl.com.ua/index.html",
+   0,
+   "size=0B title=— canonical=—"
+  ],
+  [
+   "https://zl.com.ua/home",
+   "200",
+   "https://zl.com.ua/home",
+   0,
+   "size=0B title=— canonical=—"
+  ],
+  [
+   "https://zl.com.ua/test-page-404-qwerty",
+   "200",
+   "https://zl.com.ua/test-page-404-qwerty",
+   0,
+   "size=0B title=— canonical=—"
+  ]
+ ],
+ "whois": "% Request from 178.251.106.29\n% This is the Ukrainian Whois query server #T.\n% The Whois is subject to Terms of use\n% See https://hostmaster.ua/services/\n%\n% IN THE PROCESS OF DELEGATION OF A DOMAIN NAME,\n% THE REGISTRANT IS AN ENTITY WHO USES AND MANAGES A CERTAIN DOMAIN NAME,\n% AND THE REGISTRAR IS A BUSINESS ENTITY THAT PROVIDES THE REGISTRANT\n% WITH THE SERVICES NECESSARY FOR THE TECHNICAL MAINTENANCE OF THE REGISTRATION AND OPERATION OF THE DOMAIN NAME.\n% FOR INFORMATION ABOUT THE REGISTRANT OF THE DOMAIN NAME, YOU SHOULD CONTACT THE REGISTRAR.\n\ndomain:           zl.com.ua\ndom-public:       NO\nmnt-by:           ua.ukrnames\nnserver:          ns1.ukrnames.com\nnserver:          ns2.ukrnames.com\nnserver:          ns3.ukrnames.com\nnserver:          ns4.ukrnames.ua\nstatus:           ok\ncreated:          2017-09-06 05:11:05+03\nmodified:         2026-08-28 15:01:34+03\nexpires:          2027-09-06 05:11:05+03\nsource:           UAEPP\n\n% Registrar:\n%\n% The following disclaimer was provided by the domain name registrar\n% ==========\n% Надана інформація є неповною і може містити помилки, пов'язані з особливостями механізмів кешування інформації, несинхронного оновлення реєстрів і т.п., тому не є достовірною і надається виключно у ознайомлювальних цілях. У зв'язку з вищевказаним, дана інформація не може бути використана з метою вирішення спорів, конфліктів, визначення майнових і немайнових прав і т.п.\n% Єдиним джерелом первинних даних про доменне ім'я є реєстратор (registrar) доменного імені, який може надати необхідну інформацію за запитом, в установленому законом порядку.\n% \n% The provided information is incomplete and may contain errors related to the specificity of information caching mechanisms, asynchronous updating of registries, etc., therefore it is not reliable and is provided for informational purposes only. In connection with the above, this information can not be used to resolve disputes, conflicts, determine property and non-property rights, etc.\n% The only source of primary data about the domain name is the registrar of the domain name, which can provide the required information upon request, in accordance with the procedure established by law.\n% ==========\nregistrar:        ua.ukrnames\norganization:     Ukrainian internet names Center LLC\norganization-loc: ТОВ \"Центр інтернет-імен України\"\nurl:              https://www.ukrnames.com\ncity:             Kharkiv\ncountry:          UA\nabuse-email:      abuse@ukrnames.com\nabuse-phone:      +380.577626123\nabuse-postal:     PO box 9331, Kharkiv, 61003, Ukraine\nabuse-postal-loc: а/с 9331, м. Харків, 61003, Україна\nsource:           UAEPP\n\n% Registrant:\n% ===========\nperson:           Yurii Gadzhiy\norganization:     AT \"Zhitomirskie lasoschi\"\ne-mail:           it@zt-ls.com\naddress:          Pokrovskaya,  67\naddress:          Zhitomirskaya\naddress:          Zhitomir\npostal-code:      10003\ncountry:          UA\nphone:            +380.674123477\nmnt-by:           ua.ukrnames\nstatus:           ok\nstatus:           linked\ncreated:          2019-01-31 12:30:53+02\nmodified:         2026-08-28 15:01:26+03\nsource:           UAEPP\n\n\n% Administrative Contacts:\n% =======================\nperson:           Yurii Gadzhiy\norganization:     AT \"Zhitomirskie lasoschi\"\ne-mail:           it@zt-ls.com\naddress:          Pokrovskaya,  67\naddress:          Zhitomirskaya\naddress:          Zhitomir\npostal-code:      10003\ncountry:          UA\nphone:            +380.674123477\nmnt-by:           ua.ukrnames\nstatus:           ok\nstatus:           linked\ncreated:          2019-01-31 12:30:54+02\nmodified:         2026-08-28 15:01:32+03\nsource:           UAEPP\n\n\n% Technical Contacts:\n% ===================\nperson:           Yurii Gadzhiy\norganization:     AT \"Zhitomirskie lasoschi\"\ne-mail:           it@zt-ls.com\naddress:          Pokrovskaya,  67\naddress:          Zhitomirskaya\naddress:          Zhitomir\npostal-code:      10003\ncountry:          UA\nphone:            +380.674123477\nmnt-by:           ua.ukrnames\nstatus:           ok\nstatus:           linked\ncreated:          2019-01-31 12:30:55+02\nmodified:         2026-08-28 15:01:38+03\nsource:           UAEPP\n\n\n\n% Query time:     2 msec\n\n",
+ "wayback": {
+  "first": "20041208163035",
+  "last": "20261012060249",
+  "total": 3210,
+  "years": {
+   "2004": 1,
+   "2005": 8,
+   "2014": 2,
+   "2016": 2,
+   "2019": 16,
+   "2020": 16,
+   "2021": 13,
+   "2022": 3078,
+   "2023": 5,
+   "2024": 25,
+   "2025": 25,
+   "2026": 19
+  },
+  "samples": [
+   "20041208163035",
+   "20220313154915",
+   "20261012060249"
+  ]
+ },
+ "ip": "138.201.254.165",
+ "ip_www": "138.201.254.165",
+ "psi_mobile": null,
+ "psi_desktop": null,
+ "w3c_html": {
+  "https://zl.com.ua/": {
+   "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  "https://zl.com.ua/catalog/": {
+   "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  "https://zl.com.ua/company/": {
+   "error": "Expecting value: line 1 column 1 (char 0)"
+  }
+ },
+ "w3c_css": {
+  "error": "Expecting value: line 1 column 1 (char 0)"
+ },
+ "coverage": [
+  [
+   "https://zl.net.ua/bitrix/js/imopenlines/widget/styles.min.css?r=1769152967-44",
+   644062,
+   21500,
+   96.7
+  ],
+  [
+   "https://zl.com.ua/local/templates/aspro_max/template_styles.css?1760391782486021",
+   486019,
+   22071,
+   95.5
+  ],
+  [
+   "https://zl.com.ua/local/templates/aspro_max/css/media.css?1760391782198346",
+   198346,
+   1140,
+   99.4
+  ],
+  [
+   "https://zl.com.ua/local/templates/aspro_max/css/styles.css?1760391782196201",
+   196201,
+   5249,
+   97.3
+  ],
+  [
+   "https://zl.com.ua/local/templates/aspro_max/vendor/css/bootstrap.css?1760391782114216",
+   114216,
+   6100,
+   94.7
+  ],
+  [
+   "https://zl.com.ua/local/templates/aspro_max/css/menu.css?176039178287397",
+   87397,
+   10146,
+   88.4
+  ],
+  [
+   "(inline <style>)",
+   71849,
+   0,
+   100.0
+  ],
+  [
+   "https://zl.com.ua/bitrix/js/intranet/intranet-common.css?176039180866709",
+   66709,
+   0,
+   100.0
+  ],
+  [
+   "https://zl.com.ua/local/templates/aspro_max/themes/custom_s2/theme.css?179306650454991",
+   54991,
+   720,
+   98.7
+  ],
+  [
+   "https://zl.com.ua/local/templates/aspro_max/css/footer.css?176039178236759",
+   36759,
+   7339,
+   80.0
+  ],
+  [
+   "https://zl.com.ua/local/templates/aspro_max/css/header.css?176039178231688",
+   31688,
+   4658,
+   85.3
+  ],
+  [
+   "https://zl.com.ua/local/templates/aspro_max/css/main_slider.min.css?176039178227585",
+   27585,
+   4634,
+   83.2
+  ],
+  [
+   "(inline <style>)",
+   26533,
+   5859,
+   77.9
+  ],
+  [
+   "https://zl.com.ua/local/templates/aspro_max/css/print.css?176039178223580",
+   23580,
+   0,
+   100.0
+  ],
+  [
+   "https://zl.com.ua/local/templates/aspro_max/css/blocks/blocks.css?176039178222009",
+   22009,
+   292,
+   98.7
+  ],
+  [
+   "https://zl.com.ua/local/templates/aspro_max/styles.css?176039178220571",
+   20571,
+   4006,
+   80.5
+  ],
+  [
+   "https://zl.com.ua/local/templates/aspro_max/components/bitrix/news.detail/front_company/style.css?176039178315759",
+   15759,
+   2073,
+   86.8
+  ],
+  [
+   "https://zl.com.ua/local/templates/aspro_max/vendor/css/carousel/swiper/swiper-bundle.min.css?176039178213871",
+   13871,
+   2459,
+   82.3
+  ],
+  [
+   "https://zl.com.ua/local/templates/aspro_max/css/header_fixed.css?176039178212971",
+   12971,
+   2185,
+   83.2
+  ],
+  [
+   "https://zl.com.ua/local/templates/aspro_max/css/jquery.fancybox.min.css?176039178212936",
+   12936,
+   0,
+   100.0
+  ],
+  [
+   "https://zl.com.ua/local/templates/aspro_max/css/stores.css?176039178210775",
+   10775,
+   0,
+   100.0
+  ],
+  [
+   "https://zl.com.ua/local/templates/aspro_max/css/yandex_map.css?17603917827688",
+   7688,
+   0,
+   100.0
+  ],
+  [
+   "https://zl.com.ua/local/templates/aspro_max/css/fonts/montserrat/css/montserrat.min.css?17603917825716",
+   5716,
+   0,
+   100.0
+  ],
+  [
+   "(inline <style>)",
+   4939,
+   0,
+   100.0
+  ],
+  [
+   "https://zl.com.ua/local/templates/aspro_max/css/animation/animation_ext.css?17603917824934",
+   4934,
+   0,
+   100.0
+  ],
+  [
+   "https://zl.com.ua/local/templates/aspro_max/css/blocks/line-block.min.css?17603917824730",
+   4730,
+   0,
+   100.0
+  ],
+  [
+   "https://zl.com.ua/local/templates/aspro_max/css/widths/width-3.css?17603917824153",
+   4153,
+   127,
+   96.9
+  ],
+  [
+   "https://zl.com.ua/bitrix/css/aspro.max/notice.css?17603918193623",
+   3623,
+   0,
+   100.0
+  ],
+  [
+   "https://zl.com.ua/local/templates/aspro_max/css/colored.css?17603917823527",
+   3527,
+   838,
+   76.2
+  ],
+  [
+   "(inline <style>)",
+   3322,
+   0,
+   100.0
+  ],
+  [
+   "https://zl.com.ua/local/templates/aspro_max/components/aspro/com.banners.max/top_big_banner_3_3/style.css?17603917832979",
+   2979,
+   63,
+   97.9
+  ],
+  [
+   "https://zl.com.ua/local/templates/aspro_max/components/aspro/wrapper.block.max/front_sections_only/style.css?17603917832696",
+   2696,
+   0,
+   100.0
+  ],
+  [
+   "https://zl.com.ua/local/templates/aspro_max/css/blocks/dark-light-theme.css?17603917822648",
+   2648,
+   2250,
+   15.0
+  ],
+  [
+   "(inline <style>)",
+   2396,
+   0,
+   100.0
+  ],
+  [
+   "https://zl.com.ua/local/templates/aspro_max/css/custom.css?17603917822097",
+   2097,
+   1048,
+   50.0
+  ],
+  [
+   "https://zl.com.ua/local/templates/aspro_max/css/slider.swiper.min.css?17603917821924",
+   1924,
+   1682,
+   12.6
+  ],
+  [
+   "https://zl.com.ua/local/templates/aspro_max/css/mega_menu.css?17603917821778",
+   1778,
+   1168,
+   34.3
+  ],
+  [
+   "https://zl.com.ua/local/templates/aspro_max/components/bitrix/search.title/corp/style.css?17603917831716",
+   1716,
+   0,
+   100.0
+  ],
+  [
+   "https://zl.com.ua/local/components/wisesolutions/language.dropdown/templates/.default/style.css?17603917841529",
+   1529,
+   1081,
+   29.3
+  ],
+  [
+   "https://zl.com.ua/local/templates/aspro_max/css/round-elements.css?17603917821503",
+   1503,
+   113,
+   92.5
+  ],
+  [
+   "https://zl.com.ua/local/templates/aspro_max/css/fonts/font-10.css?17603917821097",
+   1097,
+   264,
+   75.9
+  ],
+  [
+   "(inline <style>)",
+   1067,
+   153,
+   85.7
+  ],
+  [
+   "https://zl.com.ua/local/templates/aspro_max/vendor/css/ripple.css?1760391782854",
+   854,
+   0,
+   100.0
+  ],
+  [
+   "https://zl.com.ua/local/templates/aspro_max/css/h1-medium.css?1760391782464",
+   464,
+   462,
+   0.4
+  ],
+  [
+   "https://zl.com.ua/local/templates/aspro_max/ajax/ajax.css?1760391782326",
+   326,
+   0,
+   100.0
+  ],
+  [
+   "https://zl.com.ua/local/templates/aspro_max/css/blocks/common.blocks/counter-state/counter-state.css?1760391782320",
+   320,
+   0,
+   100.0
+  ],
+  [
+   "https://zl.com.ua/",
+   231,
+   152,
+   34.2
+  ],
+  [
+   "https://zl.com.ua/",
+   231,
+   0,
+   100.0
+  ],
+  [
+   "https://zl.com.ua/local/templates/aspro_max/components/bitrix/menu/top/style.css?1760391783204",
+   204,
+   0,
+   100.0
+  ]
+ ]
+}

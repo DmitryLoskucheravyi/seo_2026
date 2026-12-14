@@ -1,0 +1,80 @@
+{
+ "probe_text": "$ GET http://nerj-bud.com.ua/\n  http://nerj-bud.com.ua/ [301] → https://nerj-bud.com.ua/ [200]\n  size=518B title=— canonical=—\n$ GET http://www.nerj-bud.com.ua/\n  http://www.nerj-bud.com.ua/ [301] → https://www.nerj-bud.com.ua/ [301] → https://nerj-bud.com.ua/ [200]\n  size=518B title=— canonical=—\n$ GET https://nerj-bud.com.ua/\n  https://nerj-bud.com.ua/ [200]\n  size=518B title=— canonical=—\n$ GET https://www.nerj-bud.com.ua/\n  https://www.nerj-bud.com.ua/ [301] → https://nerj-bud.com.ua/ [200]\n  size=518B title=— canonical=—\n$ GET https://nerj-bud.com.ua/index.php\n  https://nerj-bud.com.ua/index.php [301] → http://nerj-bud.com.ua/ [301] → https://nerj-bud.com.ua/ [200]\n  size=518B title=— canonical=—\n$ GET https://nerj-bud.com.ua/index.html\n  https://nerj-bud.com.ua/index.html [404]\n  size=18836B title=Помилка 404 canonical=—\n$ GET https://nerj-bud.com.ua/home\n  https://nerj-bud.com.ua/home [404]\n  size=18836B title=Помилка 404 canonical=—\n$ GET https://nerj-bud.com.ua/test-page-404-qwerty\n  https://nerj-bud.com.ua/test-page-404-qwerty [404]\n  size=18836B title=Помилка 404 canonical=—",
+ "probe_rows": [
+  [
+   "http://nerj-bud.com.ua/",
+   "301 → 200",
+   "https://nerj-bud.com.ua/",
+   1,
+   "size=518B title=— canonical=—"
+  ],
+  [
+   "http://www.nerj-bud.com.ua/",
+   "301 → 301 → 200",
+   "https://nerj-bud.com.ua/",
+   2,
+   "size=518B title=— canonical=—"
+  ],
+  [
+   "https://nerj-bud.com.ua/",
+   "200",
+   "https://nerj-bud.com.ua/",
+   0,
+   "size=518B title=— canonical=—"
+  ],
+  [
+   "https://www.nerj-bud.com.ua/",
+   "301 → 200",
+   "https://nerj-bud.com.ua/",
+   1,
+   "size=518B title=— canonical=—"
+  ],
+  [
+   "https://nerj-bud.com.ua/index.php",
+   "301 → 301 → 200",
+   "https://nerj-bud.com.ua/",
+   2,
+   "size=518B title=— canonical=—"
+  ],
+  [
+   "https://nerj-bud.com.ua/index.html",
+   "404",
+   "https://nerj-bud.com.ua/index.html",
+   0,
+   "size=18836B title=Помилка 404 canonical=—"
+  ],
+  [
+   "https://nerj-bud.com.ua/home",
+   "404",
+   "https://nerj-bud.com.ua/home",
+   0,
+   "size=18836B title=Помилка 404 canonical=—"
+  ],
+  [
+   "https://nerj-bud.com.ua/test-page-404-qwerty",
+   "404",
+   "https://nerj-bud.com.ua/test-page-404-qwerty",
+   0,
+   "size=18836B title=Помилка 404 canonical=—"
+  ]
+ ],
+ "whois": "% Request from 178.251.106.29\n% This is the Ukrainian Whois query server #T.\n% The Whois is subject to Terms of use\n% See https://hostmaster.ua/services/\n%\n% IN THE PROCESS OF DELEGATION OF A DOMAIN NAME,\n% THE REGISTRANT IS AN ENTITY WHO USES AND MANAGES A CERTAIN DOMAIN NAME,\n% AND THE REGISTRAR IS A BUSINESS ENTITY THAT PROVIDES THE REGISTRANT\n% WITH THE SERVICES NECESSARY FOR THE TECHNICAL MAINTENANCE OF THE REGISTRATION AND OPERATION OF THE DOMAIN NAME.\n% FOR INFORMATION ABOUT THE REGISTRANT OF THE DOMAIN NAME, YOU SHOULD CONTACT THE REGISTRAR.\n\ndomain:           nerj-bud.com.ua\ndom-public:       NO\nmnt-by:           ua.ukraine\nnserver:          d.ns.gold\nnserver:          e.ns.gold\nnserver:          f.ns.gold\nstatus:           ok\ncreated:          2024-11-18 21:37:03+02\nmodified:         2026-10-18 13:04:03+03\nexpires:          2027-11-18 21:37:03+02\nsource:           UAEPP\n\n% Registrar:\n%\n% The following disclaimer was provided by the domain name registrar\n% ==========\n% Надана інформація є неповною і може містити помилки, \n% пов'язані з особливостями кешування інформації, \n% несинхронного оновлення реєстрів тощо, тому не є достовірною та\n% надається виключно для ознайомлення. У зв'язку з чим інформація не може бути\n% використана з метою вирішення спорів, конфліктів, визначення майнових та немайнових\n% прав тощо.\n% Єдиним джерелом первинних даних про доменне ім'я є реєстратор (registrar)\n% доменного імені, який може надати необхідну інформацію на запит, у встановленому\n% законом порядку.\n% \n% The provided information is incomplete and may contain errors related to the specificity\n% of information caching mechanisms, asynchronous updating of registries, etc.,\n% herefore it is not reliable and is provided for informational purposes only.\n% In connection with the above, this information can not be used to resolve disputes,\n% conflicts, determine property and non-property rights, etc.\n% The only source of primary data about the domain name is the registrar of the domain name,\n% which can provide the required information upon request, in accordance with the procedure\n% established by law.\n% ==========\nregistrar:        ua.ukraine\norganization:     Hosting Ukraine LLC\norganization-loc: ТОВ \"ХОСТІНГ УКРАЇНА\"\nurl:              https://www.ukraine.com.ua\ncity:             Kyiv\ncountry:          UA\nabuse-url:        https://privacyprotected.net/\nabuse-email:      domain@abuse.team\nabuse-phone:      +380.443927433\nabuse-postal:     PO box 65, Kyiv, 04112, Ukraine\nabuse-postal-loc: а/с 65, м. Київ, 04112, Україна\nsource:           UAEPP\n\n% Registrant:\n% ===========\nperson:           not published\ne-mail:           aa322c558f4ed2e320@privacyprotected.net\naddress:          not published\nmnt-by:           ua.ukraine\nstatus:           ok\nstatus:           linked\ncreated:          2024-11-18 21:37:03+02\nsource:           UAEPP\n\n\n% Administrative Contacts:\n% =======================\nperson:           not published\ne-mail:           aa322c558f4ed2e320@privacyprotected.net\naddress:          not published\nmnt-by:           ua.ukraine\nstatus:           ok\nstatus:           linked\ncreated:          2024-11-18 21:37:03+02\nsource:           UAEPP\n\n\n% Technical Contacts:\n% ===================\nperson:           not published\ne-mail:           aa322c558f4ed2e320@privacyprotected.net\naddress:          not published\nmnt-by:           ua.ukraine\nstatus:           ok\nstatus:           linked\ncreated:          2024-11-18 21:37:03+02\nsource:           UAEPP\n\n\n\n% Query time:     2 msec\n\n",
+ "wayback": {
+  "first": "20241120185609",
+  "last": "20250320195200",
+  "total": 3,
+  "years": {
+   "2024": 1,
+   "2025": 2
+  },
+  "samples": [
+   "20241120185609",
+   "20250120142821",
+   "20250320195200"
+  ]
+ },
+ "ip": "51.83.57.161",
+ "ip_www": "51.77.12.224",
+ "ip_neighbors_text": "32\nTests\n15\nServices\n7\nAnalytics\n4k\nISPs\n187\nVPNs & Proxies\n4\nArticles\nIP\nAPI\nTests\nSpeed test\nAnonymity check\nFile download time\nSize of a downloaded file\nInformation about an IP address or a domain\nWebsite IP\nResponse time of your computer\nContent management system (CMS)\nWebsite hosting\nDistance to a website\nWebsite info\nWebsites on the same IP\nWebsite availability\nIP in spam databases\nEmail check\nYour computer security\nPort check\nCheck a file for viruses\nDomain DNS parameters\nCheck a website for viruses\nCheck for browser updates\nPunycode converter for non latin domains\nServer response\nSearch for a domain name\nDefine IP address by email\nPassword strength\nSSL verification\nDomain age\nDNS checker\nWebsites on the same IP\n\nEver wondered how many and which websites are located on the same server (same IP)? Our service will help you find out.\n\nEnter the IP address in the field below to get a list of websites hosted on it.\n\nWhy do it? Everyone has their own reasons. Some people might wonder if there are any other websites on rambler.ru server and if so, which ones. Some might find their website's loading speed too slow and want to see how many other websites are hosted on the same server.\n\nSo, enter an IP and click \"Search\".\n\nRecords in the database: 429,184,350 ⟡ Last update: Today\n\nIP address or domain:\nCaptcha:\nPlease enter the numbers from the picture or disable CAPTCHA\nContent management system (CMS)\nIP in spam databases\nBar for your website\nSpeedometer for your website\nCheck a website for viruses\nISP\nCustom speed test server\nСorrect GeoIP data\nContact\nTerms of Use\nPrivacy Policy\nLegal Notice\nWithdrawal\nEN\nDE\nUA\nRU\nLight\nDark\nAuto\n© 2006–2026 | «2ip.io». All rights reserved.",
+ "ip_neighbors": []
+}

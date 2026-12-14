@@ -1,0 +1,4000 @@
+{
+ "home": {
+  "title": "fedoriv agency",
+  "desc": "",
+  "lang": "",
+  "heads": [],
+  "fonts": [
+   [
+    "HelveticaWorld, sans-serif",
+    538
+   ],
+   [
+    "",
+    13
+   ]
+  ],
+  "colors": [
+   [
+    "rgb(0, 0, 0)",
+    291
+   ],
+   [
+    "rgb(250, 250, 250)",
+    19
+   ],
+   [
+    "rgb(138, 138, 138)",
+    9
+   ],
+   [
+    "rgb(255, 255, 255)",
+    8
+   ],
+   [
+    "rgb(2, 175, 76)",
+    2
+   ],
+   [
+    "rgb(250, 223, 167)",
+    1
+   ],
+   [
+    "rgb(196, 179, 139)",
+    1
+   ]
+  ],
+  "bgs": [
+   [
+    "rgba(0, 0, 0, 0)",
+    453
+   ],
+   [
+    "rgb(0, 0, 0)",
+    14
+   ],
+   [
+    "rgba(0, 0, 0, 0.1)",
+    14
+   ],
+   [
+    "",
+    13
+   ],
+   [
+    "rgb(255, 255, 255)",
+    12
+   ],
+   [
+    "rgb(234, 234, 234)",
+    11
+   ]
+  ],
+  "sizes": [
+   [
+    "23.7424px",
+    7
+   ],
+   [
+    "35.6144px",
+    6
+   ],
+   [
+    "63.3141px",
+    4
+   ],
+   [
+    "15.8278px",
+    2
+   ]
+  ],
+  "taps": [
+   [
+    "Fedoriv",
+    107,
+    32
+   ],
+   [
+    "Меню",
+    32,
+    14
+   ],
+   [
+    "CX",
+    21,
+    23
+   ],
+   [
+    "Бренд стратегія",
+    117,
+    23
+   ],
+   [
+    "Неймінг",
+    59,
+    23
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    337,
+    444
+   ],
+   [
+    "Бренд-стратегія",
+    119,
+    23
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    337,
+    424
+   ],
+   [
+    "Бренд стратегія",
+    117,
+    23
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "Бренд-менеджемент",
+    154,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    337,
+    297
+   ],
+   [
+    "Бренд стратегія",
+    117,
+    23
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    337,
+    277
+   ],
+   [
+    "A",
+    354,
+    123
+   ],
+   [
+    "ЗАМОВИТИ СПРИНТ",
+    203,
+    40
+   ],
+   [
+    "ЗАМОВИТИ МАРАФОН",
+    218,
+    40
+   ],
+   [
+    "ВІДГУКНУТИСЯ",
+    165,
+    40
+   ],
+   [
+    "A",
+    40,
+    40
+   ],
+   [
+    "ПОДАТИСЯ НА ФІНАНСУВАННЯ!",
+    297,
+    40
+   ],
+   [
+    "A",
+    40,
+    40
+   ],
+   [
+    "СТАТИ РЕЗИДЕНТОМ",
+    208,
+    40
+   ],
+   [
+    "ЗВ’ЯЗАТИСЯ З АНДРІЄМ",
+    236,
+    40
+   ],
+   [
+    "ПОДІЛИТИСЯ ІДЕЯМИ",
+    217,
+    40
+   ],
+   [
+    "A",
+    202,
+    54
+   ],
+   [
+    "НАПИСАТИ",
+    129,
+    40
+   ],
+   [
+    "Читати новину",
+    426,
+    255
+   ],
+   [
+    "Читати новину",
+    426,
+    287
+   ],
+   [
+    "Читати новину",
+    426,
+    367
+   ],
+   [
+    "Читати новину",
+    426,
+    362
+   ],
+   [
+    "Читати новину",
+    426,
+    287
+   ],
+   [
+    "Читати новину",
+    426,
+    488
+   ],
+   [
+    "Читати новину",
+    426,
+    309
+   ],
+   [
+    "Читати новину",
+    426,
+    488
+   ],
+   [
+    "Читати новину",
+    426,
+    512
+   ],
+   [
+    "НАДІСЛАТИ РЕЗЮМЕ",
+    211,
+    40
+   ],
+   [
+    "ПІДПИСАТИСЯ",
+    157,
+    40
+   ],
+   [
+    "A",
+    259,
+    54
+   ],
+   [
+    "Читати новину",
+    426,
+    463
+   ],
+   [
+    "контакти",
+    122,
+    35
+   ],
+   [
+    "instagram",
+    133,
+    43
+   ],
+   [
+    "facebook",
+    125,
+    43
+   ],
+   [
+    "linkedin",
+    104,
+    43
+   ],
+   [
+    "youtube",
+    102,
+    43
+   ],
+   [
+    "вгору",
+    91,
+    35
+   ]
+  ],
+  "imgs": [
+   [
+    "https://agency.fedoriv.com/img/header/fdrv_icon_adventure&military.png",
+    "",
+    60,
+    30
+   ],
+   [
+    "",
+    "",
+    0,
+    337
+   ],
+   [
+    "",
+    "",
+    0,
+    475
+   ],
+   [
+    "",
+    "",
+    0,
+    475
+   ],
+   [
+    "",
+    "",
+    0,
+    402
+   ],
+   [
+    "",
+    "",
+    0,
+    402
+   ],
+   [
+    "",
+    "",
+    0,
+    402
+   ],
+   [
+    "",
+    "",
+    0,
+    402
+   ]
+  ],
+  "links": [
+   "https://agency.fedoriv.com/uk/",
+   "https://agency.fedoriv.com/uk/#",
+   "https://agency.fedoriv.com/uk/cases",
+   "https://agency.fedoriv.com/uk/stories",
+   "https://agency.fedoriv.com/uk/education",
+   "https://agency.fedoriv.com/uk/careers",
+   "https://agency.fedoriv.com/uk/newsletter",
+   "https://agency.fedoriv.com/uk/contacts",
+   "https://agency.fedoriv.com/",
+   "https://agency.fedoriv.com/uk/cases/?search=CX",
+   "https://agency.fedoriv.com/uk/cases/?search=%D0%91%D1%80%D0%B5%D0%BD%D0%B4%20%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B5%D0%B3%D1%96%D1%8F",
+   "https://agency.fedoriv.com/uk/cases/?search=%D0%9D%D0%B5%D0%B9%D0%BC%D1%96%D0%BD%D0%B3",
+   "https://agency.fedoriv.com/uk/cases/?search=%D0%94%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD",
+   "https://agency.fedoriv.com/uk/cases/?search=%D0%9A%D0%BE%D0%BC%D1%83%D0%BD%D1%96%D0%BA%D0%B0%D1%86%D1%96%D1%8F",
+   "https://agency.fedoriv.com/cases/diia",
+   "https://agency.fedoriv.com/uk/cases/?search=%D0%91%D1%80%D0%B5%D0%BD%D0%B4-%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B5%D0%B3%D1%96%D1%8F",
+   "https://agency.fedoriv.com/cases/rozetka",
+   "https://agency.fedoriv.com/uk/cases/?search=%D0%91%D1%80%D0%B5%D0%BD%D0%B4-%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D0%BC%D0%B5%D0%BD%D1%82",
+   "https://agency.fedoriv.com/cases/nova-poshta-20-rokiv",
+   "https://agency.fedoriv.com/cases/oschadbank",
+   "https://agency.fedoriv.com/cases",
+   "https://fedoriv.peopleforce.io/careers/44355",
+   "https://files.vesna.capital/form.html",
+   "https://kooperativ.cc/",
+   "https://agency.fedoriv.com/uk/news/procredit_bank_depoziti",
+   "https://agency.fedoriv.com/uk/news/novapost",
+   "https://agency.fedoriv.com/uk/news/procredit_bank_b2b",
+   "https://agency.fedoriv.com/uk/news/allo",
+   "https://agency.fedoriv.com/uk/news/procredit_bank",
+   "https://agency.fedoriv.com/uk/news/hypernormal_fedoriv",
+   "https://agency.fedoriv.com/uk/news/novaposhta_tomorrow",
+   "https://agency.fedoriv.com/uk/news/diia-awarded",
+   "https://agency.fedoriv.com/uk/news/getting_fedoriv_ogotskyi",
+   "https://fedoriv.peopleforce.io/careers",
+   "https://agency.fedoriv.com/newsletter",
+   "https://agency.fedoriv.com/uk/news/2024_recap",
+   "https://www.instagram.com/fedoriv.agency/",
+   "https://www.facebook.com/fedoriv.agency",
+   "https://www.linkedin.com/company/fedoriv/",
+   "https://www.youtube.com/channel/UCReZZh9ItkbyMQroXECvqBw"
+  ],
+  "hscroll": false,
+  "h": 10872,
+  "breadcrumbs": false
+ },
+ "case_links": [
+  "https://agency.fedoriv.com/uk/cases/?search=CX",
+  "https://agency.fedoriv.com/uk/cases/?search=%D0%91%D1%80%D0%B5%D0%BD%D0%B4%20%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B5%D0%B3%D1%96%D1%8F",
+  "https://agency.fedoriv.com/uk/cases/?search=%D0%9D%D0%B5%D0%B9%D0%BC%D1%96%D0%BD%D0%B3",
+  "https://agency.fedoriv.com/uk/cases/?search=%D0%94%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD",
+  "https://agency.fedoriv.com/uk/cases/?search=%D0%9A%D0%BE%D0%BC%D1%83%D0%BD%D1%96%D0%BA%D0%B0%D1%86%D1%96%D1%8F",
+  "https://agency.fedoriv.com/uk/cases/?search=%D0%91%D1%80%D0%B5%D0%BD%D0%B4-%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B5%D0%B3%D1%96%D1%8F",
+  "https://agency.fedoriv.com/uk/cases/?search=%D0%91%D1%80%D0%B5%D0%BD%D0%B4-%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D0%BC%D0%B5%D0%BD%D1%82"
+ ],
+ "axe": [
+  [
+   "color-contrast",
+   "serious",
+   1,
+   [
+    "Fix any of the following:\n  Element has insufficient color contrast of 3.45 (foreground color: #8a8a8a, background color: #ffffff, font size: 15.0pt (20px), font weight: normal). Expected contrast rat"
+   ]
+  ],
+  [
+   "html-has-lang",
+   "serious",
+   1,
+   [
+    "Fix any of the following:\n  The <html> element does not have a lang attribute"
+   ]
+  ],
+  [
+   "image-alt",
+   "critical",
+   1,
+   [
+    "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist o"
+   ]
+  ],
+  [
+   "link-name",
+   "serious",
+   5,
+   [
+    "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute d",
+    "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute d",
+    "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute d"
+   ]
+  ]
+ ],
+ "cases": {
+  "title": "портфоліо | fedoriv agency",
+  "desc": "",
+  "lang": "",
+  "heads": [],
+  "fonts": [
+   [
+    "HelveticaWorld, sans-serif",
+    937
+   ],
+   [
+    "",
+    45
+   ]
+  ],
+  "colors": [
+   [
+    "rgb(255, 255, 255)",
+    354
+   ],
+   [
+    "rgb(250, 250, 250)",
+    242
+   ],
+   [
+    "rgb(138, 138, 138)",
+    10
+   ],
+   [
+    "rgb(0, 0, 0)",
+    6
+   ]
+  ],
+  "bgs": [
+   [
+    "rgba(0, 0, 0, 0)",
+    793
+   ],
+   [
+    "rgb(0, 0, 0)",
+    140
+   ],
+   [
+    "",
+    45
+   ],
+   [
+    "rgb(255, 255, 255)",
+    3
+   ],
+   [
+    "rgba(255, 255, 255, 0.3)",
+    1
+   ]
+  ],
+  "sizes": [
+   [
+    "15.8278px",
+    1
+   ]
+  ],
+  "taps": [
+   [
+    "Fedoriv",
+    107,
+    32
+   ],
+   [
+    "Меню",
+    32,
+    14
+   ],
+   [
+    "Стратегія",
+    70,
+    23
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "UX\\UI",
+    41,
+    23
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    428
+   ],
+   [
+    "Стратегія",
+    70,
+    23
+   ],
+   [
+    "дизайн",
+    53,
+    23
+   ],
+   [
+    "комунікація",
+    86,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    428
+   ],
+   [
+    "Бренд стратегія",
+    117,
+    23
+   ],
+   [
+    "Неймінг",
+    59,
+    23
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    274
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    284
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    428
+   ],
+   [
+    "Бренд стратегія",
+    117,
+    23
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    237
+   ],
+   [
+    "Бренд стратегія",
+    117,
+    23
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "Веб-сайт",
+    67,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    362
+   ],
+   [
+    "Бренд стратегія",
+    117,
+    23
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "Бренд менеджмент",
+    144,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    285
+   ],
+   [
+    "Стратегія",
+    70,
+    23
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    279
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "Неймінг",
+    59,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    87
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "Стратегія",
+    70,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    237
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    237
+   ],
+   [
+    "Бренд стратегія",
+    117,
+    23
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    428
+   ],
+   [
+    "Бренд стратегія",
+    117,
+    23
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    279
+   ],
+   [
+    "CX",
+    21,
+    23
+   ],
+   [
+    "Бренд стратегія",
+    117,
+    23
+   ],
+   [
+    "Неймінг",
+    59,
+    23
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    448
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    237
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    237
+   ],
+   [
+    "Recap",
+    46,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    456
+   ],
+   [
+    "Неймінг",
+    59,
+    23
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    513
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    428
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "Неймінг",
+    59,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    428
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    428
+   ],
+   [
+    "Бренд стратегія",
+    117,
+    23
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "Бренд менеджмент",
+    144,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    257
+   ],
+   [
+    "Бренд стратегія",
+    117,
+    23
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "Бренд менеджмент",
+    144,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    257
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    343
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "Стратегія",
+    70,
+    23
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    279
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "Неймінг",
+    59,
+    23
+   ],
+   [
+    "Бренд стратегія",
+    273,
+    43
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    257
+   ],
+   [
+    "Бренд стратегія",
+    117,
+    23
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    87
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "Неймінг",
+    59,
+    23
+   ],
+   [
+    "Стратегія",
+    70,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    87
+   ],
+   [
+    "Бренд стратегія",
+    117,
+    23
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    317
+   ],
+   [
+    "Бренд стратегія",
+    117,
+    23
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    323
+   ],
+   [
+    "HR-стратегія",
+    95,
+    23
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    279
+   ],
+   [
+    "Бренд стратегія",
+    117,
+    23
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    237
+   ],
+   [
+    "Контент",
+    61,
+    23
+   ],
+   [
+    "SMM",
+    37,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    87
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    483
+   ],
+   [
+    "Бренд стратегія",
+    117,
+    23
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    443
+   ],
+   [
+    "Бренд стратегія",
+    117,
+    23
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "Неймінг",
+    59,
+    23
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    448
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    456
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    337
+   ],
+   [
+    "Стратегія",
+    70,
+    23
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    237
+   ],
+   [
+    "CX",
+    21,
+    23
+   ],
+   [
+    "Бренд стратегія",
+    117,
+    23
+   ],
+   [
+    "Неймінг",
+    59,
+    23
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    448
+   ],
+   [
+    "Концепція нового продукту",
+    200,
+    23
+   ],
+   [
+    "СХ",
+    21,
+    23
+   ],
+   [
+    "Бренд стратегія",
+    284,
+    43
+   ],
+   [
+    "Неймінг",
+    59,
+    23
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    362
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "Неймінг",
+    59,
+    23
+   ],
+   [
+    "Стратегія",
+    70,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    237
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "Стратегія",
+    70,
+    23
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    237
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "Неймінг",
+    59,
+    23
+   ],
+   [
+    "Стратегія",
+    70,
+    23
+   ],
+   [
+    "Паковання",
+    80,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    87
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    428
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    343
+   ],
+   [
+    "Бренд стратегія",
+    117,
+    23
+   ],
+   [
+    "Неймінг",
+    59,
+    23
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    267
+   ],
+   [
+    "Бренд стратегія",
+    117,
+    23
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    87
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    265
+   ],
+   [
+    "Бренд стратегія",
+    117,
+    23
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    87
+   ],
+   [
+    "Стратегія",
+    70,
+    23
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    279
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    274
+   ],
+   [
+    "Бренд стратегія",
+    117,
+    23
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    256
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    381
+   ],
+   [
+    "Стратегічна сесія",
+    128,
+    23
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    237
+   ],
+   [
+    "CX",
+    21,
+    23
+   ],
+   [
+    "Бренд стратегія",
+    117,
+    23
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    513
+   ],
+   [
+    "Бренд стратегія",
+    117,
+    23
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "Бренд менеджмент",
+    235,
+    43
+   ],
+   [
+    "UX/UI",
+    41,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    337
+   ],
+   [
+    "Стратегія",
+    70,
+    23
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    237
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "Стратегія",
+    70,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    237
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    87
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "Неймінг",
+    59,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    237
+   ],
+   [
+    "Бренд стратегія",
+    117,
+    23
+   ],
+   [
+    "Неймінг",
+    59,
+    23
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    327
+   ],
+   [
+    "Бренд стратегія",
+    117,
+    23
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    507
+   ],
+   [
+    "Бренд стратегія",
+    117,
+    23
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "Бренд менеджмент",
+    144,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    362
+   ],
+   [
+    "Бренд стратегія",
+    117,
+    23
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    237
+   ],
+   [
+    "Бренд стратегія",
+    117,
+    23
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "Комунікація",
+    89,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    237
+   ],
+   [
+    "Дизайн",
+    55,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    341,
+    264
+   ],
+   [
+    "контакти",
+    122,
+    35
+   ],
+   [
+    "instagram",
+    133,
+    43
+   ],
+   [
+    "facebook",
+    125,
+    43
+   ],
+   [
+    "linkedin",
+    104,
+    43
+   ],
+   [
+    "youtube",
+    102,
+    43
+   ],
+   [
+    "вгору",
+    91,
+    35
+   ]
+  ],
+  "imgs": [
+   [
+    "https://agency.fedoriv.com/img/header/fdrv_icon_emotion_pilot.png",
+    "",
+    60,
+    30
+   ],
+   [
+    "https://agency.fedoriv.com/uploads/cases/Bodo/Frame%209.png?_t=1732302515",
+    "",
+    1080,
+    341
+   ],
+   [
+    "",
+    "",
+    0,
+    341
+   ],
+   [
+    "",
+    "",
+    0,
+    341
+   ],
+   [
+    "",
+    "",
+    0,
+    341
+   ],
+   [
+    "",
+    "",
+    0,
+    341
+   ],
+   [
+    "",
+    "",
+    0,
+    341
+   ],
+   [
+    "",
+    "",
+    0,
+    341
+   ],
+   [
+    "",
+    "",
+    0,
+    341
+   ],
+   [
+    "",
+    "",
+    0,
+    341
+   ],
+   [
+    "",
+    "",
+    0,
+    341
+   ],
+   [
+    "",
+    "",
+    0,
+    341
+   ],
+   [
+    "",
+    "",
+    0,
+    341
+   ],
+   [
+    "",
+    "",
+    0,
+    341
+   ],
+   [
+    "https://agency.fedoriv.com/uploads/cases/TGPC/cover%20tgpc.png?_t=1731331794",
+    "",
+    1790,
+    341
+   ],
+   [
+    "",
+    "",
+    0,
+    341
+   ],
+   [
+    "",
+    "",
+    0,
+    341
+   ],
+   [
+    "",
+    "",
+    0,
+    341
+   ],
+   [
+    "",
+    "",
+    0,
+    341
+   ],
+   [
+    "https://agency.fedoriv.com/uploads/cases/3Bear/Slide%2016_9%20-%2014.png?_t=1732304384",
+    "",
+    1920,
+    341
+   ],
+   [
+    "https://agency.fedoriv.com/uploads/cases/Valesto/valesto%20cover.png?_t=1729868387",
+    "",
+    1550,
+    341
+   ],
+   [
+    "",
+    "",
+    0,
+    341
+   ],
+   [
+    "",
+    "",
+    0,
+    341
+   ],
+   [
+    "",
+    "",
+    0,
+    341
+   ]
+  ],
+  "links": [
+   "https://agency.fedoriv.com/uk/",
+   "https://agency.fedoriv.com/uk/cases#",
+   "https://agency.fedoriv.com/uk/cases",
+   "https://agency.fedoriv.com/uk/stories",
+   "https://agency.fedoriv.com/uk/education",
+   "https://agency.fedoriv.com/uk/careers",
+   "https://agency.fedoriv.com/uk/newsletter",
+   "https://agency.fedoriv.com/uk/contacts",
+   "https://agency.fedoriv.com/cases",
+   "https://agency.fedoriv.com/uk/cases/?search=%D0%A1%D1%82%D1%80%D0%B0%D1%82%D0%B5%D0%B3%D1%96%D1%8F",
+   "https://agency.fedoriv.com/uk/cases/?search=%D0%94%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD",
+   "https://agency.fedoriv.com/uk/cases/?search=UX\\UI",
+   "https://agency.fedoriv.com/uk/cases/?search=%D0%9A%D0%BE%D0%BC%D1%83%D0%BD%D1%96%D0%BA%D0%B0%D1%86%D1%96%D1%8F",
+   "https://agency.fedoriv.com/uk/cases/jome",
+   "https://agency.fedoriv.com/uk/cases/?search=%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD",
+   "https://agency.fedoriv.com/uk/cases/?search=%D0%BA%D0%BE%D0%BC%D1%83%D0%BD%D1%96%D0%BA%D0%B0%D1%86%D1%96%D1%8F",
+   "https://agency.fedoriv.com/uk/cases/bodo",
+   "https://agency.fedoriv.com/uk/cases/?search=%D0%91%D1%80%D0%B5%D0%BD%D0%B4%20%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B5%D0%B3%D1%96%D1%8F",
+   "https://agency.fedoriv.com/uk/cases/?search=%D0%9D%D0%B5%D0%B9%D0%BC%D1%96%D0%BD%D0%B3",
+   "https://agency.fedoriv.com/uk/cases/glue",
+   "https://agency.fedoriv.com/uk/cases/rollini",
+   "https://agency.fedoriv.com/uk/cases/ukravit",
+   "https://agency.fedoriv.com/uk/cases/kse",
+   "https://agency.fedoriv.com/uk/cases/?search=%D0%92%D0%B5%D0%B1-%D1%81%D0%B0%D0%B9%D1%82",
+   "https://agency.fedoriv.com/uk/cases/diia-city",
+   "https://agency.fedoriv.com/uk/cases/?search=%D0%91%D1%80%D0%B5%D0%BD%D0%B4%20%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%BC%D0%B5%D0%BD%D1%82",
+   "https://agency.fedoriv.com/uk/cases/wog-vsyudi-de-lyudi",
+   "https://agency.fedoriv.com/uk/cases/agrosem",
+   "https://agency.fedoriv.com/uk/cases/ovo",
+   "https://agency.fedoriv.com/uk/cases/vinnytsiacity",
+   "https://agency.fedoriv.com/uk/cases/olx_uz",
+   "https://agency.fedoriv.com/uk/cases/foxtrot",
+   "https://agency.fedoriv.com/uk/cases/oschadbank",
+   "https://agency.fedoriv.com/uk/cases/?search=CX",
+   "https://agency.fedoriv.com/uk/cases/inventor",
+   "https://agency.fedoriv.com/uk/cases/crello",
+   "https://agency.fedoriv.com/uk/cases/olx-karaoke",
+   "https://agency.fedoriv.com/uk/cases/?search=Recap",
+   "https://agency.fedoriv.com/uk/cases/2024_recap",
+   "https://agency.fedoriv.com/uk/cases/Krevni",
+   "https://agency.fedoriv.com/uk/cases/teren",
+   "https://agency.fedoriv.com/uk/cases/solovey",
+   "https://agency.fedoriv.com/uk/cases/btu_visual_id",
+   "https://agency.fedoriv.com/uk/cases/nova-poshta-20-rokiv",
+   "https://agency.fedoriv.com/uk/cases/rozetka",
+   "https://agency.fedoriv.com/uk/cases/olx-kazakhstan",
+   "https://agency.fedoriv.com/uk/cases/tai_bank",
+   "https://agency.fedoriv.com/uk/cases/budynok_igrashok",
+   "https://agency.fedoriv.com/uk/cases/antoshka",
+   "https://agency.fedoriv.com/uk/cases/egersund_seafood",
+   "https://agency.fedoriv.com/uk/cases/pine-water",
+   "https://agency.fedoriv.com/uk/cases/atlas-weekend",
+   "https://agency.fedoriv.com/uk/cases/?search=HR-%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B5%D0%B3%D1%96%D1%8F",
+   "https://agency.fedoriv.com/uk/cases/logity",
+   "https://agency.fedoriv.com/uk/cases/favorit-sport",
+   "https://agency.fedoriv.com/uk/cases/?search=%D0%9A%D0%BE%D0%BD%D1%82%D0%B5%D0%BD%D1%82",
+   "https://agency.fedoriv.com/uk/cases/?search=SMM",
+   "https://agency.fedoriv.com/uk/cases/rodynna-kovbaska",
+   "https://agency.fedoriv.com/uk/cases/nova-poshta-new-app",
+   "https://agency.fedoriv.com/uk/cases/the%20good%20plastic%20company",
+   "https://agency.fedoriv.com/uk/cases/epikur",
+   "https://agency.fedoriv.com/uk/cases/khartiia",
+   "https://agency.fedoriv.com/uk/cases/rozetka_alyona",
+   "https://agency.fedoriv.com/uk/cases/mobywatel",
+   "https://agency.fedoriv.com/uk/cases/diia",
+   "https://agency.fedoriv.com/uk/cases/?search=%D0%9A%D0%BE%D0%BD%D1%86%D0%B5%D0%BF%D1%86%D1%96%D1%8F%20%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82%D1%83",
+   "https://agency.fedoriv.com/uk/cases/?search=%D0%A1%D0%A5",
+   "https://agency.fedoriv.com/uk/cases/dobrozem",
+   "https://agency.fedoriv.com/uk/cases/a2bdirect",
+   "https://agency.fedoriv.com/uk/cases/agromat",
+   "https://agency.fedoriv.com/uk/cases/?search=%D0%9F%D0%B0%D0%BA%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F",
+   "https://agency.fedoriv.com/uk/cases/rezult",
+   "https://agency.fedoriv.com/uk/cases/kyiv-zoo",
+   "https://agency.fedoriv.com/uk/cases/crate-club",
+   "https://agency.fedoriv.com/uk/cases/2085",
+   "https://agency.fedoriv.com/uk/cases/ictv",
+   "https://agency.fedoriv.com/uk/cases/state-board-guard-services",
+   "https://agency.fedoriv.com/uk/cases/multiplex",
+   "https://agency.fedoriv.com/uk/cases/3Bears",
+   "https://agency.fedoriv.com/uk/cases/valesto",
+   "https://agency.fedoriv.com/uk/cases/concertua",
+   "https://agency.fedoriv.com/uk/cases/business_loans",
+   "https://agency.fedoriv.com/uk/cases/?search=%D0%A1%D1%82%D1%80%D0%B0%D1%82%D0%B5%D0%B3%D1%96%D1%87%D0%BD%D0%B0%20%D1%81%D0%B5%D1%81%D1%96%D1%8F",
+   "https://agency.fedoriv.com/uk/cases/shemax",
+   "https://agency.fedoriv.com/uk/cases/korzinka",
+   "https://agency.fedoriv.com/uk/cases/?search=UX/UI",
+   "https://agency.fedoriv.com/uk/cases/computools",
+   "https://agency.fedoriv.com/uk/cases/ajax",
+   "https://agency.fedoriv.com/uk/cases/dalnoboy",
+   "https://agency.fedoriv.com/uk/cases/bizol",
+   "https://agency.fedoriv.com/uk/cases/gotovo",
+   "https://agency.fedoriv.com/uk/cases/riviera-village",
+   "https://agency.fedoriv.com/uk/cases/morshynska",
+   "https://agency.fedoriv.com/uk/cases/ukrnafta",
+   "https://agency.fedoriv.com/uk/cases/a-bank",
+   "https://agency.fedoriv.com/uk/cases/koblevo",
+   "https://agency.fedoriv.com/uk/cases/dostavka-majbutnogo-z-turbotoyu-pro-tradiciyi",
+   "https://www.instagram.com/fedoriv.agency/",
+   "https://www.facebook.com/fedoriv.agency",
+   "https://www.linkedin.com/company/fedoriv/",
+   "https://www.youtube.com/channel/UCReZZh9ItkbyMQroXECvqBw"
+  ],
+  "hscroll": false,
+  "h": 5594,
+  "breadcrumbs": false
+ },
+ "stories": {
+  "title": "fedoriv agency",
+  "desc": "",
+  "lang": "",
+  "heads": [],
+  "fonts": [
+   [
+    "HelveticaWorld, sans-serif",
+    99
+   ]
+  ],
+  "colors": [
+   [
+    "rgb(0, 0, 0)",
+    29
+   ],
+   [
+    "rgb(138, 138, 138)",
+    9
+   ],
+   [
+    "rgb(255, 255, 255)",
+    4
+   ]
+  ],
+  "bgs": [
+   [
+    "rgba(0, 0, 0, 0)",
+    86
+   ],
+   [
+    "rgb(255, 255, 255)",
+    5
+   ],
+   [
+    "rgb(234, 234, 234)",
+    3
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "rgb(242, 242, 242)",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0.3)",
+    1
+   ]
+  ],
+  "sizes": [],
+  "taps": [
+   [
+    "Fedoriv",
+    107,
+    32
+   ],
+   [
+    "Меню",
+    32,
+    14
+   ],
+   [
+    "Читати новину",
+    426,
+    489
+   ],
+   [
+    "Читати новину",
+    426,
+    488
+   ],
+   [
+    "Читати новину",
+    426,
+    512
+   ],
+   [
+    "контакти",
+    122,
+    35
+   ],
+   [
+    "instagram",
+    133,
+    43
+   ],
+   [
+    "facebook",
+    125,
+    43
+   ],
+   [
+    "linkedin",
+    104,
+    43
+   ],
+   [
+    "youtube",
+    102,
+    43
+   ],
+   [
+    "вгору",
+    91,
+    35
+   ]
+  ],
+  "imgs": [
+   [
+    "https://agency.fedoriv.com/img/header/fdrv_icon_medical.png",
+    "",
+    60,
+    30
+   ],
+   [
+    "https://agency.fedoriv.com/uploads/news/Agency/koliada.png?_t=1730722458",
+    "",
+    769,
+    402
+   ],
+   [
+    "https://agency.fedoriv.com/uploads/news/cover%201.png?_t=1727704763",
+    "",
+    800,
+    402
+   ],
+   [
+    "https://agency.fedoriv.com/uploads/news/cover_O.png",
+    "",
+    710,
+    402
+   ]
+  ],
+  "links": [
+   "https://agency.fedoriv.com/uk/",
+   "https://agency.fedoriv.com/uk/stories#",
+   "https://agency.fedoriv.com/uk/cases",
+   "https://agency.fedoriv.com/uk/stories",
+   "https://agency.fedoriv.com/uk/education",
+   "https://agency.fedoriv.com/uk/careers",
+   "https://agency.fedoriv.com/uk/newsletter",
+   "https://agency.fedoriv.com/uk/contacts",
+   "https://agency.fedoriv.com/stories",
+   "https://agency.fedoriv.com/uk/news/getting_fedoriv_koliada",
+   "https://agency.fedoriv.com/uk/news/getting_fedoriv_latanskyi",
+   "https://agency.fedoriv.com/uk/news/getting_fedoriv_ogotskyi",
+   "https://www.instagram.com/fedoriv.agency/",
+   "https://www.facebook.com/fedoriv.agency",
+   "https://www.linkedin.com/company/fedoriv/",
+   "https://www.youtube.com/channel/UCReZZh9ItkbyMQroXECvqBw"
+  ],
+  "hscroll": false,
+  "h": 862,
+  "breadcrumbs": false
+ },
+ "education": {
+  "title": "освіта | fedoriv agency",
+  "desc": "",
+  "lang": "",
+  "heads": [
+   "H1: Освіта"
+  ],
+  "fonts": [
+   [
+    "HelveticaWorld, sans-serif",
+    132
+   ],
+   [
+    "\"Times New Roman\"",
+    7
+   ]
+  ],
+  "colors": [
+   [
+    "rgb(0, 0, 0)",
+    67
+   ],
+   [
+    "rgb(138, 138, 138)",
+    9
+   ],
+   [
+    "rgb(255, 255, 255)",
+    4
+   ]
+  ],
+  "bgs": [
+   [
+    "rgba(0, 0, 0, 0)",
+    123
+   ],
+   [
+    "rgb(248, 107, 98)",
+    3
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "rgb(242, 242, 242)",
+    2
+   ],
+   [
+    "rgb(253, 204, 3)",
+    2
+   ]
+  ],
+  "sizes": [
+   [
+    "35.6144px",
+    2
+   ],
+   [
+    "23.7424px",
+    1
+   ]
+  ],
+  "taps": [
+   [
+    "Fedoriv",
+    107,
+    32
+   ],
+   [
+    "Меню",
+    32,
+    14
+   ],
+   [
+    "ДИВИТИСЯ КУРС",
+    194,
+    40
+   ],
+   [
+    "ЗАЛИШИТИ ІМЕЙЛ",
+    191,
+    40
+   ],
+   [
+    "A",
+    409,
+    82
+   ],
+   [
+    "ЗАПРОСИТИ",
+    141,
+    40
+   ],
+   [
+    "контакти",
+    122,
+    35
+   ],
+   [
+    "instagram",
+    133,
+    43
+   ],
+   [
+    "facebook",
+    125,
+    43
+   ],
+   [
+    "linkedin",
+    104,
+    43
+   ],
+   [
+    "youtube",
+    102,
+    43
+   ],
+   [
+    "вгору",
+    91,
+    35
+   ]
+  ],
+  "imgs": [
+   [
+    "https://agency.fedoriv.com/img/header/fdrv_icon_father_1.png",
+    "",
+    60,
+    30
+   ],
+   [
+    "",
+    "",
+    0,
+    237
+   ]
+  ],
+  "links": [
+   "https://agency.fedoriv.com/uk/",
+   "https://agency.fedoriv.com/uk/education#",
+   "https://agency.fedoriv.com/uk/cases",
+   "https://agency.fedoriv.com/uk/stories",
+   "https://agency.fedoriv.com/uk/education",
+   "https://agency.fedoriv.com/uk/careers",
+   "https://agency.fedoriv.com/uk/newsletter",
+   "https://agency.fedoriv.com/uk/contacts",
+   "https://agency.fedoriv.com/education",
+   "https://www.youtube.com/channel/UCKk1NczxrN2YoJDvjKpKVGw",
+   "https://www.instagram.com/fedoriv.agency/",
+   "https://www.facebook.com/fedoriv.agency",
+   "https://www.linkedin.com/company/fedoriv/",
+   "https://www.youtube.com/channel/UCReZZh9ItkbyMQroXECvqBw"
+  ],
+  "hscroll": false,
+  "h": 3222,
+  "breadcrumbs": false
+ },
+ "careers": {
+  "title": "кар'єра | fedoriv agency",
+  "desc": "",
+  "lang": "",
+  "heads": [
+   "H1: Кар'єра"
+  ],
+  "fonts": [
+   [
+    "HelveticaWorld, sans-serif",
+    136
+   ],
+   [
+    "\"Times New Roman\"",
+    8
+   ]
+  ],
+  "colors": [
+   [
+    "rgb(0, 0, 0)",
+    64
+   ],
+   [
+    "rgb(255, 255, 255)",
+    18
+   ],
+   [
+    "rgb(138, 138, 138)",
+    9
+   ]
+  ],
+  "bgs": [
+   [
+    "rgba(0, 0, 0, 0)",
+    123
+   ],
+   [
+    "rgb(0, 0, 0)",
+    8
+   ],
+   [
+    "rgb(235, 235, 235)",
+    4
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(242, 242, 242)",
+    2
+   ],
+   [
+    "rgb(230, 242, 133)",
+    2
+   ]
+  ],
+  "sizes": [
+   [
+    "23.7424px",
+    5
+   ],
+   [
+    "35.6144px",
+    1
+   ]
+  ],
+  "taps": [
+   [
+    "Fedoriv",
+    107,
+    32
+   ],
+   [
+    "Меню",
+    32,
+    14
+   ],
+   [
+    "Зачинити",
+    32,
+    28
+   ],
+   [
+    "ПОДАТИ CV",
+    147,
+    40
+   ],
+   [
+    "ПІДПИСАТИСЯ",
+    157,
+    40
+   ],
+   [
+    "БРЕНД ЛІДЕР",
+    791,
+    82
+   ],
+   [
+    "ЮРИСТ",
+    791,
+    82
+   ],
+   [
+    "SENIOR STRATEGIST",
+    791,
+    82
+   ],
+   [
+    "ЯКИЙ БИ НЕ БУВ ТАЛАНТ",
+    791,
+    82
+   ],
+   [
+    "контакти",
+    122,
+    35
+   ],
+   [
+    "instagram",
+    133,
+    43
+   ],
+   [
+    "facebook",
+    125,
+    43
+   ],
+   [
+    "linkedin",
+    104,
+    43
+   ],
+   [
+    "youtube",
+    102,
+    43
+   ],
+   [
+    "вгору",
+    91,
+    35
+   ]
+  ],
+  "imgs": [
+   [
+    "https://agency.fedoriv.com/img/header/fdrv_icon_realestate.png",
+    "",
+    60,
+    30
+   ]
+  ],
+  "links": [
+   "https://agency.fedoriv.com/uk/",
+   "https://agency.fedoriv.com/uk/careers#",
+   "https://agency.fedoriv.com/uk/cases",
+   "https://agency.fedoriv.com/uk/stories",
+   "https://agency.fedoriv.com/uk/education",
+   "https://agency.fedoriv.com/uk/careers",
+   "https://agency.fedoriv.com/uk/newsletter",
+   "https://agency.fedoriv.com/uk/contacts",
+   "https://agency.fedoriv.com/careers",
+   "https://fedoriv.peopleforce.io/careers/v/44355-whatever-talent?source_id=18332",
+   "https://fedoriv.peopleforce.io/careers/v/145060-brand-leader?source_id=18332",
+   "https://fedoriv.peopleforce.io/careers/v/175507-%D1%8E%D1%80%D0%B8%D1%81%D1%82",
+   "https://fedoriv.peopleforce.io/careers/v/185233-senior-strategist",
+   "https://www.instagram.com/fedoriv.agency/",
+   "https://www.facebook.com/fedoriv.agency",
+   "https://www.linkedin.com/company/fedoriv/",
+   "https://www.youtube.com/channel/UCReZZh9ItkbyMQroXECvqBw"
+  ],
+  "hscroll": false,
+  "h": 2042,
+  "breadcrumbs": false
+ },
+ "newsletter": {
+  "title": "fedoriv agency",
+  "desc": "",
+  "lang": "",
+  "heads": [],
+  "fonts": [
+   [
+    "HelveticaWorld, sans-serif",
+    329
+   ]
+  ],
+  "colors": [
+   [
+    "rgb(0, 0, 0)",
+    233
+   ],
+   [
+    "rgb(138, 138, 138)",
+    9
+   ],
+   [
+    "rgb(255, 255, 255)",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0)",
+    5
+   ]
+  ],
+  "bgs": [
+   [
+    "rgba(0, 0, 0, 0)",
+    313
+   ],
+   [
+    "rgb(235, 235, 235)",
+    7
+   ],
+   [
+    "rgb(0, 0, 0)",
+    3
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(242, 242, 242)",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0.3)",
+    1
+   ]
+  ],
+  "sizes": [
+   [
+    "35.6144px",
+    2
+   ],
+   [
+    "23.7424px",
+    1
+   ]
+  ],
+  "taps": [
+   [
+    "Fedoriv",
+    107,
+    32
+   ],
+   [
+    "Меню",
+    32,
+    14
+   ],
+   [
+    "Вибрати",
+    760,
+    55
+   ],
+   [
+    "Вибрати",
+    760,
+    55
+   ],
+   [
+    "Вибрати",
+    760,
+    55
+   ],
+   [
+    "Політики конфіденційності",
+    275,
+    27
+   ],
+   [
+    "ПІДПИСАТИСЯ",
+    157,
+    40
+   ],
+   [
+    "контакти",
+    122,
+    35
+   ],
+   [
+    "instagram",
+    133,
+    43
+   ],
+   [
+    "facebook",
+    125,
+    43
+   ],
+   [
+    "linkedin",
+    104,
+    43
+   ],
+   [
+    "youtube",
+    102,
+    43
+   ],
+   [
+    "вгору",
+    91,
+    35
+   ]
+  ],
+  "imgs": [
+   [
+    "https://agency.fedoriv.com/img/header/fdrv_icon_charity.png",
+    "",
+    60,
+    30
+   ]
+  ],
+  "links": [
+   "https://agency.fedoriv.com/uk/",
+   "https://agency.fedoriv.com/uk/newsletter#",
+   "https://agency.fedoriv.com/uk/cases",
+   "https://agency.fedoriv.com/uk/stories",
+   "https://agency.fedoriv.com/uk/education",
+   "https://agency.fedoriv.com/uk/careers",
+   "https://agency.fedoriv.com/uk/newsletter",
+   "https://agency.fedoriv.com/uk/contacts",
+   "https://agency.fedoriv.com/newsletter",
+   "https://agency.fedoriv.com/uk/privacy-policy",
+   "https://www.instagram.com/fedoriv.agency/",
+   "https://www.facebook.com/fedoriv.agency",
+   "https://www.linkedin.com/company/fedoriv/",
+   "https://www.youtube.com/channel/UCReZZh9ItkbyMQroXECvqBw"
+  ],
+  "hscroll": false,
+  "h": 1641,
+  "breadcrumbs": false
+ },
+ "contacts": {
+  "title": "fedoriv agency",
+  "desc": "",
+  "lang": "",
+  "heads": [],
+  "fonts": [
+   [
+    "HelveticaWorld, sans-serif",
+    121
+   ]
+  ],
+  "colors": [
+   [
+    "rgb(0, 0, 0)",
+    61
+   ],
+   [
+    "rgb(138, 138, 138)",
+    9
+   ],
+   [
+    "rgb(255, 255, 255)",
+    4
+   ]
+  ],
+  "bgs": [
+   [
+    "rgba(0, 0, 0, 0)",
+    107
+   ],
+   [
+    "rgb(248, 107, 98)",
+    3
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "rgb(242, 242, 242)",
+    2
+   ],
+   [
+    "rgb(120, 191, 234)",
+    2
+   ]
+  ],
+  "sizes": [
+   [
+    "35.6144px",
+    2
+   ]
+  ],
+  "taps": [
+   [
+    "Fedoriv",
+    107,
+    32
+   ],
+   [
+    "Меню",
+    32,
+    14
+   ],
+   [
+    "НАПИСАТИ",
+    129,
+    40
+   ],
+   [
+    "ВІДПРАВИТИ CV",
+    170,
+    40
+   ],
+   [
+    "ЗАПРОСИТИ",
+    141,
+    40
+   ],
+   [
+    "контакти",
+    122,
+    35
+   ],
+   [
+    "instagram",
+    133,
+    43
+   ],
+   [
+    "facebook",
+    125,
+    43
+   ],
+   [
+    "linkedin",
+    104,
+    43
+   ],
+   [
+    "youtube",
+    102,
+    43
+   ],
+   [
+    "вгору",
+    91,
+    35
+   ]
+  ],
+  "imgs": [
+   [
+    "https://agency.fedoriv.com/img/header/fdrv_icon_smartphone.png",
+    "",
+    60,
+    30
+   ],
+   [
+    "",
+    "",
+    0,
+    237
+   ]
+  ],
+  "links": [
+   "https://agency.fedoriv.com/uk/",
+   "https://agency.fedoriv.com/uk/contacts#",
+   "https://agency.fedoriv.com/uk/cases",
+   "https://agency.fedoriv.com/uk/stories",
+   "https://agency.fedoriv.com/uk/education",
+   "https://agency.fedoriv.com/uk/careers",
+   "https://agency.fedoriv.com/uk/newsletter",
+   "https://agency.fedoriv.com/uk/contacts",
+   "https://agency.fedoriv.com/contacts",
+   "https://fedoriv.peopleforce.io/careers",
+   "https://www.instagram.com/fedoriv.agency/",
+   "https://www.facebook.com/fedoriv.agency",
+   "https://www.linkedin.com/company/fedoriv/",
+   "https://www.youtube.com/channel/UCReZZh9ItkbyMQroXECvqBw"
+  ],
+  "hscroll": false,
+  "h": 1420,
+  "breadcrumbs": false
+ },
+ "case": {
+  "url": "https://agency.fedoriv.com/cases/diia",
+  "title": "diia | fedoriv agency",
+  "heads": [],
+  "lang": "",
+  "bc": false
+ },
+ "m_iphone13": {
+  "title": "fedoriv agency",
+  "desc": "",
+  "lang": "",
+  "heads": [],
+  "fonts": [
+   [
+    "HelveticaWorld, sans-serif",
+    552
+   ],
+   [
+    "",
+    13
+   ]
+  ],
+  "colors": [
+   [
+    "rgb(0, 0, 0)",
+    291
+   ],
+   [
+    "rgb(250, 250, 250)",
+    19
+   ],
+   [
+    "rgb(138, 138, 138)",
+    9
+   ],
+   [
+    "rgb(255, 255, 255)",
+    8
+   ],
+   [
+    "rgb(2, 175, 76)",
+    2
+   ],
+   [
+    "rgb(250, 223, 167)",
+    1
+   ],
+   [
+    "rgb(196, 179, 139)",
+    1
+   ]
+  ],
+  "bgs": [
+   [
+    "rgba(0, 0, 0, 0)",
+    452
+   ],
+   [
+    "rgb(0, 0, 0)",
+    17
+   ],
+   [
+    "rgba(0, 0, 0, 0.1)",
+    14
+   ],
+   [
+    "rgb(255, 255, 255)",
+    13
+   ],
+   [
+    "",
+    13
+   ],
+   [
+    "rgb(217, 217, 217)",
+    11
+   ]
+  ],
+  "sizes": [
+   [
+    "23px",
+    6
+   ],
+   [
+    "20px",
+    5
+   ],
+   [
+    "40px",
+    4
+   ],
+   [
+    "16px",
+    2
+   ],
+   [
+    "30px",
+    1
+   ],
+   [
+    "18px",
+    1
+   ]
+  ],
+  "taps": [
+   [
+    "Fedoriv",
+    101,
+    30
+   ],
+   [
+    "Меню",
+    30,
+    16
+   ],
+   [
+    "CX",
+    22,
+    23
+   ],
+   [
+    "Бренд стратегія",
+    118,
+    23
+   ],
+   [
+    "Неймінг",
+    59,
+    23
+   ],
+   [
+    "Дизайн",
+    56,
+    23
+   ],
+   [
+    "Комунікація",
+    90,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    333,
+    438
+   ],
+   [
+    "Бренд-стратегія",
+    120,
+    23
+   ],
+   [
+    "Дизайн",
+    56,
+    23
+   ],
+   [
+    "Комунікація",
+    90,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    333,
+    418
+   ],
+   [
+    "Бренд стратегія",
+    118,
+    23
+   ],
+   [
+    "Дизайн",
+    56,
+    23
+   ],
+   [
+    "Комунікація",
+    90,
+    23
+   ],
+   [
+    "Бренд-менеджемент",
+    156,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    333,
+    292
+   ],
+   [
+    "Бренд стратегія",
+    118,
+    23
+   ],
+   [
+    "Дизайн",
+    56,
+    23
+   ],
+   [
+    "Комунікація",
+    90,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    333,
+    273
+   ],
+   [
+    "A",
+    290,
+    101
+   ],
+   [
+    "ЗАМОВИТИ СПРИНТ",
+    211,
+    40
+   ],
+   [
+    "ЗАМОВИТИ МАРАФОН",
+    227,
+    40
+   ],
+   [
+    "ВІДГУКНУТИСЯ",
+    173,
+    40
+   ],
+   [
+    "A",
+    50,
+    50
+   ],
+   [
+    "ПОДАТИСЯ НА ФІНАНСУВАННЯ!",
+    307,
+    40
+   ],
+   [
+    "A",
+    50,
+    50
+   ],
+   [
+    "СТАТИ РЕЗИДЕНТОМ",
+    216,
+    40
+   ],
+   [
+    "ЗВ’ЯЗАТИСЯ З АНДРІЄМ",
+    245,
+    40
+   ],
+   [
+    "ПОДІЛИТИСЯ ІДЕЯМИ",
+    226,
+    40
+   ],
+   [
+    "НАПИСАТИ",
+    137,
+    40
+   ],
+   [
+    "Читати новину",
+    333,
+    222
+   ],
+   [
+    "Читати новину",
+    333,
+    265
+   ],
+   [
+    "Читати новину",
+    333,
+    307
+   ],
+   [
+    "Читати новину",
+    333,
+    322
+   ],
+   [
+    "Читати новину",
+    333,
+    240
+   ],
+   [
+    "Читати новину",
+    333,
+    423
+   ],
+   [
+    "Читати новину",
+    333,
+    257
+   ],
+   [
+    "Читати новину",
+    333,
+    423
+   ],
+   [
+    "Читати новину",
+    370,
+    455
+   ],
+   [
+    "НАДІСЛАТИ РЕЗЮМЕ",
+    219,
+    40
+   ],
+   [
+    "ПІДПИСАТИСЯ",
+    165,
+    40
+   ],
+   [
+    "Читати новину",
+    370,
+    410
+   ],
+   [
+    "контакти",
+    370,
+    35
+   ],
+   [
+    "instagram",
+    83,
+    35
+   ],
+   [
+    "facebook",
+    77,
+    35
+   ],
+   [
+    "linkedin",
+    63,
+    35
+   ],
+   [
+    "youtube",
+    67,
+    35
+   ],
+   [
+    "вгору",
+    364,
+    35
+   ]
+  ],
+  "imgs": [
+   [
+    "https://agency.fedoriv.com/img/header/fdrv_icon_strategy_idea.png",
+    "",
+    60,
+    25
+   ],
+   [
+    "",
+    "",
+    0,
+    333
+   ],
+   [
+    "",
+    "",
+    0,
+    323
+   ],
+   [
+    "",
+    "",
+    0,
+    360
+   ],
+   [
+    "",
+    "",
+    0,
+    303
+   ],
+   [
+    "",
+    "",
+    0,
+    303
+   ],
+   [
+    "",
+    "",
+    0,
+    303
+   ],
+   [
+    "",
+    "",
+    0,
+    340
+   ]
+  ],
+  "links": [
+   "https://agency.fedoriv.com/uk/",
+   "https://agency.fedoriv.com/uk/#",
+   "https://agency.fedoriv.com/uk/cases",
+   "https://agency.fedoriv.com/uk/stories",
+   "https://agency.fedoriv.com/uk/education",
+   "https://agency.fedoriv.com/uk/careers",
+   "https://agency.fedoriv.com/uk/newsletter",
+   "https://agency.fedoriv.com/uk/contacts",
+   "https://agency.fedoriv.com/",
+   "https://agency.fedoriv.com/uk/cases/?search=CX",
+   "https://agency.fedoriv.com/uk/cases/?search=%D0%91%D1%80%D0%B5%D0%BD%D0%B4%20%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B5%D0%B3%D1%96%D1%8F",
+   "https://agency.fedoriv.com/uk/cases/?search=%D0%9D%D0%B5%D0%B9%D0%BC%D1%96%D0%BD%D0%B3",
+   "https://agency.fedoriv.com/uk/cases/?search=%D0%94%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD",
+   "https://agency.fedoriv.com/uk/cases/?search=%D0%9A%D0%BE%D0%BC%D1%83%D0%BD%D1%96%D0%BA%D0%B0%D1%86%D1%96%D1%8F",
+   "https://agency.fedoriv.com/cases/diia",
+   "https://agency.fedoriv.com/uk/cases/?search=%D0%91%D1%80%D0%B5%D0%BD%D0%B4-%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B5%D0%B3%D1%96%D1%8F",
+   "https://agency.fedoriv.com/cases/rozetka",
+   "https://agency.fedoriv.com/uk/cases/?search=%D0%91%D1%80%D0%B5%D0%BD%D0%B4-%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D0%BC%D0%B5%D0%BD%D1%82",
+   "https://agency.fedoriv.com/cases/nova-poshta-20-rokiv",
+   "https://agency.fedoriv.com/cases/oschadbank",
+   "https://agency.fedoriv.com/cases",
+   "https://fedoriv.peopleforce.io/careers/44355",
+   "https://files.vesna.capital/form.html",
+   "https://kooperativ.cc/",
+   "https://agency.fedoriv.com/uk/news/procredit_bank_depoziti",
+   "https://agency.fedoriv.com/uk/news/novapost",
+   "https://agency.fedoriv.com/uk/news/procredit_bank_b2b",
+   "https://agency.fedoriv.com/uk/news/allo",
+   "https://agency.fedoriv.com/uk/news/procredit_bank",
+   "https://agency.fedoriv.com/uk/news/hypernormal_fedoriv",
+   "https://agency.fedoriv.com/uk/news/novaposhta_tomorrow",
+   "https://agency.fedoriv.com/uk/news/diia-awarded",
+   "https://agency.fedoriv.com/uk/news/getting_fedoriv_ogotskyi",
+   "https://fedoriv.peopleforce.io/careers",
+   "https://agency.fedoriv.com/newsletter",
+   "https://agency.fedoriv.com/uk/news/2024_recap",
+   "https://www.instagram.com/fedoriv.agency/",
+   "https://www.facebook.com/fedoriv.agency",
+   "https://www.linkedin.com/company/fedoriv/",
+   "https://www.youtube.com/channel/UCReZZh9ItkbyMQroXECvqBw"
+  ],
+  "hscroll": false,
+  "h": 10182,
+  "breadcrumbs": false
+ },
+ "m_pixel7": {
+  "title": "fedoriv agency",
+  "desc": "",
+  "lang": "",
+  "heads": [],
+  "fonts": [
+   [
+    "HelveticaWorld, sans-serif",
+    552
+   ],
+   [
+    "",
+    13
+   ]
+  ],
+  "colors": [
+   [
+    "rgb(0, 0, 0)",
+    291
+   ],
+   [
+    "rgb(250, 250, 250)",
+    19
+   ],
+   [
+    "rgb(138, 138, 138)",
+    9
+   ],
+   [
+    "rgb(255, 255, 255)",
+    8
+   ],
+   [
+    "rgb(2, 175, 76)",
+    2
+   ],
+   [
+    "rgb(250, 223, 167)",
+    1
+   ],
+   [
+    "rgb(196, 179, 139)",
+    1
+   ]
+  ],
+  "bgs": [
+   [
+    "rgba(0, 0, 0, 0)",
+    452
+   ],
+   [
+    "rgb(0, 0, 0)",
+    17
+   ],
+   [
+    "rgba(0, 0, 0, 0.1)",
+    14
+   ],
+   [
+    "rgb(255, 255, 255)",
+    13
+   ],
+   [
+    "",
+    13
+   ],
+   [
+    "rgb(217, 217, 217)",
+    11
+   ]
+  ],
+  "sizes": [
+   [
+    "23px",
+    6
+   ],
+   [
+    "20px",
+    5
+   ],
+   [
+    "40px",
+    4
+   ],
+   [
+    "16px",
+    2
+   ],
+   [
+    "30px",
+    1
+   ],
+   [
+    "18px",
+    1
+   ]
+  ],
+  "taps": [
+   [
+    "Fedoriv",
+    101,
+    30
+   ],
+   [
+    "Меню",
+    30,
+    16
+   ],
+   [
+    "CX",
+    22,
+    23
+   ],
+   [
+    "Бренд стратегія",
+    118,
+    23
+   ],
+   [
+    "Неймінг",
+    59,
+    23
+   ],
+   [
+    "Дизайн",
+    56,
+    23
+   ],
+   [
+    "Комунікація",
+    90,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    353,
+    458
+   ],
+   [
+    "Бренд-стратегія",
+    120,
+    23
+   ],
+   [
+    "Дизайн",
+    56,
+    23
+   ],
+   [
+    "Комунікація",
+    90,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    353,
+    438
+   ],
+   [
+    "Бренд стратегія",
+    118,
+    23
+   ],
+   [
+    "Дизайн",
+    56,
+    23
+   ],
+   [
+    "Комунікація",
+    90,
+    23
+   ],
+   [
+    "Бренд-менеджемент",
+    156,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    353,
+    303
+   ],
+   [
+    "Бренд стратегія",
+    118,
+    23
+   ],
+   [
+    "Дизайн",
+    56,
+    23
+   ],
+   [
+    "Комунікація",
+    90,
+    23
+   ],
+   [
+    "До сторінки кейса",
+    353,
+    284
+   ],
+   [
+    "A",
+    290,
+    101
+   ],
+   [
+    "ЗАМОВИТИ СПРИНТ",
+    211,
+    40
+   ],
+   [
+    "ЗАМОВИТИ МАРАФОН",
+    227,
+    40
+   ],
+   [
+    "ВІДГУКНУТИСЯ",
+    173,
+    40
+   ],
+   [
+    "A",
+    50,
+    50
+   ],
+   [
+    "ПОДАТИСЯ НА ФІНАНСУВАННЯ!",
+    307,
+    40
+   ],
+   [
+    "A",
+    50,
+    50
+   ],
+   [
+    "СТАТИ РЕЗИДЕНТОМ",
+    216,
+    40
+   ],
+   [
+    "ЗВ’ЯЗАТИСЯ З АНДРІЄМ",
+    245,
+    40
+   ],
+   [
+    "ПОДІЛИТИСЯ ІДЕЯМИ",
+    226,
+    40
+   ],
+   [
+    "НАПИСАТИ",
+    137,
+    40
+   ],
+   [
+    "Читати новину",
+    353,
+    230
+   ],
+   [
+    "Читати новину",
+    353,
+    277
+   ],
+   [
+    "Читати новину",
+    353,
+    320
+   ],
+   [
+    "Читати новину",
+    353,
+    312
+   ],
+   [
+    "Читати новину",
+    353,
+    252
+   ],
+   [
+    "Читати новину",
+    353,
+    443
+   ],
+   [
+    "Читати новину",
+    353,
+    269
+   ],
+   [
+    "Читати новину",
+    353,
+    418
+   ],
+   [
+    "Читати новину",
+    392,
+    478
+   ],
+   [
+    "НАДІСЛАТИ РЕЗЮМЕ",
+    219,
+    40
+   ],
+   [
+    "ПІДПИСАТИСЯ",
+    165,
+    40
+   ],
+   [
+    "Читати новину",
+    392,
+    432
+   ],
+   [
+    "контакти",
+    392,
+    35
+   ],
+   [
+    "instagram",
+    83,
+    35
+   ],
+   [
+    "facebook",
+    77,
+    35
+   ],
+   [
+    "linkedin",
+    63,
+    35
+   ],
+   [
+    "youtube",
+    67,
+    35
+   ],
+   [
+    "вгору",
+    386,
+    35
+   ]
+  ],
+  "imgs": [
+   [
+    "https://agency.fedoriv.com/img/header/fdrv_icon_finance_2.png",
+    "",
+    60,
+    25
+   ],
+   [
+    "",
+    "",
+    0,
+    353
+   ],
+   [
+    "",
+    "",
+    0,
+    343
+   ],
+   [
+    "",
+    "",
+    0,
+    382
+   ],
+   [
+    "",
+    "",
+    0,
+    323
+   ],
+   [
+    "",
+    "",
+    0,
+    323
+   ],
+   [
+    "",
+    "",
+    0,
+    323
+   ],
+   [
+    "",
+    "",
+    0,
+    362
+   ]
+  ],
+  "links": [
+   "https://agency.fedoriv.com/uk/",
+   "https://agency.fedoriv.com/uk/#",
+   "https://agency.fedoriv.com/uk/cases",
+   "https://agency.fedoriv.com/uk/stories",
+   "https://agency.fedoriv.com/uk/education",
+   "https://agency.fedoriv.com/uk/careers",
+   "https://agency.fedoriv.com/uk/newsletter",
+   "https://agency.fedoriv.com/uk/contacts",
+   "https://agency.fedoriv.com/",
+   "https://agency.fedoriv.com/uk/cases/?search=CX",
+   "https://agency.fedoriv.com/uk/cases/?search=%D0%91%D1%80%D0%B5%D0%BD%D0%B4%20%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B5%D0%B3%D1%96%D1%8F",
+   "https://agency.fedoriv.com/uk/cases/?search=%D0%9D%D0%B5%D0%B9%D0%BC%D1%96%D0%BD%D0%B3",
+   "https://agency.fedoriv.com/uk/cases/?search=%D0%94%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD",
+   "https://agency.fedoriv.com/uk/cases/?search=%D0%9A%D0%BE%D0%BC%D1%83%D0%BD%D1%96%D0%BA%D0%B0%D1%86%D1%96%D1%8F",
+   "https://agency.fedoriv.com/cases/diia",
+   "https://agency.fedoriv.com/uk/cases/?search=%D0%91%D1%80%D0%B5%D0%BD%D0%B4-%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B5%D0%B3%D1%96%D1%8F",
+   "https://agency.fedoriv.com/cases/rozetka",
+   "https://agency.fedoriv.com/uk/cases/?search=%D0%91%D1%80%D0%B5%D0%BD%D0%B4-%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D0%BC%D0%B5%D0%BD%D1%82",
+   "https://agency.fedoriv.com/cases/nova-poshta-20-rokiv",
+   "https://agency.fedoriv.com/cases/oschadbank",
+   "https://agency.fedoriv.com/cases",
+   "https://fedoriv.peopleforce.io/careers/44355",
+   "https://files.vesna.capital/form.html",
+   "https://kooperativ.cc/",
+   "https://agency.fedoriv.com/uk/news/procredit_bank_depoziti",
+   "https://agency.fedoriv.com/uk/news/novapost",
+   "https://agency.fedoriv.com/uk/news/procredit_bank_b2b",
+   "https://agency.fedoriv.com/uk/news/allo",
+   "https://agency.fedoriv.com/uk/news/procredit_bank",
+   "https://agency.fedoriv.com/uk/news/hypernormal_fedoriv",
+   "https://agency.fedoriv.com/uk/news/novaposhta_tomorrow",
+   "https://agency.fedoriv.com/uk/news/diia-awarded",
+   "https://agency.fedoriv.com/uk/news/getting_fedoriv_ogotskyi",
+   "https://fedoriv.peopleforce.io/careers",
+   "https://agency.fedoriv.com/newsletter",
+   "https://agency.fedoriv.com/uk/news/2024_recap",
+   "https://www.instagram.com/fedoriv.agency/",
+   "https://www.facebook.com/fedoriv.agency",
+   "https://www.linkedin.com/company/fedoriv/",
+   "https://www.youtube.com/channel/UCReZZh9ItkbyMQroXECvqBw"
+  ],
+  "hscroll": false,
+  "h": 10071,
+  "breadcrumbs": false
+ },
+ "widths": {
+  "320": {
+   "hscroll": false,
+   "sw": 320
+  },
+  "375": {
+   "hscroll": false,
+   "sw": 375
+  },
+  "768": {
+   "hscroll": false,
+   "sw": 768
+  },
+  "1024": {
+   "hscroll": false,
+   "sw": 1024
+  },
+  "1440": {
+   "hscroll": false,
+   "sw": 1440
+  }
+ },
+ "links_check": [
+  [
+   "https://agency.fedoriv.com/uk/",
+   200
+  ],
+  [
+   "https://agency.fedoriv.com/uk/#",
+   200
+  ],
+  [
+   "https://agency.fedoriv.com/uk/cases",
+   200
+  ],
+  [
+   "https://agency.fedoriv.com/uk/stories",
+   200
+  ],
+  [
+   "https://agency.fedoriv.com/uk/education",
+   200
+  ],
+  [
+   "https://agency.fedoriv.com/uk/careers",
+   200
+  ],
+  [
+   "https://agency.fedoriv.com/uk/newsletter",
+   200
+  ],
+  [
+   "https://agency.fedoriv.com/uk/contacts",
+   200
+  ],
+  [
+   "https://agency.fedoriv.com/",
+   200
+  ],
+  [
+   "https://agency.fedoriv.com/uk/cases/?search=CX",
+   200
+  ],
+  [
+   "https://agency.fedoriv.com/uk/cases/?search=%D0%91%D1%80%D0%B5%D0%BD%D0%B4%20%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B5%D0%B3%D1%96%D1%8F",
+   200
+  ],
+  [
+   "https://agency.fedoriv.com/uk/cases/?search=%D0%9D%D0%B5%D0%B9%D0%BC%D1%96%D0%BD%D0%B3",
+   200
+  ],
+  [
+   "https://agency.fedoriv.com/uk/cases/?search=%D0%94%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD",
+   200
+  ],
+  [
+   "https://agency.fedoriv.com/uk/cases/?search=%D0%9A%D0%BE%D0%BC%D1%83%D0%BD%D1%96%D0%BA%D0%B0%D1%86%D1%96%D1%8F",
+   200
+  ],
+  [
+   "https://agency.fedoriv.com/cases/diia",
+   200
+  ],
+  [
+   "https://agency.fedoriv.com/uk/cases/?search=%D0%91%D1%80%D0%B5%D0%BD%D0%B4-%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B5%D0%B3%D1%96%D1%8F",
+   200
+  ],
+  [
+   "https://agency.fedoriv.com/cases/rozetka",
+   200
+  ],
+  [
+   "https://agency.fedoriv.com/uk/cases/?search=%D0%91%D1%80%D0%B5%D0%BD%D0%B4-%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D0%BC%D0%B5%D0%BD%D1%82",
+   200
+  ],
+  [
+   "https://agency.fedoriv.com/cases/nova-poshta-20-rokiv",
+   200
+  ],
+  [
+   "https://agency.fedoriv.com/cases/oschadbank",
+   200
+  ],
+  [
+   "https://agency.fedoriv.com/cases",
+   200
+  ],
+  [
+   "https://fedoriv.peopleforce.io/careers/44355",
+   200
+  ],
+  [
+   "https://files.vesna.capital/form.html",
+   200
+  ],
+  [
+   "https://kooperativ.cc/",
+   200
+  ],
+  [
+   "https://agency.fedoriv.com/uk/news/procredit_bank_depoziti",
+   200
+  ],
+  [
+   "https://agency.fedoriv.com/uk/news/novapost",
+   200
+  ],
+  [
+   "https://agency.fedoriv.com/uk/news/procredit_bank_b2b",
+   200
+  ],
+  [
+   "https://agency.fedoriv.com/uk/news/allo",
+   200
+  ],
+  [
+   "https://agency.fedoriv.com/uk/news/procredit_bank",
+   200
+  ],
+  [
+   "https://agency.fedoriv.com/uk/news/hypernormal_fedoriv",
+   200
+  ],
+  [
+   "https://agency.fedoriv.com/uk/news/novaposhta_tomorrow",
+   200
+  ],
+  [
+   "https://agency.fedoriv.com/uk/news/diia-awarded",
+   200
+  ],
+  [
+   "https://agency.fedoriv.com/uk/news/getting_fedoriv_ogotskyi",
+   200
+  ],
+  [
+   "https://fedoriv.peopleforce.io/careers",
+   200
+  ],
+  [
+   "https://agency.fedoriv.com/newsletter",
+   200
+  ],
+  [
+   "https://agency.fedoriv.com/uk/news/2024_recap",
+   200
+  ],
+  [
+   "https://www.instagram.com/fedoriv.agency/",
+   200
+  ],
+  [
+   "https://www.facebook.com/fedoriv.agency",
+   200
+  ],
+  [
+   "https://www.linkedin.com/company/fedoriv/",
+   200
+  ],
+  [
+   "https://www.youtube.com/channel/UCReZZh9ItkbyMQroXECvqBw",
+   200
+  ]
+ ],
+ "ssl": {
+  "issuer": {
+   "countryName": "US",
+   "organizationName": "Google Trust Services",
+   "commonName": "WE1"
+  },
+  "notBefore": "Oct  4 11:37:01 2026 GMT",
+  "notAfter": "Jan  2 12:34:42 2027 GMT",
+  "subject": {
+   "commonName": "fedoriv.com"
+  },
+  "version": "TLSv1.3"
+ },
+ "cta": [
+  [
+   "ЗАМОВИТИ СПРИНТ",
+   "(button)"
+  ],
+  [
+   "ЗАМОВИТИ МАРАФОН",
+   "(button)"
+  ],
+  [
+   "ВІДГУКНУТИСЯ",
+   "https://fedoriv.peopleforce.io/careers/44355"
+  ],
+  [
+   "ПОДАТИСЯ НА ФІНАНСУВАННЯ!",
+   "https://files.vesna.capital/form.html"
+  ],
+  [
+   "СТАТИ РЕЗИДЕНТОМ",
+   "https://kooperativ.cc/"
+  ],
+  [
+   "ЗВ’ЯЗАТИСЯ З АНДРІЄМ",
+   "(button)"
+  ],
+  [
+   "ПОДІЛИТИСЯ ІДЕЯМИ",
+   "https://files.vesna.capital/form.html"
+  ],
+  [
+   "НАПИСАТИ",
+   "(button)"
+  ],
+  [
+   "НАДІСЛАТИ РЕЗЮМЕ",
+   "https://fedoriv.peopleforce.io/careers"
+  ],
+  [
+   "ПІДПИСАТИСЯ",
+   "/uk/newsletter"
+  ]
+ ],
+ "menu_el": "<a data-v-d90d54f8=\"\" href=\"#\" class=\"header-nav-open\" aria-label=\"Меню\"><i data-v-d90d54f8=\"\"></i></a>"
+}

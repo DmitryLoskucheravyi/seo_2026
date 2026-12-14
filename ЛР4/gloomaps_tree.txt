@@ -1,0 +1,41 @@
+Дерево для введення в Gloomaps (рівень = відступ):
+Головна /
+  Сонячні електростанції /sonyachni-elektrostantsii/
+    Для дому /sonyachni-elektrostantsii/dlya-domu/
+    Для бізнесу /sonyachni-elektrostantsii/dlya-biznesu/
+    Гібридні /sonyachni-elektrostantsii/hibrydni/
+    Автономні /sonyachni-elektrostantsii/avtonomni/
+    Мережеві (зелений тариф) /sonyachni-elektrostantsii/merezhevi/
+    5 / 10 / 15 / 30 кВт /sonyachni-elektrostantsii/10-kvt/
+  УЗЕ та резервне живлення /uze/
+    Для дому /uze/dlya-domu/
+    Для бізнесу /uze/dlya-biznesu/
+    Акумулятори LiFePO4 /uze/akumulyatory/
+  Обладнання /obladnannya/
+    Сонячні панелі /obladnannya/sonyachni-paneli/
+    Інвертори /obladnannya/invertory/
+    Акумулятори /obladnannya/akumulyatory/
+  Послуги /posluhy/
+    Проєктування /posluhy/proektuvannya/
+    Монтаж /posluhy/montazh/
+    Підключення зеленого тарифу /posluhy/zelenyi-taryf/
+    Сервіс і миття панелей /posluhy/servis/
+  Ціни та калькулятор /tsiny/
+    Калькулятор СЕС /tsiny/kalkulyator/
+    Кредит «Енергодім» /tsiny/kredyt-enerhodim/
+  Проєкти (кейси) /proekty/
+    Для дому /proekty/doma/
+    Для бізнесу /proekty/biznes/
+    Кейс /proekty/{slug}/
+  Регіони /rehiony/
+    Житомир /rehiony/zhytomyr/
+    Бердичів /rehiony/berdychiv/
+    Коростень /rehiony/korosten/
+    Звягель /rehiony/zviahel/
+    Малин /rehiony/malyn/
+  Блог /blog/
+    Стаття /blog/{slug}/
+  Про компанію /pro-nas/
+    Відгуки /pro-nas/vidhuky/
+    Сертифікати /pro-nas/sertyfikaty/
+  Контакти /kontakty/

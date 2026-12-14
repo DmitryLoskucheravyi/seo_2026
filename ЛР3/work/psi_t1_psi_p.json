@@ -1,0 +1,71 @@
+{
+ "https://shop.termia.com.ua/|mobile": {
+  "First Contentful Paint": null,
+  "Largest Contentful Paint": null,
+  "Total Blocking Time": null,
+  "Cumulative Layout Shift": null,
+  "Speed Index": null,
+  "scores": [],
+  "cwv": "пройдено"
+ },
+ "https://shop.termia.com.ua/|desktop": {
+  "First Contentful Paint": "0,9 с",
+  "Largest Contentful Paint": "1,1 с",
+  "Total Blocking Time": "120 мс",
+  "Cumulative Layout Shift": "0\n",
+  "Speed Index": "0,9 с",
+  "scores": [
+   "95",
+   "89",
+   "73",
+   "100"
+  ],
+  "cwv": "пройдено"
+ },
+ "https://shop.termia.com.ua/product-category/electric-convectors/|mobile": {
+  "First Contentful Paint": null,
+  "Largest Contentful Paint": null,
+  "Total Blocking Time": null,
+  "Cumulative Layout Shift": null,
+  "Speed Index": null,
+  "scores": [],
+  "cwv": "пройдено"
+ },
+ "https://shop.termia.com.ua/product-category/electric-convectors/|desktop": {
+  "First Contentful Paint": "0,9 с",
+  "Largest Contentful Paint": "0,9 с",
+  "Total Blocking Time": "120 мс",
+  "Cumulative Layout Shift": "0.001\n",
+  "Speed Index": "0,9 с",
+  "scores": [
+   "97",
+   "80",
+   "100",
+   "100"
+  ],
+  "cwv": "пройдено"
+ },
+ "https://shop.termia.com.ua/shop/fan-heaters/ao-evo-2-0-0-2-230v/|mobile": {
+  "First Contentful Paint": null,
+  "Largest Contentful Paint": null,
+  "Total Blocking Time": null,
+  "Cumulative Layout Shift": null,
+  "Speed Index": null,
+  "scores": [],
+  "cwv": "пройдено"
+ },
+ "https://shop.termia.com.ua/shop/fan-heaters/ao-evo-2-0-0-2-230v/|desktop": {
+  "First Contentful Paint": "1,0 с",
+  "Largest Contentful Paint": "1,2 с",
+  "Total Blocking Time": "180 мс",
+  "Cumulative Layout Shift": "0.049\n",
+  "Speed Index": "1,0 с",
+  "scores": [
+   "91",
+   "80",
+   "96",
+   "85"
+  ],
+  "cwv": "пройдено"
+ }
+}

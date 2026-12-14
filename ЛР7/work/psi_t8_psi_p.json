@@ -1,0 +1,30 @@
+{
+ "https://agency.fedoriv.com/uk/|mobile": {
+  "First Contentful Paint": "8,0 с",
+  "Largest Contentful Paint": "17,7 с",
+  "Total Blocking Time": "700 мс",
+  "Cumulative Layout Shift": "0\n",
+  "Speed Index": "8,0 с",
+  "scores": [
+   "40",
+   "72",
+   "96",
+   "75"
+  ],
+  "cwv": "пройдено"
+ },
+ "https://agency.fedoriv.com/uk/|desktop": {
+  "First Contentful Paint": "0,7 с",
+  "Largest Contentful Paint": "3,2 с",
+  "Total Blocking Time": "290 мс",
+  "Cumulative Layout Shift": "0\n",
+  "Speed Index": "2,2 с",
+  "scores": [
+   "66",
+   "68",
+   "96",
+   "75"
+  ],
+  "cwv": "пройдено"
+ }
+}

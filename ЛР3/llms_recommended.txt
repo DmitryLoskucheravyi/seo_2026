@@ -1,0 +1,30 @@
+# Термія — інтернет-магазин ПрАТ «Вінницький завод «Маяк»
+
+> Офіційний інтернет-магазин торговельної марки «Термія»: український виробник електричних обігрівачів,
+> електрокотлів, конвекторів, теплових гармат і завіс, радіаторів та електроплиток. Продаж за цінами заводу,
+> доставка по Україні, офіційна гарантія виробника.
+
+Сайт має три мовні версії: українська (основна, /), англійська (/en/) та російська (/ru/).
+
+## Каталог
+- [Електричні котли](https://shop.termia.com.ua/product-category/electric-boilers/): серії «Базисний», «ЄВРО», «ЕКОНОМ», «ЕЛІТ», промислові
+- [Електроконвектори](https://shop.termia.com.ua/product-category/electric-convectors/): серії ЄВРО+, ОПТІМА+, Елегант, ARCO, Універсальні
+- [Тепловентилятори](https://shop.termia.com.ua/product-category/fan-heaters/): серія АО ЕВО 2–12 кВт
+- [Теплові гармати](https://shop.termia.com.ua/product-category/heat-guns/)
+- [Теплові завіси](https://shop.termia.com.ua/product-category/thermal-curtains/)
+- [Інфрачервоні обігрівачі](https://shop.termia.com.ua/product-category/infrared-heaters/)
+- [Маслонаповнені електрорадіатори](https://shop.termia.com.ua/product-category/oil-filled-electric-radiators/)
+- [Плінтусні конвектори](https://shop.termia.com.ua/product-category/plinth-convectors/)
+- [Радіатори для опалення](https://shop.termia.com.ua/product-category/radiators-for-heating/): мідно-алюмінієві та сталеві конвектори
+- [Електроплитки](https://shop.termia.com.ua/product-category/electric-stoves/)
+
+## Корисне
+- [Калькулятор теплової потужності](https://shop.termia.com.ua/calc/): розрахунок потужності обігрівача для приміщення
+- [Акції](https://shop.termia.com.ua/product-category/акция/)
+
+## Про виробника
+- [Сайт заводу «Маяк» (Термія)](https://termia.com.ua/): історія, сертифікати, контакти, сервісні центри
+
+## Optional
+- [English version](https://shop.termia.com.ua/en/)
+- [Карта сайту XML](https://shop.termia.com.ua/sitemap.xml)

@@ -1,0 +1,40 @@
+{
+ "start": "https://europidloga.com/",
+ "pages": {
+  "https://europidloga.com/": {
+   "url": "https://europidloga.com/",
+   "depth": 0,
+   "chain": [
+    [
+     "https://europidloga.com/",
+     200
+    ]
+   ],
+   "status": 200,
+   "final": "https://europidloga.com/",
+   "title": null,
+   "description": null,
+   "keywords": null,
+   "robots": null,
+   "canonical": null,
+   "lang": null,
+   "hreflang": [],
+   "headings": [],
+   "h1": [],
+   "images": [],
+   "links": [],
+   "jsonld_types": [],
+   "microdata": [],
+   "og": {},
+   "twitter": {},
+   "iframes": [],
+   "frames": 0,
+   "objects": 0,
+   "text_len": 0,
+   "text_len_nospace": 0,
+   "size": 518
+  }
+ },
+ "inlinks": {},
+ "external": {}
+}

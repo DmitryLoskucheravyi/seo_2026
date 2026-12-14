@@ -1,0 +1,2647 @@
+{
+ "SerpstatBacklinksProcedure.getSummaryV2": {
+  "summary_info": {
+   "sort": null,
+   "order": null,
+   "left_lines": 24028
+  },
+  "data": {
+   "sersptat_domain_rank": 25,
+   "referring_domains": 58,
+   "referring_domains_change": 0,
+   "redirected_domains": 0,
+   "referring_malicious_domains": 0,
+   "referring_malicious_domains_change": 0,
+   "referring_ip_addresses": 28,
+   "referring_ip_addresses_change": -1,
+   "referring_subnets": 28,
+   "referring_subnets_change": -1,
+   "backlinks": 96,
+   "backlinks_change": 0,
+   "backlinks_from_mainpages": 0,
+   "backlinks_from_mainpages_change": 0,
+   "nofollow_backlinks": 0,
+   "nofollow_backlinks_change": 0,
+   "dofollow_backlinks": 96,
+   "dofollow_backlinks_change": 0,
+   "text_backlinks": 96,
+   "text_backlinks_change": 0,
+   "image_backlinks": 0,
+   "image_backlinks_change": 0,
+   "redirect_backlinks": 0,
+   "redirect_backlinks_change": 0,
+   "canonical_backlinks": 0,
+   "canonical_backlinks_change": 0,
+   "alternate_backlinks": 0,
+   "alternate_backlinks_change": 0,
+   "rss_backlinks": 0,
+   "rss_backlinks_change": 0,
+   "frame_backlinks": 0,
+   "frame_backlinks_change": 0,
+   "form_backlinks": 0,
+   "form_backlinks_change": 0,
+   "external_domains": 7,
+   "external_domains_change": 0,
+   "external_malicious_domains": 0,
+   "external_malicious_domains_change": 0,
+   "external_links": 2062,
+   "external_links_change": 0
+  }
+ },
+ "SerpstatBacklinksProcedure.getRefDomains": {
+  "data": [
+   {
+    "domain_from": "u-misti.poltava.ua",
+    "ref_pages": 1,
+    "domainRank": 53
+   },
+   {
+    "domain_from": "abcnews.in.ua",
+    "ref_pages": 1,
+    "domainRank": 51
+   },
+   {
+    "domain_from": "msd.com.ua",
+    "ref_pages": 1,
+    "domainRank": 43
+   },
+   {
+    "domain_from": "furnipro.info",
+    "ref_pages": 2,
+    "domainRank": 42
+   },
+   {
+    "domain_from": "dapacheckers.space",
+    "ref_pages": 1,
+    "domainRank": 39
+   },
+   {
+    "domain_from": "2fight.info",
+    "ref_pages": 2,
+    "domainRank": 36
+   },
+   {
+    "domain_from": "readonline.com.ua",
+    "ref_pages": 1,
+    "domainRank": 34
+   },
+   {
+    "domain_from": "velo.kr.ua",
+    "ref_pages": 1,
+    "domainRank": 33
+   },
+   {
+    "domain_from": "neagent.org.ua",
+    "ref_pages": 2,
+    "domainRank": 32
+   },
+   {
+    "domain_from": "tooran.com.ua",
+    "ref_pages": 2,
+    "domainRank": 32
+   },
+   {
+    "domain_from": "womansecret.com.ua",
+    "ref_pages": 1,
+    "domainRank": 32
+   },
+   {
+    "domain_from": "domik.kr.ua",
+    "ref_pages": 1,
+    "domainRank": 31
+   },
+   {
+    "domain_from": "energomash.net",
+    "ref_pages": 1,
+    "domainRank": 31
+   },
+   {
+    "domain_from": "ukrbuild.dp.ua",
+    "ref_pages": 1,
+    "domainRank": 31
+   },
+   {
+    "domain_from": "diva.kr.ua",
+    "ref_pages": 1,
+    "domainRank": 30
+   },
+   {
+    "domain_from": "mirremonta.kyiv.ua",
+    "ref_pages": 1,
+    "domainRank": 30
+   },
+   {
+    "domain_from": "moya-provinciya.com.ua",
+    "ref_pages": 1,
+    "domainRank": 30
+   },
+   {
+    "domain_from": "reminform.kyiv.ua",
+    "ref_pages": 1,
+    "domainRank": 30
+   },
+   {
+    "domain_from": "samrem.kharkiv.ua",
+    "ref_pages": 1,
+    "domainRank": 30
+   },
+   {
+    "domain_from": "stroydom.kr.ua",
+    "ref_pages": 1,
+    "domainRank": 30
+   },
+   {
+    "domain_from": "agro-dnepr.pp.ua",
+    "ref_pages": 1,
+    "domainRank": 29
+   },
+   {
+    "domain_from": "bestdesign.kyiv.ua",
+    "ref_pages": 1,
+    "domainRank": 29
+   },
+   {
+    "domain_from": "eco.kharkiv.ua",
+    "ref_pages": 1,
+    "domainRank": 29
+   },
+   {
+    "domain_from": "ibud.volyn.ua",
+    "ref_pages": 1,
+    "domainRank": 29
+   },
+   {
+    "domain_from": "masterdoma.zt.ua",
+    "ref_pages": 1,
+    "domainRank": 29
+   },
+   {
+    "domain_from": "masterok.volyn.ua",
+    "ref_pages": 1,
+    "domainRank": 29
+   },
+   {
+    "domain_from": "oremonte.kr.ua",
+    "ref_pages": 1,
+    "domainRank": 29
+   },
+   {
+    "domain_from": "prorab.kr.ua",
+    "ref_pages": 1,
+    "domainRank": 29
+   },
+   {
+    "domain_from": "proremont.kharkiv.ua",
+    "ref_pages": 1,
+    "domainRank": 29
+   },
+   {
+    "domain_from": "rembaza.kharkiv.ua",
+    "ref_pages": 1,
+    "domainRank": 29
+   },
+   {
+    "domain_from": "remzona.zt.ua",
+    "ref_pages": 1,
+    "domainRank": 29
+   },
+   {
+    "domain_from": "stroyhelp.kyiv.ua",
+    "ref_pages": 1,
+    "domainRank": 29
+   },
+   {
+    "domain_from": "stroymir.zt.ua",
+    "ref_pages": 1,
+    "domainRank": 29
+   },
+   {
+    "domain_from": "vipremont.zt.ua",
+    "ref_pages": 1,
+    "domainRank": 29
+   },
+   {
+    "domain_from": "vipstroyka.zt.ua",
+    "ref_pages": 1,
+    "domainRank": 29
+   },
+   {
+    "domain_from": "domostroy.kr.ua",
+    "ref_pages": 1,
+    "domainRank": 28
+   },
+   {
+    "domain_from": "ecobud.kharkiv.ua",
+    "ref_pages": 1,
+    "domainRank": 28
+   },
+   {
+    "domain_from": "eko.volyn.ua",
+    "ref_pages": 2,
+    "domainRank": 28
+   },
+   {
+    "domain_from": "imaster.volyn.ua",
+    "ref_pages": 1,
+    "domainRank": 28
+   },
+   {
+    "domain_from": "kirpich.kharkiv.ua",
+    "ref_pages": 1,
+    "domainRank": 28
+   },
+   {
+    "domain_from": "rembud.kr.ua",
+    "ref_pages": 1,
+    "domainRank": 28
+   },
+   {
+    "domain_from": "remont.kharkiv.ua",
+    "ref_pages": 1,
+    "domainRank": 28
+   },
+   {
+    "domain_from": "remstroy.kr.ua",
+    "ref_pages": 1,
+    "domainRank": 28
+   },
+   {
+    "domain_from": "remworld.zt.ua",
+    "ref_pages": 1,
+    "domainRank": 28
+   },
+   {
+    "domain_from": "str.volyn.ua",
+    "ref_pages": 1,
+    "domainRank": 28
+   },
+   {
+    "domain_from": "stroydizayn.kyiv.ua",
+    "ref_pages": 1,
+    "domainRank": 28
+   },
+   {
+    "domain_from": "stroysovet.kharkiv.ua",
+    "ref_pages": 1,
+    "domainRank": 28
+   },
+   {
+    "domain_from": "stroyzona.zt.ua",
+    "ref_pages": 1,
+    "domainRank": 28
+   },
+   {
+    "domain_from": "geomedia.top",
+    "ref_pages": 1,
+    "domainRank": 25
+   },
+   {
+    "domain_from": "one-stroy.com",
+    "ref_pages": 1,
+    "domainRank": 25
+   },
+   {
+    "domain_from": "optcvetok.com.ua",
+    "ref_pages": 1,
+    "domainRank": 24
+   },
+   {
+    "domain_from": "archgrid.info",
+    "ref_pages": 1,
+    "domainRank": 23
+   },
+   {
+    "domain_from": "art-room.od.ua",
+    "ref_pages": 2,
+    "domainRank": 23
+   },
+   {
+    "domain_from": "brillion-club.com",
+    "ref_pages": 2,
+    "domainRank": 23
+   },
+   {
+    "domain_from": "navzaim.com.ua",
+    "ref_pages": 1,
+    "domainRank": 23
+   },
+   {
+    "domain_from": "designwiki.com.ua",
+    "ref_pages": 1,
+    "domainRank": 21
+   },
+   {
+    "domain_from": "1256.cx.ua",
+    "ref_pages": 1,
+    "domainRank": 20
+   },
+   {
+    "domain_from": "899.cx.ua",
+    "ref_pages": 1,
+    "domainRank": 20
+   },
+   {
+    "domain_from": "farbateka.com.ua",
+    "ref_pages": 1,
+    "domainRank": 20
+   },
+   {
+    "domain_from": "golosznadbugu.com",
+    "ref_pages": 1,
+    "domainRank": 19
+   },
+   {
+    "domain_from": "vash-master.com.ua",
+    "ref_pages": 1,
+    "domainRank": 18
+   },
+   {
+    "domain_from": "luxovicnuk.blogspot.com",
+    "ref_pages": 1,
+    "domainRank": 15
+   },
+   {
+    "domain_from": "ogoloshennya-chernigiv.com.ua",
+    "ref_pages": 1,
+    "domainRank": 8
+   },
+   {
+    "domain_from": "899.com.ua",
+    "ref_pages": 1,
+    "domainRank": 5
+   },
+   {
+    "domain_from": "ogoloshennya-chernivci.com.ua",
+    "ref_pages": 1,
+    "domainRank": 5
+   },
+   {
+    "domain_from": "pageranking.site",
+    "ref_pages": 1,
+    "domainRank": 0
+   }
+  ],
+  "summary_info": {
+   "left_lines": 23962,
+   "page": 1,
+   "count": 66,
+   "total": 66,
+   "sort": "domain_rank",
+   "order": "DESC"
+  }
+ },
+ "SerpstatBacklinksProcedure.getAnchors": {
+  "data": [
+   {
+    "anchor": "https://europidloga.com/ua/laminat/",
+    "refDomains": 20,
+    "total": 21,
+    "noFollow": 0
+   },
+   {
+    "anchor": "https://europidloga.com/ua/linoleum-pvkh/",
+    "refDomains": 20,
+    "total": 21,
+    "noFollow": 0
+   },
+   {
+    "anchor": "https://europidloga.com/",
+    "refDomains": 13,
+    "total": 15,
+    "noFollow": 0
+   },
+   {
+    "anchor": "https://europidloga.com/ua/",
+    "refDomains": 15,
+    "total": 15,
+    "noFollow": 0
+   },
+   {
+    "anchor": "https://europidloga.com/ua/plintus/",
+    "refDomains": 12,
+    "total": 13,
+    "noFollow": 0
+   },
+   {
+    "anchor": "https://europidloga.com/ua/vinilovye-pokrytiya/",
+    "refDomains": 9,
+    "total": 10,
+    "noFollow": 0
+   },
+   {
+    "anchor": "https://europidloga.com/ua/mezhkomnatnye-dveri/",
+    "refDomains": 8,
+    "total": 8,
+    "noFollow": 0
+   },
+   {
+    "anchor": "Європідлога",
+    "refDomains": 6,
+    "total": 6,
+    "noFollow": 0
+   },
+   {
+    "anchor": "Boost Your Rankings with High Authority Backlinks from europidloga.com",
+    "refDomains": 2,
+    "total": 2,
+    "noFollow": 0
+   },
+   {
+    "anchor": "http://europidloga.com",
+    "refDomains": 1,
+    "total": 2,
+    "noFollow": 0
+   }
+  ],
+  "summary_info": {
+   "left_lines": 23952,
+   "page": 1,
+   "count": 10,
+   "total": 10,
+   "sort": "total",
+   "order": "DESC"
+  }
+ },
+ "SerpstatBacklinksProcedure.getNewBacklinks": {
+  "data": [
+   {
+    "url_from": "http://dapacheckers.space/dir/performance-seo-backlinks-67680",
+    "url_to": "https://europidloga.com/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1000,
+    "link_text": "Boost Your Rankings with High Authority Backlinks from europidloga.com",
+    "first_seen": "2026-11-21",
+    "last_visited": "2026-11-21 10:39:30",
+    "domain_rank": 39
+   },
+   {
+    "url_from": "https://imaster.volyn.ua/Raznoe/luchshie-varianti-pokritiy-dlya-pola",
+    "url_to": "https://europidloga.com/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1,
+    "link_text": "https://europidloga.com/",
+    "first_seen": "2025-06-08",
+    "last_visited": "2026-11-16 12:58:39",
+    "domain_rank": 28
+   },
+   {
+    "url_from": "https://remzona.zt.ua/MaterialiDlyaRemonta/l-noleum-un-versalne-praktichne-pokrittya-dlya-vashogo-budinku",
+    "url_to": "https://europidloga.com/ua/linoleum-pvkh/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/linoleum-pvkh/",
+    "first_seen": "2023-12-16",
+    "last_visited": "2026-11-14 16:25:10",
+    "domain_rank": 29
+   },
+   {
+    "url_from": "https://remzona.zt.ua/MaterialiDlyaRemonta/l-noleum-un-versalne-praktichne-pokrittya-dlya-vashogo-budinku",
+    "url_to": "https://europidloga.com/ua/plintus/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/plintus/",
+    "first_seen": "2023-12-16",
+    "last_visited": "2026-11-14 16:25:10",
+    "domain_rank": 29
+   },
+   {
+    "url_from": "https://ogoloshennya-chernivci.com.ua/dim-ta-dacha/yak-obrati-najkrashi-mizhkimnatni-dveri-dlya-kvartiri/",
+    "url_to": "https://europidloga.com/ua/mezhkomnatnye-dveri/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1,
+    "link_text": "https://europidloga.com/ua/mezhkomnatnye-dveri/",
+    "first_seen": "2026-03-26",
+    "last_visited": "2026-11-14 13:29:28",
+    "domain_rank": 5
+   },
+   {
+    "url_from": "https://stroydizayn.kyiv.ua/Raznoe/lam-nat-ta-pl-ntusi-v-magazin-vrop-dloga-vib-r-yakost-ta-stilu-dlya-vashogo-p-dlogi",
+    "url_to": "https://europidloga.com/ua/plintus/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/plintus/",
+    "first_seen": "2023-12-13",
+    "last_visited": "2026-11-10 22:27:36",
+    "domain_rank": 28
+   },
+   {
+    "url_from": "https://stroydizayn.kyiv.ua/Raznoe/lam-nat-ta-pl-ntusi-v-magazin-vrop-dloga-vib-r-yakost-ta-stilu-dlya-vashogo-p-dlogi",
+    "url_to": "https://europidloga.com/ua/laminat/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/laminat/",
+    "first_seen": "2023-12-13",
+    "last_visited": "2026-11-10 22:27:36",
+    "domain_rank": 28
+   },
+   {
+    "url_from": "https://stroyzona.zt.ua/Raznoe/lam-nat-ta-l-noleum-pvh-v-magazin-vrop-dloga-dealniy-vib-r",
+    "url_to": "https://europidloga.com/ua/linoleum-pvkh/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/linoleum-pvkh/",
+    "first_seen": "2023-12-13",
+    "last_visited": "2026-11-10 01:53:07",
+    "domain_rank": 28
+   },
+   {
+    "url_from": "https://stroyzona.zt.ua/Raznoe/lam-nat-ta-l-noleum-pvh-v-magazin-vrop-dloga-dealniy-vib-r",
+    "url_to": "https://europidloga.com/ua/laminat/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/laminat/",
+    "first_seen": "2023-12-13",
+    "last_visited": "2026-11-10 01:53:07",
+    "domain_rank": 28
+   },
+   {
+    "url_from": "https://golosznadbugu.com/cikavo/linoleum-pvkh-dlia-suchasnoho-inter-ieru-iak-vybraty-praktychne-ta-dovhovichne-pokryttia.html",
+    "url_to": "https://europidloga.com/ua/linoleum-pvkh/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 4,
+    "link_text": "https://europidloga.com/ua/linoleum-pvkh/",
+    "first_seen": "2026-06-16",
+    "last_visited": "2026-11-05 14:07:15",
+    "domain_rank": 19
+   },
+   {
+    "url_from": "https://samrem.kharkiv.ua/Elektroprovodka/komfort-i-udobstvo-kak-vibrat-i-kupit-napolnoe-pokritie-v-internet-magazine",
+    "url_to": "https://europidloga.com/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1,
+    "link_text": "https://europidloga.com/",
+    "first_seen": "2023-12-16",
+    "last_visited": "2026-11-04 22:14:00",
+    "domain_rank": 30
+   },
+   {
+    "url_from": "https://agro-dnepr.pp.ua/Novosti/r-znoman-tne-pokrittya-dlya-p-dlogi-u-magazin-vrop-dloga",
+    "url_to": "https://europidloga.com/ua/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1,
+    "link_text": "https://europidloga.com/ua/",
+    "first_seen": "2024-03-30",
+    "last_visited": "2026-11-04 04:56:48",
+    "domain_rank": 29
+   },
+   {
+    "url_from": "https://masterok.volyn.ua/Raznoe/luchshie-pokritiya-dlya-pola-idealniy-vibor-v-magazine-vrop-dloga",
+    "url_to": "https://europidloga.com/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1,
+    "link_text": "https://europidloga.com/",
+    "first_seen": "2024-01-03",
+    "last_visited": "2026-11-04 04:36:13",
+    "domain_rank": 29
+   },
+   {
+    "url_from": "https://ecobud.kharkiv.ua/DekorZabora/m-zhk-mnatn-dver-vazhliv-st-viboru",
+    "url_to": "https://europidloga.com/ua/mezhkomnatnye-dveri/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/mezhkomnatnye-dveri/",
+    "first_seen": "2023-12-13",
+    "last_visited": "2026-11-04 00:22:33",
+    "domain_rank": 28
+   },
+   {
+    "url_from": "https://ecobud.kharkiv.ua/DekorZabora/m-zhk-mnatn-dver-vazhliv-st-viboru",
+    "url_to": "https://europidloga.com/ua/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "Європідлога",
+    "first_seen": "2023-12-13",
+    "last_visited": "2026-11-04 00:22:33",
+    "domain_rank": 28
+   },
+   {
+    "url_from": "https://reminform.kyiv.ua/Novosti/mezhk-mnatn-dver-v-magazin-vrop-dloga",
+    "url_to": "https://europidloga.com/ua/mezhkomnatnye-dveri/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1,
+    "link_text": "https://europidloga.com/ua/mezhkomnatnye-dveri/",
+    "first_seen": "2023-10-30",
+    "last_visited": "2026-11-01 18:57:37",
+    "domain_rank": 30
+   },
+   {
+    "url_from": "https://ogoloshennya-chernigiv.com.ua/budivnicztvo/sho-daye-vibir-nadijnih-mizhkimnatnih-dverej/",
+    "url_to": "https://europidloga.com/ua/mezhkomnatnye-dveri/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1,
+    "link_text": "https://europidloga.com/ua/mezhkomnatnye-dveri/",
+    "first_seen": "2026-06-12",
+    "last_visited": "2026-10-31 11:09:23",
+    "domain_rank": 8
+   },
+   {
+    "url_from": "https://domostroy.kr.ua/Raznoe/lam-nat-za-dostupnimi-c-nami-z-dostavkou-po-ukra-n",
+    "url_to": "https://europidloga.com/ua/laminat/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1,
+    "link_text": "https://europidloga.com/ua/laminat/",
+    "first_seen": "2025-03-10",
+    "last_visited": "2026-10-30 20:43:56",
+    "domain_rank": 28
+   },
+   {
+    "url_from": "https://one-stroy.com/korisni-poradi-po-doglyadu-za-laminatom/",
+    "url_to": "https://europidloga.com/ua/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "Європідлога",
+    "first_seen": "2024-01-03",
+    "last_visited": "2026-10-30 11:57:45",
+    "domain_rank": 25
+   },
+   {
+    "url_from": "https://moya-provinciya.com.ua/laminat-chi-linoleum-shho-obrati/",
+    "url_to": "https://europidloga.com/ua/laminat/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 3,
+    "link_text": "https://europidloga.com/ua/laminat/",
+    "first_seen": "2024-01-03",
+    "last_visited": "2026-10-27 18:59:09",
+    "domain_rank": 30
+   },
+   {
+    "url_from": "https://moya-provinciya.com.ua/laminat-chi-linoleum-shho-obrati/",
+    "url_to": "https://europidloga.com/ua/linoleum-pvkh/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 3,
+    "link_text": "https://europidloga.com/ua/linoleum-pvkh/",
+    "first_seen": "2024-01-03",
+    "last_visited": "2026-10-27 18:59:09",
+    "domain_rank": 30
+   },
+   {
+    "url_from": "https://www.energomash.net/linoleum-chi-laminat-yake-pokrittya-obrati",
+    "url_to": "https://europidloga.com/ua/laminat/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 3,
+    "link_text": "https://europidloga.com/ua/laminat/",
+    "first_seen": "2026-10-27",
+    "last_visited": "2026-10-27 16:38:08",
+    "domain_rank": 31
+   },
+   {
+    "url_from": "https://www.energomash.net/linoleum-chi-laminat-yake-pokrittya-obrati",
+    "url_to": "https://europidloga.com/ua/linoleum-pvkh/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 3,
+    "link_text": "https://europidloga.com/ua/linoleum-pvkh/",
+    "first_seen": "2026-10-27",
+    "last_visited": "2026-10-27 16:38:08",
+    "domain_rank": 31
+   },
+   {
+    "url_from": "https://geomedia.top/laminat-chi-linoleum-shho-krashhe-vibrati/",
+    "url_to": "https://europidloga.com/ua/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 3,
+    "link_text": "https://europidloga.com/ua/",
+    "first_seen": "2026-07-31",
+    "last_visited": "2026-10-25 14:28:30",
+    "domain_rank": 25
+   },
+   {
+    "url_from": "https://geomedia.top/laminat-chi-linoleum-shho-krashhe-vibrati/",
+    "url_to": "https://europidloga.com/ua/linoleum-pvkh/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 3,
+    "link_text": "https://europidloga.com/ua/linoleum-pvkh/",
+    "first_seen": "2026-07-31",
+    "last_visited": "2026-10-25 14:28:30",
+    "domain_rank": 25
+   },
+   {
+    "url_from": "https://geomedia.top/laminat-chi-linoleum-shho-krashhe-vibrati/",
+    "url_to": "https://europidloga.com/ua/laminat/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 3,
+    "link_text": "https://europidloga.com/ua/laminat/",
+    "first_seen": "2026-07-31",
+    "last_visited": "2026-10-25 14:28:30",
+    "domain_rank": 25
+   },
+   {
+    "url_from": "http://pageranking.site/dir/performance-seo-backlinks-67680",
+    "url_to": "https://europidloga.com/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1000,
+    "link_text": "Boost Your Rankings with High Authority Backlinks from europidloga.com",
+    "first_seen": "2026-10-23",
+    "last_visited": "2026-10-23 05:57:10",
+    "domain_rank": 0
+   },
+   {
+    "url_from": "https://proremont.kharkiv.ua/RemontNaKuhne/nternet-magazin-vrop-dloga-lam-nat-ta-l-noleum-pvh",
+    "url_to": "https://europidloga.com/ua/linoleum-pvkh/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 3,
+    "link_text": "https://europidloga.com/ua/linoleum-pvkh/",
+    "first_seen": "2023-10-30",
+    "last_visited": "2026-10-22 08:34:22",
+    "domain_rank": 29
+   },
+   {
+    "url_from": "https://proremont.kharkiv.ua/RemontNaKuhne/nternet-magazin-vrop-dloga-lam-nat-ta-l-noleum-pvh",
+    "url_to": "https://europidloga.com/ua/laminat/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 3,
+    "link_text": "https://europidloga.com/ua/laminat/",
+    "first_seen": "2023-10-30",
+    "last_visited": "2026-10-22 08:34:22",
+    "domain_rank": 29
+   },
+   {
+    "url_from": "https://proremont.kharkiv.ua/RemontNaKuhne/nternet-magazin-vrop-dloga-lam-nat-ta-l-noleum-pvh",
+    "url_to": "https://europidloga.com/ua/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 3,
+    "link_text": "https://europidloga.com/ua/",
+    "first_seen": "2023-10-30",
+    "last_visited": "2026-10-22 08:34:22",
+    "domain_rank": 29
+   },
+   {
+    "url_from": "https://stroydom.kr.ua/ChistovayaOtdelkaPomesheniy/linoleum-napolnoe-pokritie-nomer-1",
+    "url_to": "https://europidloga.com/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1,
+    "link_text": "https://europidloga.com/",
+    "first_seen": "2023-11-01",
+    "last_visited": "2026-10-21 23:23:51",
+    "domain_rank": 30
+   },
+   {
+    "url_from": "https://oremonte.kr.ua/VannayaIEjoInterer/l-noleum-pvh-vib-r-dealnogo-pokrittya-dlya-p-dlogi",
+    "url_to": "https://europidloga.com/ua/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/",
+    "first_seen": "2023-11-26",
+    "last_visited": "2026-10-21 22:18:15",
+    "domain_rank": 29
+   },
+   {
+    "url_from": "https://oremonte.kr.ua/VannayaIEjoInterer/l-noleum-pvh-vib-r-dealnogo-pokrittya-dlya-p-dlogi",
+    "url_to": "https://europidloga.com/ua/linoleum-pvkh/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/linoleum-pvkh/",
+    "first_seen": "2023-11-26",
+    "last_visited": "2026-10-21 22:18:15",
+    "domain_rank": 29
+   },
+   {
+    "url_from": "https://remworld.zt.ua/KlassifikaciyaPokritiy/vrop-dloga-velikiy-vib-r-lam-natu",
+    "url_to": "https://europidloga.com/ua/laminat/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1,
+    "link_text": "https://europidloga.com/ua/laminat/",
+    "first_seen": "2024-01-03",
+    "last_visited": "2026-10-21 06:07:06",
+    "domain_rank": 28
+   },
+   {
+    "url_from": "https://mirremonta.kyiv.ua/Laminat/lam-nat-za-dostupnimi-c-nami-ta-zruchnou-dostavkou-po-ukra-n",
+    "url_to": "https://europidloga.com/ua/laminat/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1,
+    "link_text": "https://europidloga.com/ua/laminat/",
+    "first_seen": "2024-01-03",
+    "last_visited": "2026-10-20 23:00:18",
+    "domain_rank": 30
+   },
+   {
+    "url_from": "https://2fight.info/remont/kakim-trebovaniyam-dolzhen-sootvetstvovat-laminat-dlya-kvartiri-poleznie-soveti-po-ego-viboru",
+    "url_to": "https://europidloga.com/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1,
+    "link_text": "https://europidloga.com/",
+    "first_seen": "2025-08-18",
+    "last_visited": "2026-10-20 19:11:10",
+    "domain_rank": 36
+   },
+   {
+    "url_from": "https://2fight.info/remont/preimuschestva-ispolzovaniya-linoleuma-kak-napolnogo-pokritiya-dlya-kuchni",
+    "url_to": "https://europidloga.com/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1,
+    "link_text": "https://europidloga.com/",
+    "first_seen": "2025-08-18",
+    "last_visited": "2026-10-20 18:11:15",
+    "domain_rank": 36
+   },
+   {
+    "url_from": "https://1256.cx.ua/raznoe/yake-pokrittya-dlya-pidlogi-vvazhayetsya-najkrashim/",
+    "url_to": "https://europidloga.com/ua/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1,
+    "link_text": "Європідлога",
+    "first_seen": "2024-01-03",
+    "last_visited": "2026-10-20 02:42:34",
+    "domain_rank": 20
+   },
+   {
+    "url_from": "https://tooran.com.ua/interesno-znat/vinilova-pidloga-universalnij-vibir-dlja-suchasnih.html",
+    "url_to": "https://europidloga.com/ua/plintus/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 4,
+    "link_text": "https://europidloga.com/ua/plintus/",
+    "first_seen": "2023-10-04",
+    "last_visited": "2026-10-14 04:07:36",
+    "domain_rank": 32
+   },
+   {
+    "url_from": "https://tooran.com.ua/interesno-znat/vinilova-pidloga-universalnij-vibir-dlja-suchasnih.html",
+    "url_to": "https://europidloga.com/ua/vinilovye-pokrytiya/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 4,
+    "link_text": "https://europidloga.com/ua/vinilovye-pokrytiya/",
+    "first_seen": "2023-10-04",
+    "last_visited": "2026-10-14 04:07:36",
+    "domain_rank": 32
+   },
+   {
+    "url_from": "https://tooran.com.ua/interesno-znat/vinilova-pidloga-universalnij-vibir-dlja-suchasnih.html",
+    "url_to": "https://europidloga.com/ua/linoleum-pvkh/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 4,
+    "link_text": "https://europidloga.com/ua/linoleum-pvkh/",
+    "first_seen": "2023-10-04",
+    "last_visited": "2026-10-14 04:07:36",
+    "domain_rank": 32
+   },
+   {
+    "url_from": "https://tooran.com.ua/interesno-znat/vinilova-pidloga-universalnij-vibir-dlja-suchasnih.html?amp=1",
+    "url_to": "https://europidloga.com/ua/vinilovye-pokrytiya/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 3,
+    "link_text": "https://europidloga.com/ua/vinilovye-pokrytiya/",
+    "first_seen": "2024-09-13",
+    "last_visited": "2026-10-14 04:07:21",
+    "domain_rank": 32
+   },
+   {
+    "url_from": "https://tooran.com.ua/interesno-znat/vinilova-pidloga-universalnij-vibir-dlja-suchasnih.html?amp=1",
+    "url_to": "https://europidloga.com/ua/plintus/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 3,
+    "link_text": "https://europidloga.com/ua/plintus/",
+    "first_seen": "2024-09-13",
+    "last_visited": "2026-10-14 04:07:21",
+    "domain_rank": 32
+   },
+   {
+    "url_from": "https://tooran.com.ua/interesno-znat/vinilova-pidloga-universalnij-vibir-dlja-suchasnih.html?amp=1",
+    "url_to": "https://europidloga.com/ua/linoleum-pvkh/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 3,
+    "link_text": "https://europidloga.com/ua/linoleum-pvkh/",
+    "first_seen": "2024-09-13",
+    "last_visited": "2026-10-14 04:07:21",
+    "domain_rank": 32
+   },
+   {
+    "url_from": "https://remstroy.kr.ua/Paznoe/nternet-magazin-vrop-dloga-v-n-love-pokrittya",
+    "url_to": "https://europidloga.com/ua/vinilovye-pokrytiya/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/vinilovye-pokrytiya/",
+    "first_seen": "2026-08-04",
+    "last_visited": "2026-10-13 22:44:21",
+    "domain_rank": 28
+   },
+   {
+    "url_from": "https://remstroy.kr.ua/Paznoe/nternet-magazin-vrop-dloga-v-n-love-pokrittya",
+    "url_to": "https://europidloga.com/ua/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/",
+    "first_seen": "2026-08-04",
+    "last_visited": "2026-10-13 22:44:21",
+    "domain_rank": 28
+   },
+   {
+    "url_from": "https://msd.com.ua/remont/idealnij-vibir-pidlogovix-pokrittiv/",
+    "url_to": "https://europidloga.com/ua/linoleum-pvkh/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 5,
+    "link_text": "https://europidloga.com/ua/linoleum-pvkh/",
+    "first_seen": "2025-06-16",
+    "last_visited": "2026-10-12 07:52:17",
+    "domain_rank": 43
+   },
+   {
+    "url_from": "https://msd.com.ua/remont/idealnij-vibir-pidlogovix-pokrittiv/",
+    "url_to": "https://europidloga.com/ua/laminat/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 5,
+    "link_text": "https://europidloga.com/ua/laminat/",
+    "first_seen": "2025-06-16",
+    "last_visited": "2026-10-12 07:52:17",
+    "domain_rank": 43
+   },
+   {
+    "url_from": "https://msd.com.ua/remont/idealnij-vibir-pidlogovix-pokrittiv/",
+    "url_to": "https://europidloga.com/ua/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 5,
+    "link_text": "https://europidloga.com/ua/",
+    "first_seen": "2025-06-16",
+    "last_visited": "2026-10-12 07:52:17",
+    "domain_rank": 43
+   },
+   {
+    "url_from": "https://stroyhelp.kyiv.ua/Raznoe/p-dlogov-pokrittya-na-vib-r-pl-ntusi-lam-nat-l-noleum-pvh",
+    "url_to": "https://europidloga.com/ua/plintus/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 3,
+    "link_text": "https://europidloga.com/ua/plintus/",
+    "first_seen": "2023-10-30",
+    "last_visited": "2026-10-07 07:02:32",
+    "domain_rank": 29
+   },
+   {
+    "url_from": "https://stroyhelp.kyiv.ua/Raznoe/p-dlogov-pokrittya-na-vib-r-pl-ntusi-lam-nat-l-noleum-pvh",
+    "url_to": "https://europidloga.com/ua/linoleum-pvkh/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 3,
+    "link_text": "https://europidloga.com/ua/linoleum-pvkh/",
+    "first_seen": "2023-10-30",
+    "last_visited": "2026-10-07 07:02:32",
+    "domain_rank": 29
+   },
+   {
+    "url_from": "https://stroyhelp.kyiv.ua/Raznoe/p-dlogov-pokrittya-na-vib-r-pl-ntusi-lam-nat-l-noleum-pvh",
+    "url_to": "https://europidloga.com/ua/laminat/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 3,
+    "link_text": "https://europidloga.com/ua/laminat/",
+    "first_seen": "2023-10-30",
+    "last_visited": "2026-10-07 07:02:32",
+    "domain_rank": 29
+   },
+   {
+    "url_from": "https://str.volyn.ua/Novosti/p-dlogov-pokrittya-v-magazin-vrop-dloga",
+    "url_to": "https://europidloga.com/ua/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1,
+    "link_text": "https://europidloga.com/ua/",
+    "first_seen": "2023-10-31",
+    "last_visited": "2026-10-06 17:56:08",
+    "domain_rank": 28
+   },
+   {
+    "url_from": "https://archgrid.info/laminat-dlia-domu-krasyvo-praktychno-bez-zaivoho-klopotu.html",
+    "url_to": "https://europidloga.com/ua/laminat/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 3,
+    "link_text": "https://europidloga.com/ua/laminat/",
+    "first_seen": "2026-05-14",
+    "last_visited": "2026-10-05 12:11:03",
+    "domain_rank": 23
+   },
+   {
+    "url_from": "https://ibud.volyn.ua/Raznoe/v-n-love-pokrittya-ta-pl-ntus-v-magazin-vrop-dloga",
+    "url_to": "https://europidloga.com/ua/vinilovye-pokrytiya/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/vinilovye-pokrytiya/",
+    "first_seen": "2024-01-03",
+    "last_visited": "2026-10-04 20:02:17",
+    "domain_rank": 29
+   },
+   {
+    "url_from": "https://ibud.volyn.ua/Raznoe/v-n-love-pokrittya-ta-pl-ntus-v-magazin-vrop-dloga",
+    "url_to": "https://europidloga.com/ua/plintus/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/plintus/",
+    "first_seen": "2024-01-03",
+    "last_visited": "2026-10-04 20:02:17",
+    "domain_rank": 29
+   },
+   {
+    "url_from": "https://domik.kr.ua/KeramicheskayaPlitka/praktichn-poradi-shodo-viboru-dealnogo-pokrittya-dlya-p-dlogi",
+    "url_to": "https://europidloga.com/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1,
+    "link_text": "https://europidloga.com/",
+    "first_seen": "2023-09-27",
+    "last_visited": "2026-10-04 19:58:18",
+    "domain_rank": 31
+   },
+   {
+    "url_from": "https://prorab.kr.ua/KapitalniyRemont/l-noleum-u-magazin-vrop-dloga-dealne-r-shennya",
+    "url_to": "https://europidloga.com/ua/linoleum-pvkh/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1,
+    "link_text": "https://europidloga.com/ua/linoleum-pvkh/",
+    "first_seen": "2024-01-03",
+    "last_visited": "2026-10-03 03:53:34",
+    "domain_rank": 29
+   },
+   {
+    "url_from": "https://furnipro.info/publ/kak_sdelatj_mebeli/tekhnologii_proizvodstva/vibiraemo_vinil_zi_smakom/13-1-0-2157",
+    "url_to": "https://europidloga.com/ua/vinilovye-pokrytiya/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/vinilovye-pokrytiya/",
+    "first_seen": "2026-09-30",
+    "last_visited": "2026-09-30 01:02:05",
+    "domain_rank": 42
+   },
+   {
+    "url_from": "https://furnipro.info/publ/kak_sdelatj_mebeli/tekhnologii_proizvodstva/povnij_rozbir_populjarnikh_pidlogovikh_pokrittiv/13-1-0-2109",
+    "url_to": "https://europidloga.com/ua/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/",
+    "first_seen": "2026-06-11",
+    "last_visited": "2026-09-29 18:00:01",
+    "domain_rank": 42
+   },
+   {
+    "url_from": "https://rembud.kr.ua/KolodecSvoimiRukami/nnovac-yn-pokrittya-dlya-p-dlogi-v-d-vrop-dloga-vib-r-maybutnogo",
+    "url_to": "https://europidloga.com/ua/vinilovye-pokrytiya/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/vinilovye-pokrytiya/",
+    "first_seen": "2025-05-09",
+    "last_visited": "2026-09-27 15:50:18",
+    "domain_rank": 28
+   },
+   {
+    "url_from": "https://rembud.kr.ua/KolodecSvoimiRukami/nnovac-yn-pokrittya-dlya-p-dlogi-v-d-vrop-dloga-vib-r-maybutnogo",
+    "url_to": "https://europidloga.com/ua/plintus/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/plintus/",
+    "first_seen": "2025-05-09",
+    "last_visited": "2026-09-27 15:50:18",
+    "domain_rank": 28
+   },
+   {
+    "url_from": "https://neagent.org.ua/statti/yevropidloga-vydy-ta-iak-obraty-laminat-linoleum-chy-vinilovu-pidlogu/",
+    "url_to": "https://europidloga.com/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1,
+    "link_text": "https://europidloga.com/",
+    "first_seen": "2026-09-27",
+    "last_visited": "2026-09-27 04:32:01",
+    "domain_rank": 32
+   },
+   {
+    "url_from": "https://neagent.org.ua/statti/linoleum-vibir-vikoristannya-ta-vidi/",
+    "url_to": "https://europidloga.com/ua/linoleum-pvkh/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1,
+    "link_text": "https://europidloga.com/ua/linoleum-pvkh/",
+    "first_seen": "2026-05-08",
+    "last_visited": "2026-09-27 00:03:30",
+    "domain_rank": 32
+   },
+   {
+    "url_from": "https://vash-master.com.ua/yak-obraty-pidlohove-pokryttya-porivnyannya-laminatu-linoleumu-vinilu-ta-kovrolinu/",
+    "url_to": "https://europidloga.com/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 6,
+    "link_text": "https://europidloga.com/",
+    "first_seen": "2026-09-26",
+    "last_visited": "2026-09-26 16:35:21",
+    "domain_rank": 18
+   },
+   {
+    "url_from": "https://eco.kharkiv.ua/Publikacii/lam-nat-yak-pravilno-obrati",
+    "url_to": "https://europidloga.com/ua/laminat/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/laminat/",
+    "first_seen": "2025-10-03",
+    "last_visited": "2026-09-26 12:15:46",
+    "domain_rank": 29
+   },
+   {
+    "url_from": "https://eco.kharkiv.ua/Publikacii/lam-nat-yak-pravilno-obrati",
+    "url_to": "https://europidloga.com/ua/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/",
+    "first_seen": "2025-10-03",
+    "last_visited": "2026-09-26 12:15:46",
+    "domain_rank": 29
+   },
+   {
+    "url_from": "https://vipremont.zt.ua/AksessuariDlyaPotolkov/m-zhk-mnatn-dver-vazhliv-kriter-ta-sekreti-pravilnogo-viboru",
+    "url_to": "https://europidloga.com/ua/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/",
+    "first_seen": "2024-05-22",
+    "last_visited": "2026-09-26 11:21:03",
+    "domain_rank": 29
+   },
+   {
+    "url_from": "https://vipremont.zt.ua/AksessuariDlyaPotolkov/m-zhk-mnatn-dver-vazhliv-kriter-ta-sekreti-pravilnogo-viboru",
+    "url_to": "https://europidloga.com/ua/mezhkomnatnye-dveri/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/mezhkomnatnye-dveri/",
+    "first_seen": "2024-05-22",
+    "last_visited": "2026-09-26 11:21:03",
+    "domain_rank": 29
+   },
+   {
+    "url_from": "https://stroymir.zt.ua/OformlenieKolodca/pokrittya-dlya-p-dlogi-v-d-magazinu-vrop-dloga",
+    "url_to": "https://europidloga.com/ua/laminat/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/laminat/",
+    "first_seen": "2026-09-26",
+    "last_visited": "2026-09-26 09:34:46",
+    "domain_rank": 29
+   },
+   {
+    "url_from": "https://stroymir.zt.ua/OformlenieKolodca/pokrittya-dlya-p-dlogi-v-d-magazinu-vrop-dloga",
+    "url_to": "https://europidloga.com/ua/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "Європідлога",
+    "first_seen": "2026-09-26",
+    "last_visited": "2026-09-26 09:34:46",
+    "domain_rank": 29
+   },
+   {
+    "url_from": "https://vipstroyka.zt.ua/RemontVannoyKomnati/nternet-magazin-vrop-dloga",
+    "url_to": "https://europidloga.com/ua/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1,
+    "link_text": "Європідлога",
+    "first_seen": "2026-07-17",
+    "last_visited": "2026-09-25 20:16:58",
+    "domain_rank": 29
+   },
+   {
+    "url_from": "https://velo.kr.ua/MalyarnieRaboti/yake-p-dlogove-pokrittya-krashe-vibrati-dlya-domu",
+    "url_to": "https://europidloga.com/ua/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1,
+    "link_text": "https://europidloga.com/ua/",
+    "first_seen": "2023-09-24",
+    "last_visited": "2026-09-25 18:51:52",
+    "domain_rank": 33
+   },
+   {
+    "url_from": "https://u-misti.poltava.ua/iak-vybraty-pidlohu-shcho-prosluzhyt-rokamy-rekomendatsii-ta-poiasnennia/",
+    "url_to": "https://europidloga.com/ua/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1,
+    "link_text": "https://europidloga.com/ua/",
+    "first_seen": "2026-05-07",
+    "last_visited": "2026-09-25 10:06:10",
+    "domain_rank": 53
+   },
+   {
+    "url_from": "https://remont.kharkiv.ua/IntererKuhni/yak-pravilno-vibirati-lam-nat-pl-ntus",
+    "url_to": "https://europidloga.com/ua/laminat/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/laminat/",
+    "first_seen": "2023-09-24",
+    "last_visited": "2026-09-25 09:33:56",
+    "domain_rank": 28
+   },
+   {
+    "url_from": "https://remont.kharkiv.ua/IntererKuhni/yak-pravilno-vibirati-lam-nat-pl-ntus",
+    "url_to": "https://europidloga.com/ua/plintus/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/plintus/",
+    "first_seen": "2023-09-24",
+    "last_visited": "2026-09-25 09:33:56",
+    "domain_rank": 28
+   },
+   {
+    "url_from": "https://diva.kr.ua/Raznoe/l-noleum-pvh-pl-ntus-dealne-po-dnannya-dlya-vasho-p-dlogi",
+    "url_to": "https://europidloga.com/ua/plintus/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/plintus/",
+    "first_seen": "2023-09-25",
+    "last_visited": "2026-09-24 23:02:28",
+    "domain_rank": 30
+   },
+   {
+    "url_from": "https://diva.kr.ua/Raznoe/l-noleum-pvh-pl-ntus-dealne-po-dnannya-dlya-vasho-p-dlogi",
+    "url_to": "https://europidloga.com/ua/linoleum-pvkh/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/linoleum-pvkh/",
+    "first_seen": "2023-09-25",
+    "last_visited": "2026-09-24 23:02:28",
+    "domain_rank": 30
+   },
+   {
+    "url_from": "https://rembaza.kharkiv.ua/Raznoe/vozvrashenie-steklyannih-dverey-trendi-i-stil",
+    "url_to": "https://europidloga.com/ua/mezhkomnatnye-dveri/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1,
+    "link_text": "https://europidloga.com/ua/mezhkomnatnye-dveri/",
+    "first_seen": "2023-10-30",
+    "last_visited": "2026-09-24 21:55:07",
+    "domain_rank": 29
+   },
+   {
+    "url_from": "https://masterdoma.zt.ua/RaznoobrazieVann/linoleum-pvh-populyarnost-i-vibraem-pravilno",
+    "url_to": "https://europidloga.com/ua/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/",
+    "first_seen": "2023-10-30",
+    "last_visited": "2026-09-24 21:08:05",
+    "domain_rank": 29
+   },
+   {
+    "url_from": "https://masterdoma.zt.ua/RaznoobrazieVann/linoleum-pvh-populyarnost-i-vibraem-pravilno",
+    "url_to": "https://europidloga.com/ua/linoleum-pvkh/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/linoleum-pvkh/",
+    "first_seen": "2023-10-30",
+    "last_visited": "2026-09-24 21:08:05",
+    "domain_rank": 29
+   },
+   {
+    "url_from": "https://899.cx.ua/raznoe/najkrashha-pidloga-vinilove-pokrittya-chi-linoleum/",
+    "url_to": "https://europidloga.com/ua/linoleum-pvkh/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/linoleum-pvkh/",
+    "first_seen": "2024-01-03",
+    "last_visited": "2026-09-24 16:39:05",
+    "domain_rank": 20
+   },
+   {
+    "url_from": "https://899.cx.ua/raznoe/najkrashha-pidloga-vinilove-pokrittya-chi-linoleum/",
+    "url_to": "https://europidloga.com/ua/vinilovye-pokrytiya/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/vinilovye-pokrytiya/",
+    "first_seen": "2024-01-03",
+    "last_visited": "2026-09-24 16:39:05",
+    "domain_rank": 20
+   },
+   {
+    "url_from": "https://bestdesign.kyiv.ua/Raznoe/proizvodstvo-sovremennogo-laminata-tehnologii-i-innovacii",
+    "url_to": "https://europidloga.com/ua/linoleum-pvkh/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 3,
+    "link_text": "https://europidloga.com/ua/linoleum-pvkh/",
+    "first_seen": "2023-12-18",
+    "last_visited": "2026-09-24 14:08:13",
+    "domain_rank": 29
+   },
+   {
+    "url_from": "https://bestdesign.kyiv.ua/Raznoe/proizvodstvo-sovremennogo-laminata-tehnologii-i-innovacii",
+    "url_to": "https://europidloga.com/ua/laminat/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 3,
+    "link_text": "https://europidloga.com/ua/laminat/",
+    "first_seen": "2023-12-18",
+    "last_visited": "2026-09-24 14:08:13",
+    "domain_rank": 29
+   },
+   {
+    "url_from": "https://bestdesign.kyiv.ua/Raznoe/proizvodstvo-sovremennogo-laminata-tehnologii-i-innovacii",
+    "url_to": "https://europidloga.com/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 3,
+    "link_text": "https://europidloga.com/",
+    "first_seen": "2023-12-18",
+    "last_visited": "2026-09-24 14:08:13",
+    "domain_rank": 29
+   },
+   {
+    "url_from": "https://designwiki.com.ua/uk/jak-vybraty-pokryttja-dlja-pidlogy/",
+    "url_to": "https://europidloga.com/ua/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1,
+    "link_text": "https://europidloga.com/ua/",
+    "first_seen": "2026-04-22",
+    "last_visited": "2026-09-24 13:25:10",
+    "domain_rank": 21
+   },
+   {
+    "url_from": "https://kirpich.kharkiv.ua/Stati/sovremennoe-napolnoe-pokritie-dlya-kuhni",
+    "url_to": "https://europidloga.com/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1,
+    "link_text": "https://europidloga.com/",
+    "first_seen": "2023-10-30",
+    "last_visited": "2026-09-24 07:36:29",
+    "domain_rank": 28
+   },
+   {
+    "url_from": "https://stroysovet.kharkiv.ua/MebelIObustroystvo/lam-nat-v-dm-nniy-vib-r-dlya-vasho-p-dlogi",
+    "url_to": "https://europidloga.com/ua/laminat/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/laminat/",
+    "first_seen": "2023-10-30",
+    "last_visited": "2026-09-24 06:24:04",
+    "domain_rank": 28
+   },
+   {
+    "url_from": "https://stroysovet.kharkiv.ua/MebelIObustroystvo/lam-nat-v-dm-nniy-vib-r-dlya-vasho-p-dlogi",
+    "url_to": "https://europidloga.com/ua/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/",
+    "first_seen": "2023-10-30",
+    "last_visited": "2026-09-24 06:24:04",
+    "domain_rank": 28
+   },
+   {
+    "url_from": "https://eko.volyn.ua/Stati/v-n-love-pokrittya-dlya-p-dlogi-v-magazin-vrop-dloga",
+    "url_to": "https://europidloga.com/ua/vinilovye-pokrytiya/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1,
+    "link_text": "https://europidloga.com/ua/vinilovye-pokrytiya/",
+    "first_seen": "2023-12-17",
+    "last_visited": "2026-09-24 01:33:25",
+    "domain_rank": 28
+   },
+   {
+    "url_from": "https://eko.volyn.ua/Stati/vibor-laminata-ekonomiya-ili-roskosh",
+    "url_to": "https://europidloga.com/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1,
+    "link_text": "https://europidloga.com/",
+    "first_seen": "2023-12-17",
+    "last_visited": "2026-09-24 01:32:52",
+    "domain_rank": 28
+   },
+   {
+    "url_from": "https://www.navzaim.com.ua/blog/iak-vybraty-plintus-dlia-pidlohy-pid-laminat-linoleum-ta-plytku/",
+    "url_to": "https://europidloga.com/ua/plintus/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/plintus/",
+    "first_seen": "2026-09-23",
+    "last_visited": "2026-09-23 00:11:24",
+    "domain_rank": 23
+   },
+   {
+    "url_from": "https://readonline.com.ua/items/69078-mizhkimnatni-dveri-klyuchovi-aspekti-gramotnogo-pidboru/",
+    "url_to": "https://europidloga.com/ua/mezhkomnatnye-dveri/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 4,
+    "link_text": "https://europidloga.com/ua/mezhkomnatnye-dveri/",
+    "first_seen": "2026-03-29",
+    "last_visited": "2026-09-10 23:24:54",
+    "domain_rank": 34
+   },
+   {
+    "url_from": "https://optcvetok.com.ua/ua/article/linoleum_pvh_u_kvitkovomu_interri_sho_mi_zrozumili_pislya_remontu_vitrini",
+    "url_to": "https://europidloga.com/ua/linoleum-pvkh/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 3,
+    "link_text": "https://europidloga.com/ua/linoleum-pvkh/",
+    "first_seen": "2026-09-10",
+    "last_visited": "2026-09-10 08:44:19",
+    "domain_rank": 24
+   },
+   {
+    "url_from": "https://farbateka.com.ua/rizne/laminat-i-plintus-dlya-pidlogi-yak-vibrati-idealnij-tandem.html",
+    "url_to": "https://europidloga.com/ua/laminat/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/laminat/",
+    "first_seen": "2026-03-30",
+    "last_visited": "2026-09-03 09:04:53",
+    "domain_rank": 20
+   },
+   {
+    "url_from": "https://farbateka.com.ua/rizne/laminat-i-plintus-dlya-pidlogi-yak-vibrati-idealnij-tandem.html",
+    "url_to": "https://europidloga.com/ua/plintus/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/plintus/",
+    "first_seen": "2026-03-30",
+    "last_visited": "2026-09-03 09:04:53",
+    "domain_rank": 20
+   },
+   {
+    "url_from": "https://899.com.ua/raznoe/najkrashha-pidloga-vinilove-pokrittya-chi-linoleum/",
+    "url_to": "https://europidloga.com/ua/linoleum-pvkh/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/linoleum-pvkh/",
+    "first_seen": "2025-08-27",
+    "last_visited": "2026-08-21 20:21:15",
+    "domain_rank": 5
+   },
+   {
+    "url_from": "https://899.com.ua/raznoe/najkrashha-pidloga-vinilove-pokrittya-chi-linoleum/",
+    "url_to": "https://europidloga.com/ua/vinilovye-pokrytiya/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/vinilovye-pokrytiya/",
+    "first_seen": "2025-08-27",
+    "last_visited": "2026-08-21 20:21:15",
+    "domain_rank": 5
+   },
+   {
+    "url_from": "https://art-room.od.ua/kak-vыbrat-lamynat-podrobnoe-rukovodstvo-dlya-kvartyrы-y-doma/amp/",
+    "url_to": "https://europidloga.com/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/",
+    "first_seen": "2026-08-05",
+    "last_visited": "2026-08-05 07:25:17",
+    "domain_rank": 23
+   }
+  ],
+  "summary_info": {
+   "left_lines": 23852,
+   "page": 1,
+   "count": 100,
+   "total": 113,
+   "sort": "check",
+   "order": "DESC"
+  }
+ },
+ "SerpstatBacklinksProcedure.getLostBacklinks": {
+  "data": [
+   {
+    "url_from": "https://optcvetok.com.ua/ua/article/linoleum_pvh_u_kvitkovomu_interri_sho_mi_zrozumili_pislya_remontu_vitrini",
+    "url_to": "https://europidloga.com/ua/linoleum-pvkh/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 3,
+    "link_text": "https://europidloga.com/ua/linoleum-pvkh/",
+    "first_seen": "2026-09-10",
+    "last_visited": "2026-11-19 21:03:25",
+    "date_del": "2026-11-19 21:03:25",
+    "domain_rank": 24
+   },
+   {
+    "url_from": "https://farbateka.com.ua/rizne/laminat-i-plintus-dlya-pidlogi-yak-vibrati-idealnij-tandem.html",
+    "url_to": "https://europidloga.com/ua/laminat/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/laminat/",
+    "first_seen": "2026-03-30",
+    "last_visited": "2026-11-13 07:17:40",
+    "date_del": "2026-11-13 07:17:40",
+    "domain_rank": 17
+   },
+   {
+    "url_from": "https://farbateka.com.ua/rizne/laminat-i-plintus-dlya-pidlogi-yak-vibrati-idealnij-tandem.html",
+    "url_to": "https://europidloga.com/ua/plintus/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/plintus/",
+    "first_seen": "2026-03-30",
+    "last_visited": "2026-11-13 07:17:40",
+    "date_del": "2026-11-13 07:17:40",
+    "domain_rank": 17
+   },
+   {
+    "url_from": "https://899.com.ua/raznoe/najkrashha-pidloga-vinilove-pokrittya-chi-linoleum/",
+    "url_to": "https://europidloga.com/ua/linoleum-pvkh/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/linoleum-pvkh/",
+    "first_seen": "2025-08-27",
+    "last_visited": "2026-10-31 15:56:32",
+    "date_del": "2026-10-31 15:56:32",
+    "domain_rank": 5
+   },
+   {
+    "url_from": "https://899.com.ua/raznoe/najkrashha-pidloga-vinilove-pokrittya-chi-linoleum/",
+    "url_to": "https://europidloga.com/ua/vinilovye-pokrytiya/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/vinilovye-pokrytiya/\u0000",
+    "first_seen": "2025-08-27",
+    "last_visited": "2026-10-31 15:56:32",
+    "date_del": "2026-10-31 15:56:32",
+    "domain_rank": 5
+   },
+   {
+    "url_from": "https://art-room.od.ua/kak-vыbrat-lamynat-podrobnoe-rukovodstvo-dlya-kvartyrы-y-doma/",
+    "url_to": "https://europidloga.com/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1,
+    "link_text": "https://europidloga.com/",
+    "first_seen": "2026-08-04",
+    "last_visited": "2026-10-15 00:39:43",
+    "date_del": "2026-10-15 00:39:43",
+    "domain_rank": 28
+   },
+   {
+    "url_from": "https://art-room.od.ua/kak-vыbrat-lamynat-podrobnoe-rukovodstvo-dlya-kvartyrы-y-doma/amp/",
+    "url_to": "https://europidloga.com/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/",
+    "first_seen": "2026-08-05",
+    "last_visited": "2026-10-15 00:04:48",
+    "date_del": "2026-10-15 00:04:48",
+    "domain_rank": 28
+   },
+   {
+    "url_from": "https://luxovicnuk.blogspot.com/2023/07/yaki-perevahy-laminatu-sered-inshoho-pokryttya-dlya-pidlohy.html",
+    "url_to": "https://europidloga.com/ua/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 10,
+    "link_text": "Європідлога",
+    "first_seen": "2025-11-25",
+    "last_visited": "2026-09-28 06:39:55",
+    "date_del": "2026-09-28 06:39:55",
+    "domain_rank": 18
+   },
+   {
+    "url_from": "https://luxovicnuk.blogspot.com/2023/07/yaki-perevahy-laminatu-sered-inshoho-pokryttya-dlya-pidlohy.html",
+    "url_to": "https://europidloga.com/ua/laminat/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 10,
+    "link_text": "https://europidloga.com/ua/laminat/",
+    "first_seen": "2025-11-25",
+    "last_visited": "2026-09-28 06:39:55",
+    "date_del": "2026-09-28 06:39:55",
+    "domain_rank": 18
+   },
+   {
+    "url_from": "https://abcnews.in.ua/linoleum-perevagy-pravylnyj-vybir/",
+    "url_to": "https://europidloga.com/ua/linoleum-pvkh/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 5,
+    "link_text": "https://europidloga.com/ua/linoleum-pvkh/",
+    "first_seen": "2025-09-16",
+    "last_visited": "2026-09-26 03:59:56",
+    "date_del": "2026-09-26 03:59:56",
+    "domain_rank": 47
+   },
+   {
+    "url_from": "https://abcnews.in.ua/linoleum-perevagy-pravylnyj-vybir/",
+    "url_to": "https://europidloga.com/ua/plintus/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 5,
+    "link_text": "https://europidloga.com/ua/plintus/",
+    "first_seen": "2025-09-16",
+    "last_visited": "2026-09-26 03:59:56",
+    "date_del": "2026-09-26 03:59:56",
+    "domain_rank": 47
+   },
+   {
+    "url_from": "https://ukrbuild.dp.ua/2023/08/23/ozdoblennya-pidlogi.html",
+    "url_to": "https://europidloga.com/ua/plintus/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 11,
+    "link_text": "https://europidloga.com/ua/plintus/",
+    "first_seen": "2025-08-02",
+    "last_visited": "2026-08-11 15:35:15",
+    "date_del": "2026-08-11 15:35:15",
+    "domain_rank": 31
+   },
+   {
+    "url_from": "https://ukrbuild.dp.ua/2023/08/23/ozdoblennya-pidlogi.html",
+    "url_to": "https://europidloga.com/ua/vinilovye-pokrytiya/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 11,
+    "link_text": "https://europidloga.com/ua/vinilovye-pokrytiya/\u0000",
+    "first_seen": "2025-08-02",
+    "last_visited": "2026-08-11 15:35:15",
+    "date_del": "2026-08-11 15:35:15",
+    "domain_rank": 31
+   },
+   {
+    "url_from": "https://www.brillion-club.com/partner/3942-nashavoda_zt",
+    "url_to": "http://europidloga.com",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 13,
+    "link_text": "http://europidloga.com",
+    "first_seen": "2026-05-12",
+    "last_visited": "2026-08-01 22:40:24",
+    "date_del": "2026-08-01 22:40:24",
+    "domain_rank": 23
+   },
+   {
+    "url_from": "https://www.brillion-club.com/partner/3942-nashavoda_zt",
+    "url_to": "https://europidloga.com/ua/laminat/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 13,
+    "link_text": "https://europidloga.com/ua/laminat/",
+    "first_seen": "2026-05-12",
+    "last_visited": "2026-08-01 22:40:24",
+    "date_del": "2026-08-01 22:40:24",
+    "domain_rank": 23
+   },
+   {
+    "url_from": "https://brillion-club.com/partner/3942-nashavoda_zt",
+    "url_to": "http://europidloga.com",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 13,
+    "link_text": "http://europidloga.com",
+    "first_seen": "2026-05-12",
+    "last_visited": "2026-08-01 16:05:52",
+    "date_del": "2026-08-01 16:05:52",
+    "domain_rank": 23
+   },
+   {
+    "url_from": "https://brillion-club.com/partner/3942-nashavoda_zt",
+    "url_to": "https://europidloga.com/ua/laminat/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 13,
+    "link_text": "https://europidloga.com/ua/laminat/",
+    "first_seen": "2026-05-12",
+    "last_visited": "2026-08-01 16:05:52",
+    "date_del": "2026-08-01 16:05:52",
+    "domain_rank": 23
+   },
+   {
+    "url_from": "https://womansecret.com.ua/mizhkimnatni-dveri-yak-vibrati-idealnij-variant/",
+    "url_to": "https://europidloga.com/ua/mezhkomnatnye-dveri/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 5,
+    "link_text": "https://europidloga.com/ua/mezhkomnatnye-dveri/\u0000",
+    "first_seen": "2026-05-03",
+    "last_visited": "2026-07-26 07:09:01",
+    "date_del": "2026-07-26 07:09:01",
+    "domain_rank": 32
+   },
+   {
+    "url_from": "https://womansecret.com.ua/mizhkimnatni-dveri-yak-vibrati-idealnij-variant/",
+    "url_to": "https://europidloga.com/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 5,
+    "link_text": "https://europidloga.com/",
+    "first_seen": "2026-05-03",
+    "last_visited": "2026-07-26 07:09:01",
+    "date_del": "2026-07-26 07:09:01",
+    "domain_rank": 32
+   },
+   {
+    "url_from": "https://remstroy.kr.ua/Paznoe/nternet-magazin-vrop-dloga-v-n-love-pokrittya",
+    "url_to": "https://europidloga.com/ua/vinilovye-pokrytiya/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/vinilovye-pokrytiya/\u0000",
+    "first_seen": "2023-09-24",
+    "last_visited": "2026-05-24 11:20:24",
+    "date_del": "2026-05-24 11:20:24",
+    "domain_rank": 22
+   },
+   {
+    "url_from": "https://remstroy.kr.ua/Paznoe/nternet-magazin-vrop-dloga-v-n-love-pokrittya",
+    "url_to": "https://europidloga.com/ua/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/",
+    "first_seen": "2023-09-24",
+    "last_visited": "2026-05-24 11:20:24",
+    "date_del": "2026-05-24 11:20:24",
+    "domain_rank": 22
+   }
+  ],
+  "summary_info": {
+   "left_lines": 23831,
+   "page": 1,
+   "count": 21,
+   "total": 21,
+   "sort": "check",
+   "order": "DESC"
+  }
+ },
+ "top10_links": {
+  "u-misti.poltava.ua": [
+   {
+    "url_from": "http://dapacheckers.space/dir/performance-seo-backlinks-67680",
+    "url_to": "https://europidloga.com/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1000,
+    "link_text": "Boost Your Rankings with High Authority Backlinks from europidloga.com",
+    "first_seen": "2026-11-21",
+    "last_visited": "2026-11-21 10:39:30",
+    "domain_rank": 39
+   },
+   {
+    "url_from": "https://imaster.volyn.ua/Raznoe/luchshie-varianti-pokritiy-dlya-pola",
+    "url_to": "https://europidloga.com/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1,
+    "link_text": "https://europidloga.com/",
+    "first_seen": "2025-06-08",
+    "last_visited": "2026-11-16 12:58:39",
+    "domain_rank": 28
+   },
+   {
+    "url_from": "https://remzona.zt.ua/MaterialiDlyaRemonta/l-noleum-un-versalne-praktichne-pokrittya-dlya-vashogo-budinku",
+    "url_to": "https://europidloga.com/ua/linoleum-pvkh/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/linoleum-pvkh/",
+    "first_seen": "2023-12-16",
+    "last_visited": "2026-11-14 16:25:10",
+    "domain_rank": 29
+   },
+   {
+    "url_from": "https://remzona.zt.ua/MaterialiDlyaRemonta/l-noleum-un-versalne-praktichne-pokrittya-dlya-vashogo-budinku",
+    "url_to": "https://europidloga.com/ua/plintus/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/plintus/",
+    "first_seen": "2023-12-16",
+    "last_visited": "2026-11-14 16:25:10",
+    "domain_rank": 29
+   },
+   {
+    "url_from": "https://ogoloshennya-chernivci.com.ua/dim-ta-dacha/yak-obrati-najkrashi-mizhkimnatni-dveri-dlya-kvartiri/",
+    "url_to": "https://europidloga.com/ua/mezhkomnatnye-dveri/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1,
+    "link_text": "https://europidloga.com/ua/mezhkomnatnye-dveri/",
+    "first_seen": "2026-03-26",
+    "last_visited": "2026-11-14 13:29:28",
+    "domain_rank": 5
+   }
+  ],
+  "abcnews.in.ua": [
+   {
+    "url_from": "http://dapacheckers.space/dir/performance-seo-backlinks-67680",
+    "url_to": "https://europidloga.com/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1000,
+    "link_text": "Boost Your Rankings with High Authority Backlinks from europidloga.com",
+    "first_seen": "2026-11-21",
+    "last_visited": "2026-11-21 10:39:30",
+    "domain_rank": 39
+   },
+   {
+    "url_from": "https://imaster.volyn.ua/Raznoe/luchshie-varianti-pokritiy-dlya-pola",
+    "url_to": "https://europidloga.com/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1,
+    "link_text": "https://europidloga.com/",
+    "first_seen": "2025-06-08",
+    "last_visited": "2026-11-16 12:58:39",
+    "domain_rank": 28
+   },
+   {
+    "url_from": "https://remzona.zt.ua/MaterialiDlyaRemonta/l-noleum-un-versalne-praktichne-pokrittya-dlya-vashogo-budinku",
+    "url_to": "https://europidloga.com/ua/linoleum-pvkh/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/linoleum-pvkh/",
+    "first_seen": "2023-12-16",
+    "last_visited": "2026-11-14 16:25:10",
+    "domain_rank": 29
+   },
+   {
+    "url_from": "https://remzona.zt.ua/MaterialiDlyaRemonta/l-noleum-un-versalne-praktichne-pokrittya-dlya-vashogo-budinku",
+    "url_to": "https://europidloga.com/ua/plintus/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/plintus/",
+    "first_seen": "2023-12-16",
+    "last_visited": "2026-11-14 16:25:10",
+    "domain_rank": 29
+   },
+   {
+    "url_from": "https://ogoloshennya-chernivci.com.ua/dim-ta-dacha/yak-obrati-najkrashi-mizhkimnatni-dveri-dlya-kvartiri/",
+    "url_to": "https://europidloga.com/ua/mezhkomnatnye-dveri/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1,
+    "link_text": "https://europidloga.com/ua/mezhkomnatnye-dveri/",
+    "first_seen": "2026-03-26",
+    "last_visited": "2026-11-14 13:29:28",
+    "domain_rank": 5
+   }
+  ],
+  "msd.com.ua": [
+   {
+    "url_from": "http://dapacheckers.space/dir/performance-seo-backlinks-67680",
+    "url_to": "https://europidloga.com/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1000,
+    "link_text": "Boost Your Rankings with High Authority Backlinks from europidloga.com",
+    "first_seen": "2026-11-21",
+    "last_visited": "2026-11-21 10:39:30",
+    "domain_rank": 39
+   },
+   {
+    "url_from": "https://imaster.volyn.ua/Raznoe/luchshie-varianti-pokritiy-dlya-pola",
+    "url_to": "https://europidloga.com/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1,
+    "link_text": "https://europidloga.com/",
+    "first_seen": "2025-06-08",
+    "last_visited": "2026-11-16 12:58:39",
+    "domain_rank": 28
+   },
+   {
+    "url_from": "https://remzona.zt.ua/MaterialiDlyaRemonta/l-noleum-un-versalne-praktichne-pokrittya-dlya-vashogo-budinku",
+    "url_to": "https://europidloga.com/ua/linoleum-pvkh/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/linoleum-pvkh/",
+    "first_seen": "2023-12-16",
+    "last_visited": "2026-11-14 16:25:10",
+    "domain_rank": 29
+   },
+   {
+    "url_from": "https://remzona.zt.ua/MaterialiDlyaRemonta/l-noleum-un-versalne-praktichne-pokrittya-dlya-vashogo-budinku",
+    "url_to": "https://europidloga.com/ua/plintus/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/plintus/",
+    "first_seen": "2023-12-16",
+    "last_visited": "2026-11-14 16:25:10",
+    "domain_rank": 29
+   },
+   {
+    "url_from": "https://ogoloshennya-chernivci.com.ua/dim-ta-dacha/yak-obrati-najkrashi-mizhkimnatni-dveri-dlya-kvartiri/",
+    "url_to": "https://europidloga.com/ua/mezhkomnatnye-dveri/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1,
+    "link_text": "https://europidloga.com/ua/mezhkomnatnye-dveri/",
+    "first_seen": "2026-03-26",
+    "last_visited": "2026-11-14 13:29:28",
+    "domain_rank": 5
+   }
+  ],
+  "furnipro.info": [
+   {
+    "url_from": "http://dapacheckers.space/dir/performance-seo-backlinks-67680",
+    "url_to": "https://europidloga.com/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1000,
+    "link_text": "Boost Your Rankings with High Authority Backlinks from europidloga.com",
+    "first_seen": "2026-11-21",
+    "last_visited": "2026-11-21 10:39:30",
+    "domain_rank": 39
+   },
+   {
+    "url_from": "https://imaster.volyn.ua/Raznoe/luchshie-varianti-pokritiy-dlya-pola",
+    "url_to": "https://europidloga.com/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1,
+    "link_text": "https://europidloga.com/",
+    "first_seen": "2025-06-08",
+    "last_visited": "2026-11-16 12:58:39",
+    "domain_rank": 28
+   },
+   {
+    "url_from": "https://remzona.zt.ua/MaterialiDlyaRemonta/l-noleum-un-versalne-praktichne-pokrittya-dlya-vashogo-budinku",
+    "url_to": "https://europidloga.com/ua/linoleum-pvkh/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/linoleum-pvkh/",
+    "first_seen": "2023-12-16",
+    "last_visited": "2026-11-14 16:25:10",
+    "domain_rank": 29
+   },
+   {
+    "url_from": "https://remzona.zt.ua/MaterialiDlyaRemonta/l-noleum-un-versalne-praktichne-pokrittya-dlya-vashogo-budinku",
+    "url_to": "https://europidloga.com/ua/plintus/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/plintus/",
+    "first_seen": "2023-12-16",
+    "last_visited": "2026-11-14 16:25:10",
+    "domain_rank": 29
+   },
+   {
+    "url_from": "https://ogoloshennya-chernivci.com.ua/dim-ta-dacha/yak-obrati-najkrashi-mizhkimnatni-dveri-dlya-kvartiri/",
+    "url_to": "https://europidloga.com/ua/mezhkomnatnye-dveri/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1,
+    "link_text": "https://europidloga.com/ua/mezhkomnatnye-dveri/",
+    "first_seen": "2026-03-26",
+    "last_visited": "2026-11-14 13:29:28",
+    "domain_rank": 5
+   }
+  ],
+  "dapacheckers.space": [
+   {
+    "url_from": "http://dapacheckers.space/dir/performance-seo-backlinks-67680",
+    "url_to": "https://europidloga.com/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1000,
+    "link_text": "Boost Your Rankings with High Authority Backlinks from europidloga.com",
+    "first_seen": "2026-11-21",
+    "last_visited": "2026-11-21 10:39:30",
+    "domain_rank": 39
+   },
+   {
+    "url_from": "https://imaster.volyn.ua/Raznoe/luchshie-varianti-pokritiy-dlya-pola",
+    "url_to": "https://europidloga.com/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1,
+    "link_text": "https://europidloga.com/",
+    "first_seen": "2025-06-08",
+    "last_visited": "2026-11-16 12:58:39",
+    "domain_rank": 28
+   },
+   {
+    "url_from": "https://remzona.zt.ua/MaterialiDlyaRemonta/l-noleum-un-versalne-praktichne-pokrittya-dlya-vashogo-budinku",
+    "url_to": "https://europidloga.com/ua/linoleum-pvkh/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/linoleum-pvkh/",
+    "first_seen": "2023-12-16",
+    "last_visited": "2026-11-14 16:25:10",
+    "domain_rank": 29
+   },
+   {
+    "url_from": "https://remzona.zt.ua/MaterialiDlyaRemonta/l-noleum-un-versalne-praktichne-pokrittya-dlya-vashogo-budinku",
+    "url_to": "https://europidloga.com/ua/plintus/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/plintus/",
+    "first_seen": "2023-12-16",
+    "last_visited": "2026-11-14 16:25:10",
+    "domain_rank": 29
+   },
+   {
+    "url_from": "https://ogoloshennya-chernivci.com.ua/dim-ta-dacha/yak-obrati-najkrashi-mizhkimnatni-dveri-dlya-kvartiri/",
+    "url_to": "https://europidloga.com/ua/mezhkomnatnye-dveri/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1,
+    "link_text": "https://europidloga.com/ua/mezhkomnatnye-dveri/",
+    "first_seen": "2026-03-26",
+    "last_visited": "2026-11-14 13:29:28",
+    "domain_rank": 5
+   }
+  ],
+  "2fight.info": [
+   {
+    "url_from": "http://dapacheckers.space/dir/performance-seo-backlinks-67680",
+    "url_to": "https://europidloga.com/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1000,
+    "link_text": "Boost Your Rankings with High Authority Backlinks from europidloga.com",
+    "first_seen": "2026-11-21",
+    "last_visited": "2026-11-21 10:39:30",
+    "domain_rank": 39
+   },
+   {
+    "url_from": "https://imaster.volyn.ua/Raznoe/luchshie-varianti-pokritiy-dlya-pola",
+    "url_to": "https://europidloga.com/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1,
+    "link_text": "https://europidloga.com/",
+    "first_seen": "2025-06-08",
+    "last_visited": "2026-11-16 12:58:39",
+    "domain_rank": 28
+   },
+   {
+    "url_from": "https://remzona.zt.ua/MaterialiDlyaRemonta/l-noleum-un-versalne-praktichne-pokrittya-dlya-vashogo-budinku",
+    "url_to": "https://europidloga.com/ua/linoleum-pvkh/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/linoleum-pvkh/",
+    "first_seen": "2023-12-16",
+    "last_visited": "2026-11-14 16:25:10",
+    "domain_rank": 29
+   },
+   {
+    "url_from": "https://remzona.zt.ua/MaterialiDlyaRemonta/l-noleum-un-versalne-praktichne-pokrittya-dlya-vashogo-budinku",
+    "url_to": "https://europidloga.com/ua/plintus/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/plintus/",
+    "first_seen": "2023-12-16",
+    "last_visited": "2026-11-14 16:25:10",
+    "domain_rank": 29
+   },
+   {
+    "url_from": "https://ogoloshennya-chernivci.com.ua/dim-ta-dacha/yak-obrati-najkrashi-mizhkimnatni-dveri-dlya-kvartiri/",
+    "url_to": "https://europidloga.com/ua/mezhkomnatnye-dveri/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1,
+    "link_text": "https://europidloga.com/ua/mezhkomnatnye-dveri/",
+    "first_seen": "2026-03-26",
+    "last_visited": "2026-11-14 13:29:28",
+    "domain_rank": 5
+   }
+  ],
+  "readonline.com.ua": [
+   {
+    "url_from": "http://dapacheckers.space/dir/performance-seo-backlinks-67680",
+    "url_to": "https://europidloga.com/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1000,
+    "link_text": "Boost Your Rankings with High Authority Backlinks from europidloga.com",
+    "first_seen": "2026-11-21",
+    "last_visited": "2026-11-21 10:39:30",
+    "domain_rank": 39
+   },
+   {
+    "url_from": "https://imaster.volyn.ua/Raznoe/luchshie-varianti-pokritiy-dlya-pola",
+    "url_to": "https://europidloga.com/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1,
+    "link_text": "https://europidloga.com/",
+    "first_seen": "2025-06-08",
+    "last_visited": "2026-11-16 12:58:39",
+    "domain_rank": 28
+   },
+   {
+    "url_from": "https://remzona.zt.ua/MaterialiDlyaRemonta/l-noleum-un-versalne-praktichne-pokrittya-dlya-vashogo-budinku",
+    "url_to": "https://europidloga.com/ua/linoleum-pvkh/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/linoleum-pvkh/",
+    "first_seen": "2023-12-16",
+    "last_visited": "2026-11-14 16:25:10",
+    "domain_rank": 29
+   },
+   {
+    "url_from": "https://remzona.zt.ua/MaterialiDlyaRemonta/l-noleum-un-versalne-praktichne-pokrittya-dlya-vashogo-budinku",
+    "url_to": "https://europidloga.com/ua/plintus/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/plintus/",
+    "first_seen": "2023-12-16",
+    "last_visited": "2026-11-14 16:25:10",
+    "domain_rank": 29
+   },
+   {
+    "url_from": "https://ogoloshennya-chernivci.com.ua/dim-ta-dacha/yak-obrati-najkrashi-mizhkimnatni-dveri-dlya-kvartiri/",
+    "url_to": "https://europidloga.com/ua/mezhkomnatnye-dveri/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1,
+    "link_text": "https://europidloga.com/ua/mezhkomnatnye-dveri/",
+    "first_seen": "2026-03-26",
+    "last_visited": "2026-11-14 13:29:28",
+    "domain_rank": 5
+   }
+  ],
+  "velo.kr.ua": [
+   {
+    "url_from": "http://dapacheckers.space/dir/performance-seo-backlinks-67680",
+    "url_to": "https://europidloga.com/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1000,
+    "link_text": "Boost Your Rankings with High Authority Backlinks from europidloga.com",
+    "first_seen": "2026-11-21",
+    "last_visited": "2026-11-21 10:39:30",
+    "domain_rank": 39
+   },
+   {
+    "url_from": "https://imaster.volyn.ua/Raznoe/luchshie-varianti-pokritiy-dlya-pola",
+    "url_to": "https://europidloga.com/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1,
+    "link_text": "https://europidloga.com/",
+    "first_seen": "2025-06-08",
+    "last_visited": "2026-11-16 12:58:39",
+    "domain_rank": 28
+   },
+   {
+    "url_from": "https://remzona.zt.ua/MaterialiDlyaRemonta/l-noleum-un-versalne-praktichne-pokrittya-dlya-vashogo-budinku",
+    "url_to": "https://europidloga.com/ua/linoleum-pvkh/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/linoleum-pvkh/",
+    "first_seen": "2023-12-16",
+    "last_visited": "2026-11-14 16:25:10",
+    "domain_rank": 29
+   },
+   {
+    "url_from": "https://remzona.zt.ua/MaterialiDlyaRemonta/l-noleum-un-versalne-praktichne-pokrittya-dlya-vashogo-budinku",
+    "url_to": "https://europidloga.com/ua/plintus/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/plintus/",
+    "first_seen": "2023-12-16",
+    "last_visited": "2026-11-14 16:25:10",
+    "domain_rank": 29
+   },
+   {
+    "url_from": "https://ogoloshennya-chernivci.com.ua/dim-ta-dacha/yak-obrati-najkrashi-mizhkimnatni-dveri-dlya-kvartiri/",
+    "url_to": "https://europidloga.com/ua/mezhkomnatnye-dveri/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1,
+    "link_text": "https://europidloga.com/ua/mezhkomnatnye-dveri/",
+    "first_seen": "2026-03-26",
+    "last_visited": "2026-11-14 13:29:28",
+    "domain_rank": 5
+   }
+  ],
+  "neagent.org.ua": [
+   {
+    "url_from": "http://dapacheckers.space/dir/performance-seo-backlinks-67680",
+    "url_to": "https://europidloga.com/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1000,
+    "link_text": "Boost Your Rankings with High Authority Backlinks from europidloga.com",
+    "first_seen": "2026-11-21",
+    "last_visited": "2026-11-21 10:39:30",
+    "domain_rank": 39
+   },
+   {
+    "url_from": "https://imaster.volyn.ua/Raznoe/luchshie-varianti-pokritiy-dlya-pola",
+    "url_to": "https://europidloga.com/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1,
+    "link_text": "https://europidloga.com/",
+    "first_seen": "2025-06-08",
+    "last_visited": "2026-11-16 12:58:39",
+    "domain_rank": 28
+   },
+   {
+    "url_from": "https://remzona.zt.ua/MaterialiDlyaRemonta/l-noleum-un-versalne-praktichne-pokrittya-dlya-vashogo-budinku",
+    "url_to": "https://europidloga.com/ua/linoleum-pvkh/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/linoleum-pvkh/",
+    "first_seen": "2023-12-16",
+    "last_visited": "2026-11-14 16:25:10",
+    "domain_rank": 29
+   },
+   {
+    "url_from": "https://remzona.zt.ua/MaterialiDlyaRemonta/l-noleum-un-versalne-praktichne-pokrittya-dlya-vashogo-budinku",
+    "url_to": "https://europidloga.com/ua/plintus/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/plintus/",
+    "first_seen": "2023-12-16",
+    "last_visited": "2026-11-14 16:25:10",
+    "domain_rank": 29
+   },
+   {
+    "url_from": "https://ogoloshennya-chernivci.com.ua/dim-ta-dacha/yak-obrati-najkrashi-mizhkimnatni-dveri-dlya-kvartiri/",
+    "url_to": "https://europidloga.com/ua/mezhkomnatnye-dveri/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1,
+    "link_text": "https://europidloga.com/ua/mezhkomnatnye-dveri/",
+    "first_seen": "2026-03-26",
+    "last_visited": "2026-11-14 13:29:28",
+    "domain_rank": 5
+   }
+  ],
+  "tooran.com.ua": [
+   {
+    "url_from": "http://dapacheckers.space/dir/performance-seo-backlinks-67680",
+    "url_to": "https://europidloga.com/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1000,
+    "link_text": "Boost Your Rankings with High Authority Backlinks from europidloga.com",
+    "first_seen": "2026-11-21",
+    "last_visited": "2026-11-21 10:39:30",
+    "domain_rank": 39
+   },
+   {
+    "url_from": "https://imaster.volyn.ua/Raznoe/luchshie-varianti-pokritiy-dlya-pola",
+    "url_to": "https://europidloga.com/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1,
+    "link_text": "https://europidloga.com/",
+    "first_seen": "2025-06-08",
+    "last_visited": "2026-11-16 12:58:39",
+    "domain_rank": 28
+   },
+   {
+    "url_from": "https://remzona.zt.ua/MaterialiDlyaRemonta/l-noleum-un-versalne-praktichne-pokrittya-dlya-vashogo-budinku",
+    "url_to": "https://europidloga.com/ua/linoleum-pvkh/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/linoleum-pvkh/",
+    "first_seen": "2023-12-16",
+    "last_visited": "2026-11-14 16:25:10",
+    "domain_rank": 29
+   },
+   {
+    "url_from": "https://remzona.zt.ua/MaterialiDlyaRemonta/l-noleum-un-versalne-praktichne-pokrittya-dlya-vashogo-budinku",
+    "url_to": "https://europidloga.com/ua/plintus/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 2,
+    "link_text": "https://europidloga.com/ua/plintus/",
+    "first_seen": "2023-12-16",
+    "last_visited": "2026-11-14 16:25:10",
+    "domain_rank": 29
+   },
+   {
+    "url_from": "https://ogoloshennya-chernivci.com.ua/dim-ta-dacha/yak-obrati-najkrashi-mizhkimnatni-dveri-dlya-kvartiri/",
+    "url_to": "https://europidloga.com/ua/mezhkomnatnye-dveri/",
+    "nofollow": "follow",
+    "link_type": "href",
+    "links_ext": 1,
+    "link_text": "https://europidloga.com/ua/mezhkomnatnye-dveri/",
+    "first_seen": "2026-03-26",
+    "last_visited": "2026-11-14 13:29:28",
+    "domain_rank": 5
+   }
+  ]
+ },
+ "top10_info": {
+  "u-misti.poltava.ua": {
+   "domain": "u-misti.poltava.ua",
+   "visible": 4.3598,
+   "keywords": 2003,
+   "traff": 16752,
+   "visible_dynamic": 2.5933,
+   "keywords_dynamic": 1,
+   "traff_dynamic": 9127,
+   "ads_dynamic": 0,
+   "new_keywords": 66,
+   "out_keywords": 65,
+   "rised_keywords": 13,
+   "down_keywords": 25,
+   "ad_keywords": 0,
+   "ads": 0,
+   "prev_date": "2026-11-04",
+   "traffic_ai": 7158,
+   "aio_keywords": 1353,
+   "aio_citations": 341
+  },
+  "abcnews.in.ua": {
+   "domain": "abcnews.in.ua",
+   "visible": 0,
+   "keywords": 393,
+   "traff": 4,
+   "visible_dynamic": 0,
+   "keywords_dynamic": 0,
+   "traff_dynamic": 0,
+   "ads_dynamic": 0,
+   "new_keywords": 0,
+   "out_keywords": 0,
+   "rised_keywords": 0,
+   "down_keywords": 0,
+   "ad_keywords": 0,
+   "ads": 0,
+   "prev_date": "2026-10-24",
+   "traffic_ai": 1,
+   "aio_keywords": 5,
+   "aio_citations": 0
+  },
+  "msd.com.ua": {
+   "domain": "msd.com.ua",
+   "visible": 0.2884,
+   "keywords": 437981,
+   "traff": 1197,
+   "visible_dynamic": -0.2269,
+   "keywords_dynamic": 33,
+   "traff_dynamic": -17,
+   "ads_dynamic": 0,
+   "new_keywords": 100,
+   "out_keywords": 67,
+   "rised_keywords": 4,
+   "down_keywords": 0,
+   "ad_keywords": 0,
+   "ads": 0,
+   "prev_date": "2026-10-31",
+   "traffic_ai": 95,
+   "aio_keywords": 2937,
+   "aio_citations": 123
+  },
+  "furnipro.info": {
+   "domain": "furnipro.info",
+   "visible": 0.005,
+   "keywords": 12362,
+   "traff": 235,
+   "visible_dynamic": 0,
+   "keywords_dynamic": -1,
+   "traff_dynamic": 12,
+   "ads_dynamic": 0,
+   "new_keywords": 3,
+   "out_keywords": 4,
+   "rised_keywords": 3,
+   "down_keywords": 3,
+   "ad_keywords": 0,
+   "ads": 0,
+   "prev_date": "2026-10-31",
+   "traffic_ai": 38,
+   "aio_keywords": 371,
+   "aio_citations": 57
+  },
+  "dapacheckers.space": {
+   "domain": "dapacheckers.space",
+   "visible": "N/A",
+   "keywords": 0,
+   "traff": 0,
+   "visible_dynamic": 0,
+   "keywords_dynamic": 0,
+   "traff_dynamic": 0,
+   "ads_dynamic": 0,
+   "new_keywords": 0,
+   "out_keywords": "N/A",
+   "rised_keywords": 0,
+   "down_keywords": 0,
+   "ad_keywords": 0,
+   "ads": "N/A",
+   "prev_date": "N/A",
+   "traffic_ai": "N/A",
+   "aio_keywords": "N/A",
+   "aio_citations": "N/A"
+  },
+  "2fight.info": {
+   "domain": "2fight.info",
+   "visible": 0,
+   "keywords": 524,
+   "traff": 0,
+   "visible_dynamic": 0,
+   "keywords_dynamic": 0,
+   "traff_dynamic": 0,
+   "ads_dynamic": 0,
+   "new_keywords": 0,
+   "out_keywords": 0,
+   "rised_keywords": 0,
+   "down_keywords": 0,
+   "ad_keywords": 0,
+   "ads": 0,
+   "prev_date": "2026-10-26",
+   "traffic_ai": 1,
+   "aio_keywords": 6,
+   "aio_citations": 0
+  },
+  "readonline.com.ua": {
+   "domain": "readonline.com.ua",
+   "visible": 0.102,
+   "keywords": 25810,
+   "traff": 1100,
+   "visible_dynamic": -1.4409999999999998,
+   "keywords_dynamic": 29,
+   "traff_dynamic": -4316,
+   "ads_dynamic": 0,
+   "new_keywords": 60,
+   "out_keywords": 31,
+   "rised_keywords": 4,
+   "down_keywords": 3,
+   "ad_keywords": 0,
+   "ads": 0,
+   "prev_date": "2026-10-31",
+   "traffic_ai": 92,
+   "aio_keywords": 1030,
+   "aio_citations": 127
+  },
+  "velo.kr.ua": {
+   "domain": "velo.kr.ua",
+   "visible": 0,
+   "keywords": 48,
+   "traff": 1,
+   "visible_dynamic": 0,
+   "keywords_dynamic": 0,
+   "traff_dynamic": 0,
+   "ads_dynamic": 0,
+   "new_keywords": 0,
+   "out_keywords": 0,
+   "rised_keywords": 0,
+   "down_keywords": 0,
+   "ad_keywords": 0,
+   "ads": 0,
+   "prev_date": "2026-10-28",
+   "traffic_ai": 1,
+   "aio_keywords": 4,
+   "aio_citations": 0
+  },
+  "neagent.org.ua": {
+   "domain": "neagent.org.ua",
+   "visible": 0.0653,
+   "keywords": 57303,
+   "traff": 234,
+   "visible_dynamic": 0,
+   "keywords_dynamic": -10,
+   "traff_dynamic": -211,
+   "ads_dynamic": 0,
+   "new_keywords": 2,
+   "out_keywords": 12,
+   "rised_keywords": 0,
+   "down_keywords": 0,
+   "ad_keywords": 0,
+   "ads": 0,
+   "prev_date": "2026-10-28",
+   "traffic_ai": 57,
+   "aio_keywords": 261,
+   "aio_citations": 33
+  },
+  "tooran.com.ua": {
+   "domain": "tooran.com.ua",
+   "visible": 0,
+   "keywords": 10513,
+   "traff": 3,
+   "visible_dynamic": 0,
+   "keywords_dynamic": -3,
+   "traff_dynamic": 0,
+   "ads_dynamic": 0,
+   "new_keywords": 0,
+   "out_keywords": 3,
+   "rised_keywords": 0,
+   "down_keywords": 0,
+   "ad_keywords": 0,
+   "ads": 0,
+   "prev_date": "2026-11-01",
+   "traffic_ai": 1,
+   "aio_keywords": 21,
+   "aio_citations": 0
+  }
+ },
+ "dyn_new": {
+  "2023-09": 6,
+  "2023-10": 17,
+  "2023-11": 3,
+  "2023-12": 14,
+  "2024-01": 12,
+  "2024-03": 1,
+  "2024-05": 2,
+  "2024-09": 3,
+  "2025-03": 1,
+  "2025-05": 2,
+  "2025-06": 4,
+  "2025-08": 4,
+  "2025-10": 2,
+  "2026-03": 4,
+  "2026-04": 1,
+  "2026-05": 3,
+  "2026-06": 3,
+  "2026-07": 4,
+  "2026-08": 3,
+  "2026-09": 7,
+  "2026-10": 3,
+  "2026-11": 1
+ },
+ "dyn_lost": {
+  "2026-05": 2,
+  "2026-07": 2,
+  "2026-08": 6,
+  "2026-09": 4,
+  "2026-10": 4,
+  "2026-11": 3
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "https://nerj-bud.com.ua/|mobile": {
+  "First Contentful Paint": "2,6 с",
+  "Largest Contentful Paint": "14,0 с",
+  "Total Blocking Time": "360 мс",
+  "Cumulative Layout Shift": "0\n",
+  "Speed Index": "4,5 с",
+  "scores": [
+   "60",
+   "92",
+   "96",
+   "92"
+  ],
+  "cwv": null
+ },
+ "https://nerj-bud.com.ua/|desktop": {
+  "First Contentful Paint": "0,7 с",
+  "Largest Contentful Paint": "0,9 с",
+  "Total Blocking Time": "510 мс",
+  "Cumulative Layout Shift": "0\n",
+  "Speed Index": "1,1 с",
+  "scores": [
+   "77",
+   "89",
+   "96",
+   "92"
+  ],
+  "cwv": null
+ },
+ "https://nerj-bud.com.ua/perila/|mobile": {
+  "First Contentful Paint": "4,5 с",
+  "Largest Contentful Paint": "10,5 с",
+  "Total Blocking Time": "1 060 мс",
+  "Cumulative Layout Shift": "0.096\n",
+  "Speed Index": "5,2 с",
+  "scores": [
+   "38",
+   "92",
+   "96",
+   "92"
+  ],
+  "cwv": "пройдено"
+ },
+ "https://nerj-bud.com.ua/perila/|desktop": {
+  "First Contentful Paint": "1,3 с",
+  "Largest Contentful Paint": "1,9 с",
+  "Total Blocking Time": "340 мс",
+  "Cumulative Layout Shift": "0.454\n",
+  "Speed Index": "1,5 с",
+  "scores": [
+   "52",
+   "89",
+   "96",
+   "92"
+  ],
+  "cwv": null
+ }
+}

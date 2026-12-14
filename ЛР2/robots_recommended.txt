@@ -1,0 +1,30 @@
+User-agent: *
+Content-signal: search=yes, ai-input=yes, ai-train=no
+Disallow: /*/filter/*
+Allow: /*/filter/page=*/$
+Allow: /perila/filter/klkstRigelvNapovnen=*/$
+Allow: /perila/filter/tipNapovnennja=*/$
+Allow: /ru/perila/filter/klkstRigelvNapovnen=*/$
+Allow: /ru/perila/filter/tipNapovnennja=*/$
+Disallow: /*/search*
+Disallow: /katalog/search/
+Disallow: /checkout
+Disallow: /*/checkout
+Disallow: /profile/
+Disallow: /*/profile/
+Disallow: /security/
+Disallow: /*/quick/*
+Disallow: /*/order/*
+Disallow: /*?v=pc
+Disallow: /*?v=mobile
+Disallow: /*&v=
+Disallow: /*load-associated-products*
+Disallow: /*loadAssociatedProducts*
+Disallow: /_widget
+Disallow: /*/_widget
+Disallow: /*FakeHrefDirector*
+Disallow: /*OAuthRedirect*
+Disallow: /*?utm_
+Disallow: /*?gclid=
+
+Sitemap: https://nerj-bud.com.ua/sitemap.xml
